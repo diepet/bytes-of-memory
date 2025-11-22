@@ -1,0 +1,12 @@
+Esempio di programma client server che gestisce il blocco della
+read (o della write) per leggere (o scrivere) il numero sufficiente di byte.
+
+Il programma implementa il servizio di daytime con un sever tcp ricorsivo.
+
+I file readn.c e writen.c contengono le implementazioni delle funzioni readn e
+writen.
+
+Il file readline.c contiene l'implementazione della funzione readline che legge
+dal descrittore una sequenza di byte fino all'EOL. La funzione è basata sulla 
+funzione my_read per migliorarne l'efficienza.
+

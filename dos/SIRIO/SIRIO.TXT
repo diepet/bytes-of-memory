@@ -1,0 +1,237 @@
+                             DOCUMENTAZIONE su 
+                               SIRIO Ver 1.0
+                       scritto dalla 5¯ G inf. 1995/96
+                 I.T.I.S  E.Medi San Giorgio a Cremano (NA)
+
+
+1. INTRODUZIONE
+
+Sirio ä un programma per la gestione di uno studio medico. Il programma ci
+permettere di archiviare i vari dati anagrafici dei pazienti, e di compilare
+per ognuno di essi delle schede dopo una visita, un accertamento, un
+operazione ecc.
+L' archivio dei pazienti ä memorizzato su un unico file, mentre ogni volta
+che viene compilata una nuova scheda il programma crea un nuovo file di testo.
+
+
+2. ANALISI DEL PROGRAMMA
+
+2.1. COSTANTI
+                            
+In questo paragrafo viene descritta la lista delle costanti principali del
+programma. Le costanti numeriche sono:
+
+NOME            VALORE  DESCRIZIONE
+NI              15      Numero dei campi del record modificabili dal programma
+
+UP              72      Codice ascii del tasto cursore UP
+DOWN            80      Codice ascii del tasto cursore DOWN
+PAGUP           73      Codice ascii del tasto PagUp
+PAGDN           81      Codice ascii del tasto PagDown
+
+COLBK           1       Colore del background
+COLTEXT         14      Colore del testo
+COLBKINP        0       Colore del background delle finestre di input
+COLTEXTINP      7       Colore del testo delle finestre di input 
+COLRECCAN       4       Colore dei record cancellati nella stampa della lista
+
+Anche il nome del file contente l'archivio dei pazinenti viene indicata da una
+costante il cui nome ä: FILENAME.
+
+
+2.2. VARIABILI E STRUTTURE DATI
+
+Il file contente l'archivio dei pazienti ä un file ad accesso diretto con
+record di lunghezza costante. La struttura del record ä cosç organizzata:
+
+struttura RECORD
+CAMPO           TIPO            LUNGHEZZA       DESCRIZIONE
+code            intero          2 byte          Codice del paziente
+cognome         carattere       21 byte         Cognome del paziente
+nome            carattere       21 byte         Nome del paziente
+indr            carattere       26 byte         Indirizzo del paziente
+citta           carattere       22 byte         Comune di residenza
+prov            carattere       3 byte          Provincia del comune di res.
+datan           carattere       9 byte          Data di nascita del paziente
+tel             carattere       16 byte         Numero di telefono
+sex             carattere       2 byte          Sesso del paziente
+gruppo          carattere       5 byte          Gruppo sanguigno del paziente
+codfisc         carattere       17 byte         Codice fiscale del paziente
+tessera         carattere       15 byte         Tessera medica del paziente
+datam           carattere       9 byte          Data di morte del paziente
+note1           carattere       60 byte         Annotazioni sul paziente
+note2           carattere       60 byte         Seconda riga di annotazione
+link            intero          2 byte          Numero delle schede del paziente
+
+Per la visualizzazione sul video dei vari campi del record letto dal disco
+utilizziamo una struttura contente le coordinate sullo schermo, il nome del
+campo e la lunghezza (in byte) del campo. Quindi dichiaramo tante strutture
+quanti sono i campi del record (un vettore di NI strutture). La struttura ä:
+
+struttura INFO
+CAMPO           TIPO            LUNGHEZZA       DESCRIZIONE
+string          carattere       18 byte         Nome del campo
+x               intero          2 byte          Coordinata x per stampa campo
+y               intero          2 byte          Coordinata y per stampa campo
+len             intero          2 byte          Lunghezza del campo
+
+Per l'inserimento e la modifica dei record vengono utilizzati un numero NI di
+buffer nella memoria del computer:
+CAMPO           TIPO            LUNGHEZZA       DESCRIZIONE
+buffer          carattere       NI * 65 car.    Nome del campo
+
+
+2.3. INSERIMENTO RECORD
+Dopo aver sviluppato una funzione che legga la prima posizione libera del
+file archivio, il programma da automaticamente un codice al paziente, che non
+ä altro che la posizione del record + 1. Dopo la compilazione di tutti i dati
+anagrafici del paziente e posto a 0 il valore del numero delle schede, i
+buffer in cui sono stati memorizzati i dati durante la loro stesura vengono
+copiati nella struttura del record e quindi la struttura viene scritta sul
+file.
+
+2.4. CANCELLAZIONE RECORD
+La cancellazione chiede il codice del paziente che si vuole cancellare, quindi
+dopo la visualizzazione del record, viene chiesta la conferma di cancellazione
+e quindi se confermata il programma pone il codice del paziente uguale a -1.
+
+2.5. MODIFICA RECORD
+Per la modifica di un record, il programma, chiede il codice del paziente e
+quindi vengono modificati dall'utente i campi che ritiene sbagliati.
+Nel caso in cui viene inserito il codice di un paziente cancellato il
+programma chiede se si desirera ripristinarlo, se sç viene ripristinato il
+codice del paziente (posizione record + 1).
+
+2.6. LISTA ARCHIVIO
+Viene visualizzata una lista di tutti i nomi dei pazienti con il loro codice
+relativo. La lista visualizza anche i record cancellati evidenziandoli con un
+altro colore.
+Pe scorrere la lista con i tasti UP, DOWN, PagUp, PagDown, viene utilizzata
+una variabile che indica la posizione del cursore del file e quindi da questa
+posizione vengono visualizzati 15 record, poi a seconda del tasto premuto la
+variabile viene aumentata o decrementata.
+
+2.7. GESTIONE SCHEDE
+Dopo aver inserito il codice del paziente, il programma visualizza un menó
+per aggiungere una scheda, modificare una scheda esistente o sempilcemente
+tornare al menó principale.
+Se viene scelto di aggiungere una scheda, il programma in anzitutto incrementa
+di 1 il campo link del record, quindi ,sfruttando l'editor di testi del
+sistema operativo DOS, viene aperto un file il cui nome ä rappresentato dal
+codice del paziente e l'estensione dal numero della scheda.
+Ad esempio il file che contiene la quinta scheda del paziente 3 sarÖ:
+00000003.005
+
+
+3. SCOMPOSIZIONE
+
+In questa sezione vengono descritte semplicemente, in maniera strutturata e
+in un linguaggio di progetto, le varie operazioni principali del programma.
+
+3.1. INSERT_RECORD()
+        OPEN FILE
+        POS = GETPOS()   /* legge prima posizione libera del file */
+        code = POS + 1
+        FOR I=1 TO NI
+           INPUT BUFFER[I]
+        link = 0
+        SETRECORD()     /* copia il buffer nella struttura record */
+        FSEEK POS
+        WRITE RECORD
+        CLOSE FILE
+
+3.2. DELETE_RECORD()
+        OPEN FILE
+        INPUT code
+        POS = code - 1
+        FSEEK POS
+        READ RECORD
+        PRINT "Confermi (S/N)"
+        IF(INPUT == S)          /* se viene confermata la cancellazione */
+           code = -1
+           FSEEK POS
+           WRITE RECORD
+        CLOSE FILE
+
+3.3. ADD_SCHEDA()
+        OPEN FILE
+        INPUT code
+        POS = code - 1
+        FSEEK POS
+        READ RECORD
+        link ++         /* incrementa link di 1 */
+        COPY STRING "EDIT 'code'.'link'" /* copia in una stringa il comando */
+        EXEC STRING      /* esegue il comando DOS */
+        FSEEK POS
+        WRITE RECORD
+        CLOSE FILE
+                
+
+4. FUNZIONI DEL PROGRAMMA
+
+In questa sezione vengono elencate tutte le funzioni del programma e in quali
+situazioni vengono utilizzate dal programma.
+
+____________________________________________________________________________
+void insert()
+void modify()
+void cancel()
+void scheda()
+void list()
+
+Le funzioni che si occupano dell'inserimento, della modifica, della
+cancellazione, della gestione delle schede e della visualizzazione della
+lista dei record. Queste funzioni vengono richiamate dall'utente attraverso
+il programma. Le operazioni compiute da queste funzioni viene descritta nelle
+precedenti sezioni
+_____________________________________________________________________________
+void init_info()
+
+Inizializza le strutture INFO, assegnadogli ad ognuna i valori che la
+compongono : nome del campo, coordinate sullo schermo, lunghezza del campo.
+Questa funzione viene richiamata solo una volta subito dopo il lancio del
+programma.
+-----------------------------------------------------------------------------
+void mask()
+
+Visualizza la schermata principale del programma.
+_____________________________________________________________________________
+void setbuffer()
+
+Copia nel buffer del programma il record letto dal disco. Questa operazione
+ä compiuta per la modifica o la visualizzazione di un record.
+-----------------------------------------------------------------------------
+void setrecord()
+
+Copia nella struttura del record il contenuto del buffer. Questa operazione
+ä compiuta dopo aver inserito tutti i dati anagrafici di un paziente durante
+un inserimento o una modifica.
+_____________________________________________________________________________
+void clearbuffer()
+
+Pulisce il buffer in memoria. Questa funzione viene richiamata al termine di
+ogni operazione di inserimento.
+_____________________________________________________________________________
+int getpos(FILE *fp)
+
+Restituisce la prima posizione libera dell'archivio. Verifica prima se ä
+presente un record cancellato, altrimenti restituisce l'ultima posizione del
+file. Questa funzione viene richiamata prima di un inserimento.
+_____________________________________________________________________________
+void messagge(char *mes)
+
+Viene utilizzata per visualizzare un messaggio, stampando la stringa *mes in
+fondo allo schermo
+_____________________________________________________________________________
+int getstring(int curx, int cury, char *string, int max)
+
+Legge una stringa (*string) nella posizione curx, cury dalle dimensioni
+di max. La funzione restituisce 0 se viene premuto ESC, restituisce 1    
+quando viene accettata una stringa (viene premuto il tasto INVIO),       
+restituisce 2 se viene premuto il tasto cursore UP.                              
+NOTE:                                                                    
+Prima di iniziare a battere la stringa, viene visualizzata sullo schermo 
+la stringa *string prima che viene modificata.                           
+Se viene inizialmente premuto INVIO la stringa non viene modificata.     
+Se viene premuto UP la stringa precedente viene ripristinata.            
+_____________________________________________________________________________

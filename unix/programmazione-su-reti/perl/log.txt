@@ -1,0 +1,22 @@
+server --> 220 karma.ced.net ESMTP Sendmail 8.11.6/8.11.6/SuSE Linux 0.5; Wed, 30 Apr 2003 21:47:01 +0200
+client --> HELO there
+server --> 250 karma.ced.net Hello localhost [127.0.0.1], pleased to meet you
+client --> MAIL FROM: <diepet@karma>
+server --> 250 2.1.0 <diepet@karma>... Sender ok
+client --> RCPT TO: <darmad>
+server --> 250 2.1.5 <darmad>... Recipient ok
+client --> DATA
+server --> 354 Enter mail, end with "." on a line by itself
+client --> Content-Type: text/plain;
+client -->   charset="iso-8859-15"
+client --> From: Die Pet <diepet@karma>
+client --> To: darmad
+client --> Subject: Ciao
+client --> Date: Wed, 30 Apr 2003 21:47:01 +0200
+client --> X-Mailer: KMail [version 1.3.1]
+client --> MIME-Version: 1.0
+client --> Content-Transfer-Encoding: 8bit
+client --> 
+client --> strunuunz
+client --> .
+server --> 250 2.0.0 h3UJl1p01764 Message accepted for delivery

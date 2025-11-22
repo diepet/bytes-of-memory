@@ -1,0 +1,410 @@
+<head>
+	<title>Form e script CGI</title>
+</head>
+
+<body bgcolor='white'>
+
+<h1>Form e script CGI</h1>
+
+In questa serie di esempi costruiremo diversi script CGI in Perl
+di sofisticazione crescente
+che si interfacciano con form html.
+<br>
+
+
+Come problema motivante consideriamo il caso in cui vogliamo
+registrare voti di esami sostenuti da studenti.
+
+<p>
+
+<ol>
+<li> <b>Il primo approccio</b>
+	<p>
+	Il primo approccio &egrave; quello di costruire una form
+	html (il sorgente html &egrave;
+	<a href="1/registra.html.html">qui</a>; 
+	per visualizzare la form seguire 
+	<a href="1/registra.html">questo</a> link) 
+	per effettuare l'input dei dati che 
+	invoca uno script per memorizzare i dati. 
+
+
+<br>
+	La form invoca lo script CGI 
+	<a href="1/registra.pl.html">registra.pl</a> 
+	(il sorgente Perl &egrave; <a href="1/registra.pl">qui</a>)
+	che legge i valori passati e li memorizza oppure lo script
+	<a href="1/media.pl.html">media.pl</a> 
+	(il sorgente Perl &egrave; <a href="1/media.pl">qui</a>)
+	che calcola la media.
+	I dati sono memorizzati in un file.
+	Ogni esame corrisponde ad una riga del file. 
+	I campi (nome, cognome, matricola, 
+		nome dell'insegnamento, voto) sono separati da 
+		uno spazio.
+
+<p>   Il grosso del lavoro effettuato da <tt>registra.pl</tt> 
+	&egrave; nello spacchettare gli input derivanti dalla
+	form CGI. 
+<br>
+Il seguente frammento Perl compie la missione:
+
+<pre>
+<tt>
+	$arg = $ENV{"QUERY_STRING"};
+
+	#leggi gli argomenti
+	@var = split(/&/, $arg);#spacca la stringa alle &
+				#ottieni coppie nome=valore
+	
+	foreach $var (@var){	#per ogni coppia nome=valore
+				#spezza in corr. delle =
+		($nome_var,$val_var) = split(/=/,$var);
+		$$nome_var = $val_var;
+	}
+</pre>
+</tt>
+
+<p>
+
+<li><b>Rendiamo le cose pi&ugrave; facili con CGI.pm</b>
+<p>
+L'utilizzo del modulo CGI.pm ci aiuta nei seguenti modi:
+<p>
+	<ul>
+	<li>Non dobbiamo specificare il <tt>Content-type</tt>. 
+		Usiamo invece la funzione header.
+	
+<pre>
+<tt>
+	print header;
+
+</tt>
+</pre>
+
+<p>
+	<li>Non dobbiamo spacchettare i dati provenienti dalla form:
+		possiamo accedere ai dati mediante
+		 la funzione <tt>param</tt>:
+
+<pre>
+<tt>
+
+	$nome        = param('Nome');
+	$cognome     = param('Cognome');
+	$matricola   = param('Matricola');
+	$esame       = param('Esame');
+	$voto        = param('Voto');
+</tt>
+</pre>
+<p>
+		
+<li>Non abbiamo bisogno di una form html. In assenza di 
+	input, lo script genera l'html necessario per 
+	visualizzare la form per l'input dei dati.
+
+<pre>
+<tt>
+
+	&genera_form unless param();
+	&registra    if     param();
+</tt>
+</pre>
+	</ul>
+	
+	Lo script ottenuto pu&ograve; essere 
+	<a href=gestione0.pl.html>visto</a> e 
+	<a href=gestione0.pl>scaricato</a>.
+
+<p>
+		
+<li><b>Utilizzo di soft reference</b><p>
+
+Nella versione seguente utiliziamo le soft reference di Perl per 
+leggere tutti i parametri passati dalla form nel modo seguente
+
+<pre>
+<tt>
+
+	@campi = ('Nome' , 'Cognome', 'Matricola', 'Esame', 'Voto');
+	foreach $variabile (@campi){
+		$$variabile  = param($variabile);
+	}
+
+</tt>
+</pre>
+
+	Lo script ottenuto pu&ograve; essere 
+	<a href=gestione1.pl.html>visto</a> e 
+	<a href=gestione1.pl>scaricato</a>.
+
+<p>
+		
+<li><b>Liste di campi</b><p>
+Introduciamo due liste per guidare il comportamento dello script
+nella generazione della form.
+
+<tt>
+<pre>
+	#elenco dei campi textfield
+	@campi_text  = ('Nome' , 'Cognome', 'Matricola', 'Esame');
+
+	# elenco dei campi popup
+	# per ogni campo e' riportato un puntatore ad array contenente 
+	# il come del campo 
+	# un puntatore ad array dei valori
+	# il valore di default
+	@campi_popup = (['Voto', $voti_array, '18']);
+	
+</pre>
+</tt>
+
+I vari campi della form sono poi effettivamente prodotti nel 
+modo seguente
+
+<tt>
+<pre>
+
+	#scrivo tutti i campi text
+	foreach $campo (@campi_text) {
+		print TR(riga_text($campo));
+
+	}
+
+	#scrivo tutti i campi popup
+	foreach $campo (@campi_popup) {
+		print TR(riga_popup($campo));
+	}
+	
+</pre>
+</tt>
+	
+ove <tt>riga_text</tt> e <tt>riga_popup</tt> sono
+definite nel modo seguente:
+<tt>
+<pre>
+
+#scrive una riga della tabella che corrisponde ad un campo text
+sub riga_text{
+
+	$nome_campo = shift;
+
+	return (td($left,   strong($nome_campo)), 
+		td($right,  textfield(-name=>$nome_campo, -size=>'20'))
+	);
+}
+
+#scrive una riga della tabella che corrisponde ad un campo popup
+sub riga_popup{
+
+	$car     = shift;
+	$nome    = $$car[0];
+	$valori  = $$car[1];
+	$default = $$car[2];
+
+	return( td($left, strong($nome)), 
+		td($right, popup_menu(-name=>    $nome,
+			      	      -values=>  $valori,
+			              -default=> $default))
+      );
+
+}
+
+</tt>
+</pre>
+
+	Lo script ottenuto pu&ograve; essere 
+	<a href=gestione2.pl.html>visto</a> e 
+	<a href=gestione2.pl>scaricato</a>.
+
+<p>
+
+<li><b>Aggiungiamo i cookie.</b>
+<p>
+Ogni utente della form pu&ograve; indicare il colore preferito 
+per lo sfondo della form. Il valore viene inviato come 
+<i>cookie</i> al browser  che lo passer&agrave; allo script 
+ad invocazioni successive.
+
+<p> 
+
+Il <i>cookie</i> &egrave; letto e passato usando la funzione 
+<tt>cookie</tt> del modulo CGI.
+
+<tt>
+<pre>
+
+	$colore = param('Colore') || cookie('Colore') || 'white';
+	$cookie = cookie( -name    =>   'Colore',
+		          -value   =>    $colore,
+	                  -expires =>   '+3d');
+	print header(-cookie => $cookie);
+
+</tt>
+</pre>
+Per permettere all'utente di scegliere il colore &egrave; 
+stato introdotto un nuovo campo <tt>popup</tt>
+
+
+
+<tt>
+<pre>
+
+	# elenco dei campi popup
+	# per ogni campo e' riportato un puntatore ad array contenente 
+	# il come del campo 
+	# un puntatore ad array dei valori
+	# il valore di default
+	$voti_array   = ['18', '19', '20', '21', '22', '23', '24', 
+			 '25', '26', '27', '28', '29', '30'];
+	$colori_array = ['white', 'yellow', 'green', 'lightblue'];
+	@campi_popup  = (['Voto', $voti_array, '18'], 
+                        ['Colore', $colori_array, 'white']);
+
+</tt>
+</pre>
+
+	Lo script ottenuto pu&ograve; essere 
+	<a href=gestione3.pl.html>visto</a> e 
+	<a href=gestione3.pl>scaricato</a>.
+
+<p>
+
+<li><b>Esami registrati sono memorizzati in un hash su file</b>.
+<p>
+Gli esami di ogni studenti sono memorizzati in un hash indicizzato 
+dai campi i cui nomi sono nell'array 
+<tt>@campi_chiave</tt> separati dal carattere <tt>#</tt>. 
+
+Per ogni chiave sono riportati i campi riportati nell'array 
+<tt>@campi_valore</tt> separati dal carattere <tt>#</tt>. 
+Differenti esami corrispondenti alla stessa chiave sono
+concatenati usando il carattere <tt>%</tt> come separatore.
+
+La seguente procedura registra un esame.
+
+<pre>
+<tt>
+
+sub registra{
+
+	tie (%voti, 'SDBM_File', 'voti', O_RDWR|O_CREAT, 0640);
+
+	$chiave = '';
+	foreach $variabile (@campi_chiave){
+		if ($chiave eq ''){
+			$chiave = param($variabile);
+		} else {
+			$chiave = $chiave . "#" . param($variabile);
+		}
+	}
+
+	$valore = '';
+	foreach $variabile (@campi_valore){
+		if ($valore eq ''){
+			$valore = param($variabile);
+		} else {
+			$valore = $valore . "#" . param($variabile);
+		}
+	}
+
+	if ($voti{"$chiave"} eq ''){
+		$voti{"$chiave"} = $valore; 
+	} else {
+		$voti{"$chiave"} = $voti{"$chiave"} . "%" . $valore;
+	}
+
+	untie %voti;
+	
+}
+
+</tt>
+</pre>
+
+Inoltre a secondo di quali campi sono stati 
+riempiti nella form lo script esegue differenti operazioni.
+Pi&ugrave; precisamente:
+<ol>
+<li> se tutti i campi dell'array 
+<tt>@campi_richiesti</tt> sono presenti allora si effettua una 
+registrazione.
+<li>se manca un campo dell'array <tt>@campi_richiesti</tt> ma 
+sono presenti tutti i campi dell'array <tt>@campi_chiave</tt> 
+allora si  effettua una <i>lookup</i>
+(tutti gli esami corrispondenti alla chiave sono visualizzati).
+<li> altrimenti &egrave; generata  la form.
+</ol>
+
+<pre>
+<tt>
+
+#se manca un campo richiesto stampo la forma e ricomincio
+foreach $campo (@campi_richiesti){
+	next if param($campo); #vedo se i campi per la chiave sono presenti
+	foreach $query (@campi_chiave){	
+		next if param($query);
+		&genera_form; #manca un campo per formare la chiave
+		print end_html;
+		exit;
+	} #manca un campo ma ci sono tutti i campi_chiave
+	#costruisco la chiave
+	$chiave = '';
+	foreach $variabile (@campi_chiave){
+		if ($chiave eq ''){
+			$chiave = param($variabile);
+		} else {
+			$chiave = $chiave . "#" . param($variabile);
+		}
+	}
+	stampa_valori($chiave);
+	return;
+
+}#ci sono tutti i campi
+&registra;
+
+</tt>
+</pre>
+
+
+	Lo script ottenuto pu&ograve; essere 
+	<a href=gestione4.pl.html>visto</a> e 
+	<a href=gestione4.pl>scaricato</a>.
+
+
+<p>
+
+<li><b>La funzione <tt>costruisci</tt></b>.
+<p>
+Abbiamo aggiunto la funzione <tt>costruisci</tt> che 
+riceve in input il riferimento ad una lista di campi e 
+concatena i valori corrispondenti usando <tt>#</tt> come 
+separatore.
+
+
+<pre>
+<tt>
+
+sub costruisci{
+
+	$lista  = shift;
+	$chiave = '';
+	foreach $variabile (@$lista){
+		if ($chiave eq ''){
+			$chiave = param($variabile);
+		} else {
+			$chiave = $chiave . "#" . param($variabile);
+		}
+	}
+	return($chiave);
+}
+
+</tt>
+</pre>
+
+	Lo script ottenuto pu&ograve; essere 
+	<a href=gestione5.pl.html>visto</a> e 
+	<a href=gestione5.pl>scaricato</a>.
+
+
+<p>
+

@@ -1,0 +1,9 @@
+Il file checkopts.c contiene un programma per verificare quali opzioni del 
+socket sono supportate e quali sono i valori di default.
+
+Il file sockopt.c contiene un programma che consente di scoprire il
+Maximum Segment Size.
+
+Il file rcvbufset.c contiene un programma che consente di settare la dimensione
+del buffer di ricezione del socket. Il programma verifica come varia la
+dimensione del buffer e del MSS anche dopo aver effettuato una connect.

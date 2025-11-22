@@ -1,0 +1,11 @@
+Esempio di server UDP concorrente.
+Il server accetta un intero dal client e restituiscce il velore incrementato.
+
+Per ogni richiesta che arriva da un client il server crea un processo figlio.
+Il figlio crea un nuovo socket effettua la comunicazione con il client e poi
+richiude il socket prima di uscire.
+Inizialmente client e server si scambiano due stringhe fissate per avviare
+il protocollo (RICHIESTA e VABENE).
+
+Il file dg_incr.c contiene l'implementazione del server.
+Il file dg_cli.c contiene l'implementazione del client.

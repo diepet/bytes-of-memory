@@ -1,0 +1,13 @@
+Esempio di client TCP utilizzante un socket non bloccante.
+Il client ed il server implementano il servizio di echo.
+
+Il file str_clinobl.c contiene l'implementazione del client che utilizza
+descrittori non bloccanti per operare sul socket e su standard input e standard output. Il client utilizza la select e la shutdown.
+
+Il file str_clifork.c implementa le stesse funzionalità utilizzando la fork
+invece che l'IO non bloccante.
+
+Il file clientconn.c contiene l'implementazione di un client che utilizza
+una connect non bloccante. L'implementazione della connect si trova nel file 
+connect_nobl.c.
+

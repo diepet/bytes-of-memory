@@ -1,0 +1,49 @@
+                             REGOLAMENTO DEL POKER
+                             ---------------------
+
+ Le carte che si utilizzano per il gioco del poker vanno, in ordine
+ crescente, dal sette all'asso:
+ 7 - 8 - 9 - 10 - JACK - QUEEN - KING - ASSO
+ 
+ Ed i quattro semi delle carte sono in ordine decrescente: 
+ CUORI - QUADRI - FIORI - PICCHE
+
+ I punti sono distribuiti, in ordine crescente, nel modo seguente:
+
+ COPPIA = due carte dello stesso valore;
+ DOPPIA COPPIA = due coppie;
+ TRIS = tre carte dello stesso valore;
+ SCALA = cinque carte in ordine crescente;
+ FULL = tris pi—  una coppia;
+ POKER = quattro carte dello stesso valore;
+ COLORE = cinque carte dello stesso seme;
+ SCALA REALE = cinque carte dello stesso seme in ordine crescente.
+
+ A parit… di punteggio si guarda al valore; a parit… di valore al seme.
+
+ COME GIOCARE:
+ Inizialmente i giocatori decidono quanti soldi cambiare e ad entrambi
+ vengono sottratti, ad ogni mano, 50 dollari, che vengono depositati nel
+ piatto.
+ Si distribuiscono cinque carte a entrambi i giocatori; il primo che pu• 
+ scegliere Š quello che non distribuisce le carte. Questi pu• aprire se 
+ ha almeno una coppia di Jack. A questo punto decide se vuole aprire o
+ meno. In caso affermativo decide di quanto aprire e l'altro giocatore
+ sceglie se:
+ 1. Accettare (ossia mettere nel piatto la puntata);
+ 2. Rilanciare (ossia mettere nel piatto oltre la puntata un'altra cifra);
+ 3. Abbandonare (ossia decidere se continuare a giocare, in caso affermativo
+                 si ridanno le carte).
+ Se il giocatore decide di accettare o di rilanciare si possono cambiare
+ da un minimo di zero carte a un massimo di quattro carte. Dopo che sono
+ state cambiate le carte, chi ha aperto deve scegliere se:
+ 1. Chip (ossia si scoprono le carte senza puntare niente);
+ 2. Parola (ossia il piatto rimane inassegnato e si distribuiscono nuovamente 
+            le carte);
+ 3. Rilancio (ossia si puntano dei soldi).
+ Se il giocatore che aveva aperto dice: 
+ "chip"  l'altro pu• decidere tra "chip" e "rilancio";
+ "parola" l'altro pu• decidere tra "parola" e "rilancio";
+ "rilancio" l'altro pu• decidere tra "rilancio" e "vedo"(se dice "vedo"
+  mette i soldi e si scoprono le carte).
+

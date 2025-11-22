@@ -1,0 +1,8 @@
+Esempio di client server in cui il server calcola il valore di una funzione
+in base agli input forniti dall'utente.
+
+Il server accetta due interi e ne calcola la somma.
+Il passaggio delle informazioni tra client e server avviene sempre utilizzando
+stringhe di caratteri. Ogni endpoint converte i dati ricevuti da stringhe a
+interi con sscanf e da interi a stringhe con la sprintf.
+

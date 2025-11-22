@@ -1,0 +1,4 @@
+Esempio di client e server con socket UNIX domain.
+Client e server implementano il servizio echo usando socket orientati
+al flusso (simili a TCP).
+

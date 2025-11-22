@@ -1,0 +1,22 @@
+Esempio di client e server che implementano il servizio di echo
+usando socket UDP.
+
+Il file udpclient.c contiene l'implementazione di un client UDP che
+utilizza la funzione dg_cli. Il client verifica se la risposta è arrivata
+dall'host giusto.
+
+Il file dg_cliconnect.c contiene un'implementazione del client che utilizza
+la connect per creare un socket UDP connesso.
+
+Il file udpserver.c contiene l'implementazione di un server UDP che 
+utilizza la funzione dg_echo.
+
+Il file countcli.c contiene l'implementazione di un client che utilizza 
+la funzione dg_loop per spedire una sequenza di stringhe al server (senza eco).
+
+Il file countsrv.c contiene l'implementazione di un server che conta il numero 
+di datagram ricevuti e stampa il risultato quando termina l'esecuzione. Il 
+server gestisce il segnale SIGINT.
+
+Il file serselect.c contiene l'implementazione di un server echo che utilizza la
+select per offrire il servizio sia su una porta UDP che su una porta TCP.

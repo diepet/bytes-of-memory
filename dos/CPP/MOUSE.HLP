@@ -1,0 +1,79 @@
+unsigned char mouse.Exists()	// controllo mouse
+unsigned char mouse.Visible()	// controlla se il cursore Š visibile
+unsigned char mouse.Buttons()   // restituisce il numero dei pulsanti mouse
+unsigned char mouse.Button()    /* restituisce lo stato dei pulsanti del
+				   mouse, di shift, di alt, di ctrl
+				   (usare prima mouse.Position())
+				   0x01  Left Button
+				   0x02  Right Button
+				   0x04  Center Button
+				   0x08  Either Button
+				   0x10  Right Shift Key
+				   0x20  Left Shift Key
+				   0x40  Alt Key
+				   0x80  Ctrl Key
+				*/
+void mouse.Enable()		// attiva mouse
+void mouse.Disable()		// disattiva mouse
+void mouse.Show()		// mostra mouse
+void mouse.Hide()		// nascondi mouse
+void mouse.Position()		// legge le posizioni x, y e stato pulsanti
+int mouse.xPos()		// restituisce posizione x
+int mouse.yPos()		// restituisce posizione y
+void mouse.Motion()		/* legge la distanza in mickey dall' ultima
+				   volta in cui Š stata chiamata.
+				   Utilizzare mouse.xCount(), mouse.yCount()
+				   per leggere questi dati
+				*/
+int mouse.xCount()		/* restituisce lo distanza x dall'ultima
+				   lettura. Quindi serve per sapere se il
+				   mouse si Š mosso
+				*/
+int mouse.yCount()		/* restituisce lo distanza y dall'ultima
+				   lettura. Quindi serve per sapere se il
+				   mouse si Š mosso
+				*/
+void mouse.move(int x, int y)	// muove la posizione del mouse in x, y
+int mouse.Pressed(int mbutton)  /* indica se un pulsante del mouse Š stato
+				   premuto dall'ultima volta che Š stata
+				   chiamata questa funzione
+				   mbutton :
+					     0    LEFTBUTTON
+					     1    RIGHTBUTTON
+					     2    CENTERBUTTON
+				*/
+int mouse.Released(int mbutton) /* indica se un pulsante del mouse Š stato
+				   rilasciato dall'ultima volta che Š stata
+				   chiamata questa funzione
+				   mbutton :
+					     0    LEFTBUTTON
+					     1    RIGHTBUTTON
+					     2    CENTERBUTTON
+				*/
+unsigned char mouse.LB_Dn()   // restituisce lo stato del pulsante sinistro
+unsigned char mouse.RB_Dn()   // restituisce lo stato del pulsante destro
+unsigned char mouse.CB_Dn()   // restituisce lo stato del pulsante centrale
+void mouse.xLimit(int m, int M) // limiti minimi e massimi di x
+void mouse.yLimit(int m, int M) // limiti minimi e massimi di y
+void mouse.SetTextCursor(TextCursor& cursor) // setta il cursore del testo
+void mouse.SetGraphicCursor(GraphicCursor& cursor)//setta il cursore grafico
+void mouse.MickToPix(int horiz, int vert)  // regola velocit… mouse
+void mouse.SetSpeedThreshold(int speed) /* raggiunto il numero raddoppia la
+					   velocit…
+					*/
+void mouse.SetClickThreshold(int) /* raggiunto il numero raddoppia la
+				     velocit…
+				  */
+int mouse.MultiClick(int mbutton) /* restituisce il numero dei multi-click
+				     di mbutton
+				  */
+int mouse.DoubleClick(int mbutton)// controlla se mbutton Š doppio-cliccato
+void mouse.ClearClick(int mbutton)// resetta il multi-click di mbutton
+int mouse.InBox(int left, int top, int right, int bottom)
+				  /* controlla se il cursore si trova nel
+				     rettangolo (left, top, right, bottom)
+				  */
+int mouse.Exclude(int left, int top, int right, int bottom)
+				  /* esclude il mouse se va in questo
+				     rettangolo (left, top, right, bottom)
+				  */

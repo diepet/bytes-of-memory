@@ -1,0 +1,14 @@
+Esempio di programma client-server che si interfaccia con il DNS
+utilizzando le funzioni gethostbyname e getservbyname.
+
+Il file daytimecli.c contiene l'implementazione del client. Il client prende sulla linea di comando il nome dell'host su cui gira il server ed il nome del 
+servizio a cui vuole collegarsi.
+
+Il file daytimesrv.c contiene l'implementazione del server che gira sulla 
+porta 13 (daytime). Per lanciare il server bisogna avere i privilegi di root
+perchè effettua il bind su una porta riservata. In alternativa, si può lanciare
+il server su un'altra porta nota la client.
+
+Il file hostent.c contiene l'implementazione di un programma che accetta
+sulla linea di comando una lista di nomi e stampa i contenuti delle strutture
+hostent restituiti dalla gethostbyname.

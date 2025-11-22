@@ -1,0 +1,52 @@
+Un servizio di prenotazione esami
+
+Si progetti ed implementi in linguaggio C usando Remote Procedure Calls
+un'applicazione client-server in cui il server offre un mini servizio di
+prenotazione alle prove di Programmazione su Reti.
+Il server mantiene una serie di record ciascuno riguardante una
+prenotazione. Ad ogni prenotazione sono associate le seguenti informazioni:
+nome, cognome, matricola e data per cui vale la prenotazione. Il server
+fornisce i seguenti servizi:
+
+  1. NuovaData che, ricevendo una data, un intero e la password del gestore,
+     crea una nuova data d'esame.
+  2. Disponibili che, ricevendo una data e la password del gestore,
+     restituisce la disponibilità per la data specificata.
+  3. Cerca che, ricevendo il nome ed il cognome di uno studente,
+     restituisce, se esiste, la data per la quale risulta prenotato.
+  4. Prenota che, ricevendo nome, cognome, matricola e data, prenota lo
+     studente per la data specificata se vi è ancora disponibilità.
+
+La password del gestore è UltimaProva.
+Il client legge l'input da linea di comando, richiede il servizio al server,
+stampa quanto ricevuto su standard output (in modo facilmente leggibile) e
+termina la sua esecuzione. I dati sono passati al client su linea di comando
+e variano a seconda del servizio richiesto come di seguito riportato.
+
+  1. Servizio NuovaData.
+        o Nome del server.
+        o Codice del servizio: n.
+        o Data.
+        o Password.
+  2. Servizio Disponibili
+        o Nome del server.
+        o Codice del servizio: d.
+        o Data.
+        o Disponibilità iniziale.
+        o Password.
+  3. Servizio Cerca
+        o Nome del server.
+        o Codice del servizio: c.
+        o Nome dello studente.
+        o Cognome dello studente.
+  4. Servizio Prenota
+        o Nome del server.
+        o Codice del servizio: p.
+        o Nome dello studente.
+        o Cognome dello studente.
+        o Matricola dello studente.
+        o Data.
+
+Si può assumere che ogni cognome ed ogni nome siano lunghi meno di 15
+caratteri.
+Una possibile soluzione si trova qui.

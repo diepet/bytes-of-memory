@@ -1,0 +1,83 @@
+<html>
+<head> <title>Prenotazione per Prog. su Reti</title></head>
+<body bgcolor="white">
+<h1>Registrazione esame</h1>
+<p>
+
+<form name=submission 
+	metodo="GET"
+        action="http://testcgi.dia.unisa.it/cgi-bin/registra.pl">
+
+<center>
+<table border="0" cellpadding="4" cellspacing="3" width="50%">
+
+<tr>
+	<td width="30%" bgcolor="#c2c2c2" align=right> 
+		<strong>Cognome</strong> </td>
+	<td width="70%" bgcolor="#c2c2c2" align=left> 
+		<input type="text" name="cognome" size=20></td>
+</tr>
+
+<tr>
+	<td width="30%" bgcolor="#c2c2c2" align=right> 
+		<strong>Nome</strong> </td>
+	<td width="70%" bgcolor="#c2c2c2" align=left> 
+		<input type="text" name="nome" size=20></td>
+</tr>
+
+<tr>
+	<td width="30%" bgcolor="#c2c2c2" align=right> 
+		<strong>Matricola <br></strong> </td>
+	<td width="70%" bgcolor="#c2c2c2" align=left> 
+		<input type="text" name="matricola" size=7></td>
+</tr>
+
+<tr>
+	<td width="30%" bgcolor="#c2c2c2" align=right> 
+		<strong>Esame <br></strong> </td>
+	<td width="70%" bgcolor="#c2c2c2" align=left> 
+		<input type="text" name="esame" size=20></td>
+</tr>
+
+<tr>
+	<td width="30%" bgcolor="#c2c2c2" align=right> 
+		<strong>Voto <br></strong> </td>
+	<td width="70%" bgcolor="#c2c2c2" align=left> 
+		<select name="voto">
+			<option selected value="18">18
+			<option value="19">19
+			<option value="20">20
+			<option value="21">21
+			<option value="22">22
+			<option value="23">23
+			<option value="24">24
+			<option value="25">25
+			<option value="26">26
+			<option value="27">27
+			<option value="28">28
+			<option value="29">29
+			<option value="30">30
+			<option value="31">30 e lode
+		</select>
+</tr>
+
+</table>
+
+<hr>
+<center>
+<input type="submit" value="Registra">
+<input type="reset" value="Ricomincia">  
+</center>
+</form>
+
+
+<p>&nbsp;<p>
+
+<form name=calcola_media
+	metodo="GET"
+        action="http://testcgi.dia.unisa.it/cgi-bin/media.pl">
+<center>
+<input type="submit" value="Calcola Media"> 
+</center>
+</form>
+

@@ -1,0 +1,4 @@
+Esempio di programma client/server che implementa il servizio echo utilizzando
+la select e la shutdown.
+
+Il client utilizza la shutdown per chiudere la connessione con il server.

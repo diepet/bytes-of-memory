@@ -1,0 +1,109 @@
+<title>Programmazione su Reti</title>
+<BODY BGCOLOR="FFFFFF" TEXT="000000" LINK="0000FF" VLINK="0000FF">
+
+<h1>Programmazione II: Programmazione su reti</h1>
+<h2>Esercizi raccomandati</h2>
+<p>
+&nbsp;
+<p>
+In questa pagina elenco alcuni esercizi che gli studenti interessati
+possono risolvere. E' mia intenzione pubblicare le migliori soluzioni 
+proposte dagli studenti e, forse, una mia proposta (ottenuta magari 
+rielabolando le migliori soluzioni degli studenti).
+Alcuni esercizi sono vaghi nella loro formulazione e parte
+dell'esercizio consiste nel comprendere cosa &egrave; possibile
+fare.
+Gli studenti possono ottenere credito per le soluzioni proposte
+a patto di permettermi di pubblicarne il codice e di permettere
+agli altri studenti di utilizzarlo.
+
+<h3>Client RPC Universale</h3>
+Un client universale per RPC &egrave; un client RPC che 
+deve essere in grado di richiedere servizi ad un qualsiasi 
+server RPC che fornisca un servizio (denominato servizio di 
+<i>lista servizi</i>) che elenchi tutti i servizi offerti dal server.
+Il funzionamento del client &egrave; descritto nel modo seguente:
+<ol>
+<li> il client riceve l'indirizzo, 
+	il numero di procedura e di versione del server;
+<li> il client richiede i servizi al server 
+	(invocando la procedura di <i>lista servizi</i>);
+<li> il client elenca e servizi e chiede all'utente quale servizio
+intende richiedere;
+<li>il client richiede i valori di input relativi al servizio 
+richiesto;
+<li>il client invoca il servizio richiesto dall'utente passando 
+l'input ricevuto e specificando i filtri per l'input e per l'output.
+</ol>
+La principale difficolt&agrave; che si incontra nel progettare 
+il client universale per RPC consiste nel fatto che il client
+si trover&agrave; a dover manipolare tipi di 
+dati che sono determinati a run-time (come effetto della scelta
+di servizio da eseguire) e per cui il filtro XDR potrebbe non 
+essere disponibile a compile-time.
+<br>
+Presentiamo di seguito una sequenza di soluzioni parziali al 
+problema che vanno dalla pi&ugrave; semplice alla pi&ugrave; 
+sofisticata.
+
+<ol>
+<li>
+<b>Solo tipi primitivi.</b>
+<br>
+In prima istanza ci accontentiamo di poter invocare solo servizi 
+che ricevono come input e restituiscono come output dati di 
+tipi primitivi. Il tipo di un argomento (di input o di output)
+ad un servizio &egrave; specificato dal server nella sua risposta 
+alla richiesta di servizio <i>lista servizi</i>.
+
+<li>
+<b>Shared object locali.</b>
+<br>
+Per poter trattare tipi di dati non primitivi, il server identifica 
+il tipo di dati di un argomento mediante uno 
+<i>shared object</i> che contiene metodi per 
+effettuare l'input (da uno stream), effettuare l'output 
+(in uno stream), allocare spazio per un nuovo oggetto ed
+il filtro XDR.
+Il client apre lo shared object e 
+legge i simboli delle funzioni che intende adoperare.
+Per tipi strutturati lo shared object include anche
+metodi per leggere e scrivere i vari campi dell'oggetto.
+
+<li>
+<b>Shared object remoti.</b>
+<br>
+Nel caso in cui il client non abbia accesso allo shared object, 
+questo pu&ograve; essere richiesto al server.
+Questo approccio richiede compatibilit&agrave; a livello di binari 
+tra il client ed il server.
+
+<li>
+<b>Oltre?</b> 
+<br>
+Pare che abbiamo sfruttato al limite il linguaggio C e che
+non ci sia nessun altro modo per rendere il client
+universale ancora pi&ugrave; generale.
+Suggerimenti?
+
+
+
+</ol>
+
+
+<h3>Server RPC universale</h3>
+Pensiamo a come poter rendere <i>universale</i> un server.
+Una linea da seguire potrebbe essere quella di permettere ad un 
+server di accettare a <i>run-time</i> nuovi servizi da offrire 
+ai client. I servizi possono essere identificati da 
+<i>shared object</i> che contengono metodi per eseguire
+il servizio e per filtrare i parametri.
+Forse esistono altri modi per rendere universale un server.
+Suggerimenti?
+
+<h3>Interfaccia con il portmapper</h3>
+Il portmapper &egrave; un semplice server RPC. Scrivere un 
+client che lo interroghi e che listi informazioni sulle applicazioni
+RPC presenti sull'host usando le normali API per RPC da lato client
+(ad esempio, <tt>callrpc</tt>).
+

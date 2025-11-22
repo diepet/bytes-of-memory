@@ -1,0 +1,2496 @@
+{\rtf1\ansi\ansicpg1252\uc1 \deff11\deflang1033\deflangfe1040{\fonttbl{\f0\froman\fcharset0\fprq2{\*\panose 02020603050405020304}Times New Roman;}{\f1\fswiss\fcharset0\fprq2{\*\panose 020b0604020202020204}Arial;}
+{\f2\fmodern\fcharset0\fprq1{\*\panose 02070309020205020404}Courier New;}{\f3\froman\fcharset2\fprq2{\*\panose 05050102010706020507}Symbol;}{\f4\froman\fcharset0\fprq2{\*\panose 00000000000000000000}Times;}
+{\f5\fswiss\fcharset0\fprq2{\*\panose 00000000000000000000}Helvetica;}{\f6\fmodern\fcharset0\fprq1{\*\panose 00000000000000000000}Courier;}{\f7\fswiss\fcharset0\fprq2{\*\panose 00000000000000000000}Geneva;}
+{\f8\froman\fcharset0\fprq2{\*\panose 00000000000000000000}Tms Rmn;}{\f9\fswiss\fcharset0\fprq2{\*\panose 00000000000000000000}Helv;}{\f10\froman\fcharset0\fprq2{\*\panose 00000000000000000000}MS Serif;}
+{\f11\fswiss\fcharset0\fprq2{\*\panose 00000000000000000000}MS Sans Serif;}{\f12\froman\fcharset0\fprq2{\*\panose 00000000000000000000}New York;}{\f13\fswiss\fcharset0\fprq2{\*\panose 00000000000000000000}System;}
+{\f14\fnil\fcharset2\fprq2{\*\panose 05000000000000000000}Wingdings;}{\f15\fswiss\fcharset0\fprq2{\*\panose 020b0604030504040204}Tahoma;}{\f16\froman\fcharset238\fprq2{\*\panose 00000000000000000000}Times New Roman CE;}
+{\f17\froman\fcharset204\fprq2{\*\panose 00000000000000000000}Times New Roman Cyr;}{\f18\froman\fcharset161\fprq2{\*\panose 00000000000000000000}Times New Roman Greek;}{\f19\froman\fcharset162\fprq2{\*\panose 00000000000000000000}Times New Roman Tur;}
+{\f20\froman\fcharset186\fprq2{\*\panose 00000000000000000000}Times New Roman Baltic;}{\f21\fmodern\fcharset238\fprq1{\*\panose 00000000000000000000}Courier New CE;}{\f22\fmodern\fcharset204\fprq1{\*\panose 00000000000000000000}Courier New Cyr;}
+{\f23\fmodern\fcharset161\fprq1{\*\panose 00000000000000000000}Courier New Greek;}{\f24\fmodern\fcharset162\fprq1{\*\panose 00000000000000000000}Courier New Tur;}{\f25\fmodern\fcharset186\fprq1{\*\panose 00000000000000000000}Courier New Baltic;}
+{\f26\fnil\fcharset2\fprq2{\*\panose 00000000000000000000}Marlett;}{\f27\fdecor\fcharset0\fprq2{\*\panose 04040604020b02020304}LcdD;}{\f28\fswiss\fcharset0\fprq2{\*\panose 020b0506020202030204}Arial Narrow;}
+{\f29\froman\fcharset0\fprq2{\*\panose 02020404030301010803}Garamond;}{\f30\fswiss\fcharset0\fprq2{\*\panose 020b0504020203020204}News Gothic MT;}{\f31\fscript\fcharset0\fprq2{\*\panose 03010101010101010101}Lucida Handwriting;}
+{\f32\fswiss\fcharset0\fprq2{\*\panose 020b0602030504090204}Lucida Sans;}{\f33\fswiss\fcharset0\fprq2{\*\panose 020b0602030504020204}Lucida Sans Unicode;}{\f34\froman\fcharset0\fprq2{\*\panose 02040602050305030304}Book Antiqua;}
+{\f35\fswiss\fcharset0\fprq2{\*\panose 020b0502020202020204}Century Gothic;}{\f36\fmodern\fcharset0\fprq1{\*\panose 02010509020102010303}OCR A Extended;}{\f37\froman\fcharset0\fprq2{\*\panose 02040603050505030304}Calisto MT;}
+{\f38\fswiss\fcharset0\fprq2{\*\panose 020b0306030101010103}Abadi MT Condensed Light;}{\f39\fswiss\fcharset0\fprq2{\*\panose 020e0705020206020404}Copperplate Gothic Bold;}
+{\f40\fswiss\fcharset0\fprq2{\*\panose 020e0507020206020404}Copperplate Gothic Light;}{\f41\fscript\fcharset0\fprq2{\*\panose 030f0702030302020204}Comic Sans MS;}{\f42\fmodern\fcharset0\fprq1{\*\panose 020b0609040504020204}Lucida Console;}
+{\f43\fswiss\fcharset0\fprq2{\*\panose 020b0a04020102020204}Arial Black;}{\f44\fswiss\fcharset0\fprq2{\*\panose 020b0806030902050204}Impact;}{\f45\fswiss\fcharset0\fprq2{\*\panose 020b0604030504040204}Verdana;}
+{\f46\fnil\fcharset0\fprq2{\*\panose 00000102000000010000}Arial MT Black;}{\f47\fscript\fcharset0\fprq2{\*\panose 03060802030402020204}Benguiat Frisky ATT;}{\f48\froman\fcharset0\fprq2{\*\panose 02070a04080905020204}Poster Bodoni ATT;}
+{\f49\fswiss\fcharset0\fprq2{\*\panose 020b0602010101010203}Gill Sans MT Shadow;}{\f50\froman\fcharset0\fprq2{\*\panose 02040702050305020303}Goudy Old Style ATT;}{\f51\fscript\fcharset0\fprq2{\*\panose 03020402050402020203}Graphite Light ATT;}
+{\f52\fscript\fcharset0\fprq2{\*\panose 03020402030402020203}Graphite Light Narrow ATT;}{\f53\fscript\fcharset0\fprq2{\*\panose 03010604040201010104}Lucida Casual;}{\f54\fnil\fcharset2\fprq2{\*\panose 05010101010101010101}Milestones;}
+{\f55\fscript\fcharset0\fprq2{\*\panose 03080602040406080b04}Phyllis ATT;}{\f56\fscript\fcharset0\fprq2{\*\panose 03030602040407090b05}Signet Roundhand ATT;}{\f57\fnil\fcharset2\fprq2{\*\panose 01010601010101010101}Monotype Sorts;}
+{\f148\fswiss\fcharset238\fprq2 Tahoma CE;}{\f149\fswiss\fcharset204\fprq2 Tahoma Cyr;}{\f151\fswiss\fcharset161\fprq2 Tahoma Greek;}{\f152\fswiss\fcharset162\fprq2 Tahoma Tur;}{\f153\fswiss\fcharset186\fprq2 Tahoma Baltic;}
+{\f224\fdecor\fcharset162\fprq2 LcdD Tur;}{\f226\fswiss\fcharset238\fprq2 Arial Narrow CE;}{\f227\fswiss\fcharset204\fprq2 Arial Narrow Cyr;}{\f229\fswiss\fcharset161\fprq2 Arial Narrow Greek;}{\f230\fswiss\fcharset162\fprq2 Arial Narrow Tur;}
+{\f231\fswiss\fcharset186\fprq2 Arial Narrow Baltic;}{\f232\froman\fcharset238\fprq2 Garamond CE;}{\f233\froman\fcharset204\fprq2 Garamond Cyr;}{\f235\froman\fcharset161\fprq2 Garamond Greek;}{\f236\froman\fcharset162\fprq2 Garamond Tur;}
+{\f237\froman\fcharset186\fprq2 Garamond Baltic;}{\f256\fswiss\fcharset238\fprq2 Lucida Sans Unicode CE;}{\f257\fswiss\fcharset204\fprq2 Lucida Sans Unicode Cyr;}{\f259\fswiss\fcharset161\fprq2 Lucida Sans Unicode Greek;}
+{\f260\fswiss\fcharset162\fprq2 Lucida Sans Unicode Tur;}{\f310\fmodern\fcharset238\fprq1 Lucida Console CE;}{\f311\fmodern\fcharset204\fprq1 Lucida Console Cyr;}{\f313\fmodern\fcharset161\fprq1 Lucida Console Greek;}
+{\f314\fmodern\fcharset162\fprq1 Lucida Console Tur;}{\f316\fswiss\fcharset238\fprq2 Arial Black CE;}{\f317\fswiss\fcharset204\fprq2 Arial Black Cyr;}{\f319\fswiss\fcharset161\fprq2 Arial Black Greek;}{\f320\fswiss\fcharset162\fprq2 Arial Black Tur;}
+{\f321\fswiss\fcharset186\fprq2 Arial Black Baltic;}{\f322\fswiss\fcharset238\fprq2 Impact CE;}{\f323\fswiss\fcharset204\fprq2 Impact Cyr;}{\f325\fswiss\fcharset161\fprq2 Impact Greek;}{\f326\fswiss\fcharset162\fprq2 Impact Tur;}
+{\f327\fswiss\fcharset186\fprq2 Impact Baltic;}{\f334\fnil\fcharset238\fprq2 Arial MT Black CE;}{\f338\fnil\fcharset162\fprq2 Arial MT Black Tur;}{\f340\fscript\fcharset238\fprq2 Benguiat Frisky ATT CE;}
+{\f344\fscript\fcharset162\fprq2 Benguiat Frisky ATT Tur;}{\f346\froman\fcharset238\fprq2 Poster Bodoni ATT CE;}{\f350\froman\fcharset162\fprq2 Poster Bodoni ATT Tur;}{\f352\fswiss\fcharset238\fprq2 Gill Sans MT Shadow CE;}
+{\f356\fswiss\fcharset162\fprq2 Gill Sans MT Shadow Tur;}{\f358\froman\fcharset238\fprq2 Goudy Old Style ATT CE;}{\f362\froman\fcharset162\fprq2 Goudy Old Style ATT Tur;}{\f364\fscript\fcharset238\fprq2 Graphite Light ATT CE;}
+{\f368\fscript\fcharset162\fprq2 Graphite Light ATT Tur;}{\f370\fscript\fcharset238\fprq2 Graphite Light Narrow ATT CE;}{\f374\fscript\fcharset162\fprq2 Graphite Light Narrow ATT Tur;}{\f376\fscript\fcharset238\fprq2 Lucida Casual CE;}
+{\f380\fscript\fcharset162\fprq2 Lucida Casual Tur;}{\f388\fscript\fcharset238\fprq2 Phyllis ATT CE;}{\f392\fscript\fcharset162\fprq2 Phyllis ATT Tur;}{\f394\fscript\fcharset238\fprq2 Signet Roundhand ATT CE;}
+{\f398\fscript\fcharset162\fprq2 Signet Roundhand ATT Tur;}}{\colortbl;\red0\green0\blue0;\red0\green0\blue255;\red0\green255\blue255;\red0\green255\blue0;\red255\green0\blue255;\red255\green0\blue0;\red255\green255\blue0;\red255\green255\blue255;
+\red0\green0\blue128;\red0\green128\blue128;\red0\green128\blue0;\red128\green0\blue128;\red128\green0\blue0;\red128\green128\blue0;\red128\green128\blue128;\red192\green192\blue192;}{\stylesheet{\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid \snext0 
+Normal;}{\s1\qc\ri49\keepn\nowidctlpar\widctlpar\outlinelevel0\adjustright \i\fs32\lang1040\cgrid \sbasedon0 \snext0 heading 1;}{\s2\qj\ri616\keepn\nowidctlpar\widctlpar\outlinelevel1\adjustright \b\fs28\ul\lang1040\cgrid \sbasedon0 \snext0 heading 2;}{
+\s3\qc\ri616\keepn\nowidctlpar\widctlpar\outlinelevel2\adjustright \b\fs36\lang1040\cgrid \sbasedon0 \snext0 heading 3;}{\s4\qc\ri616\keepn\nowidctlpar\widctlpar\outlinelevel3\adjustright \b\fs32\ul\lang1040\cgrid \sbasedon0 \snext0 heading 4;}{
+\s5\qc\ri616\keepn\nowidctlpar\widctlpar\outlinelevel4\adjustright \b\fs32\lang1040\cgrid \sbasedon0 \snext0 heading 5;}{\s6\qj\ri616\keepn\nowidctlpar\widctlpar\outlinelevel5\adjustright \fs32\ul\lang1040\cgrid \sbasedon0 \snext0 heading 6;}{
+\s7\qc\ri616\keepn\nowidctlpar\widctlpar\outlinelevel6\adjustright \b\fs28\lang1040\cgrid \sbasedon0 \snext0 heading 7;}{\s8\qc\ri616\keepn\nowidctlpar\widctlpar\outlinelevel7\adjustright \b\fs20\ul\lang1040\cgrid \sbasedon0 \snext0 heading 8;}{\*\cs10 
+\additive Default Paragraph Font;}{\s15\qj\ri49\nowidctlpar\widctlpar\adjustright \fs28\lang1040\cgrid \sbasedon0 \snext15 Body Text;}{\s16\qj\ri616\nowidctlpar\widctlpar\adjustright \fs28\lang1040\cgrid \sbasedon0 \snext16 Body Text 2;}{
+\s17\qj\ri616\nowidctlpar\widctlpar\adjustright \i\fs28\lang1040\cgrid \sbasedon0 \snext17 Body Text 3;}{\s18\nowidctlpar\widctlpar\adjustright \cbpat9 \f15\fs20\cgrid \sbasedon0 \snext18 Document Map;}{
+\s19\qj\li1560\ri616\nowidctlpar\widctlpar\adjustright \fs20\lang1040\cgrid \sbasedon0 \snext19 Block Text;}{\s20\qc\ri900\nowidctlpar\widctlpar\outlinelevel0\adjustright \b\fs32\lang1040\cgrid \sbasedon0 \snext20 Title;}{
+\s21\qj\ri900\nowidctlpar\widctlpar\tx9923\adjustright \fs28\lang1040\cgrid \sbasedon0 \snext21 Body Text 2;}}{\*\listtable{\list\listtemplateid-1\listsimple{\listlevel\levelnfc0\leveljc0\levelfollow0\levelstartat0\levelspace0\levelindent0{\leveltext
+\'01*;}{\levelnumbers;}}{\listname ;}\listid-2}{\list\listtemplateid68157455\listsimple{\listlevel\levelnfc0\leveljc0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\'02\'00.;}{\levelnumbers\'01;}\fi-360\li360\jclisttab\tx360 }{\listname 
+;}\listid386103065}{\list\listtemplateid68157455\listsimple{\listlevel\levelnfc0\leveljc0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\'02\'00.;}{\levelnumbers\'01;}\fi-360\li360\jclisttab\tx360 }{\listname ;}\listid1415779111}
+{\list\listtemplateid68157455\listsimple{\listlevel\levelnfc0\leveljc0\levelfollow0\levelstartat1\levelspace0\levelindent0{\leveltext\'02\'00.;}{\levelnumbers\'01;}\fi-360\li360\jclisttab\tx360 }{\listname ;}\listid2109504070}}{\*\listoverridetable
+{\listoverride\listid-2\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc23\leveljc0\levelfollow0\levelstartat0\levelold\levelspace0\levelindent720{\leveltext\'02\u-3913 ?\'00;}{\levelnumbers\'02;}\f3\fbias0 }}\ls1}
+{\listoverride\listid-2\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc23\leveljc0\levelfollow0\levelstartat0\levelold\levelspace0\levelindent720{\leveltext\'02\u-3913 ?\'00;}{\levelnumbers\'02;}\f3\fbias0 }}\ls2}
+{\listoverride\listid-2\listoverridecount1{\lfolevel\listoverrideformat{\listlevel\levelnfc23\leveljc0\levelfollow0\levelstartat0\levelold\levelspace0\levelindent720{\leveltext\'02\u-3913 ?\'00;}{\levelnumbers\'02;}\f3\fbias0 }}\ls3}
+{\listoverride\listid2109504070\listoverridecount0\ls4}{\listoverride\listid386103065\listoverridecount0\ls5}{\listoverride\listid1415779111\listoverridecount0\ls6}}{\*\revtbl {Unknown;}}{\info{\author Marisa Famiglietti}{\operator Marisa Famiglietti}
+{\creatim\yr1998\mo7\dy3\hr19\min27}{\revtim\yr1998\mo7\dy4\hr12\min29}{\version12}{\edmins141}{\nofpages41}{\nofwords11135}{\nofchars63473}{\*\company  }{\nofcharsws77949}{\vern69}}\margl1134\margr1134\margt1417\margb1134 
+\widowctrl\ftnbj\aendnotes\aftnstart0\hyphhotz0\aftnnar\lytprtmet\hyphcaps0\viewkind1\viewscale69\viewzk2\pgbrdrhead\pgbrdrfoot \fet0\sectd \linex0\headery709\footery709\colsx709\endnhere\sectdefaultcl {\*\pnseclvl1\pnucrm\pnstart1\pnindent720\pnhang
+{\pntxta .}}{\*\pnseclvl2\pnucltr\pnstart1\pnindent720\pnhang{\pntxta .}}{\*\pnseclvl3\pndec\pnstart1\pnindent720\pnhang{\pntxta .}}{\*\pnseclvl4\pnlcltr\pnstart1\pnindent720\pnhang{\pntxta )}}{\*\pnseclvl5\pndec\pnstart1\pnindent720\pnhang{\pntxtb (}
+{\pntxta )}}{\*\pnseclvl6\pnlcltr\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl7\pnlcrm\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl8\pnlcltr\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl9
+\pnlcrm\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}\pard\plain \s20\qc\ri900\nowidctlpar\widctlpar\outlinelevel0\adjustright \b\fs32\lang1040\cgrid Analisi dei requisiti
+\par \pard\plain \qc\ri900\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\b\f0\fs32\lang1040 
+\par }\pard \qc\ri900\nowidctlpar\widctlpar\outlinelevel0\adjustright {\i\f0\fs32\lang1040 Descrizione del problema
+\par }\pard \qj\ri900\nowidctlpar\widctlpar\tx9923\adjustright {\i\f0\fs32\lang1040 
+\par }\pard\plain \s21\qj\ri900\nowidctlpar\widctlpar\tx9923\adjustright \fs28\lang1040\cgrid 
+L'ufficio di orientamento matricole ogni anno spende tantissimo tempo per consulenze a studenti che devono preparare il loro piano di studi. Le richieste di consulenza che arrivano da parte degli studenti sono di due tipi:
+\par \pard\plain \qj\ri900\nowidctlpar\widctlpar\tx9923\adjustright \f11\fs20\cgrid {\f0\fs28\lang1040 
+\par {\pntext\pard\plain\s15 \fs28\cgrid \hich\af0\dbch\af0\loch\f0 1.\tab}}\pard\plain \s15\qj\fi-360\li360\ri900\nowidctlpar\widctlpar\jclisttab\tx360\tx9923{\*\pn \pnlvlbody\ilvl0\ls6\pnrnot0\pndec\pnstart1\pnindent360\pnhang{\pntxta .}}\ls6\adjustright 
+\fs28\lang1040\cgrid {Elaborare un piano di studi corretto dato l'indirizzo che lo studente vuole    seguire e la lista degli esami che desidera sostenere;
+\par }\pard\plain \qj\ri900\nowidctlpar\widctlpar\tx9923{\*\pn \pnlvlcont\ilvl0\ls0\pnrnot0\pndec }\adjustright \f11\fs20\cgrid {\f0\fs28\lang1040 
+\par {\pntext\pard\plain\fs28\cgrid \hich\af0\dbch\af0\loch\f0 2.\tab}}\pard \qj\fi-360\li360\ri900\nowidctlpar\widctlpar\jclisttab\tx360\tx9923{\*\pn \pnlvlbody\ilvl0\ls6\pnrnot0\pndec\pnstart1\pnindent360\pnhang{\pntxta .}}\ls6\adjustright {
+\f0\fs28\lang1040 Data la lista degli esami da sostenere e l'elenco delle propedeuticit\'e0 da rispettare, individuare un ordine in cui gli esami devono essere sostenuti.
+\par }\pard \qj\ri900\nowidctlpar\widctlpar\tx9923\adjustright {\f0\fs28\lang1040 
+\par 
+\par }\pard\plain \s1\qc\ri900\keepn\nowidctlpar\widctlpar\outlinelevel0\adjustright \i\fs32\lang1040\cgrid {Soluzione
+\par }\pard\plain \qj\ri900\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\f0\fs28\lang1040 
+\par }\pard\plain \s15\qj\ri900\nowidctlpar\widctlpar\adjustright \fs28\lang1040\cgrid {
+Per la risoluzione del primo punto, in base alle caratteristiche degli esami fondamentali, di indirizzo e complementari, la lista di esami (rappresentante un piano di studi corretto) che il programma deve restituire in output, viene costruita inserendo:
+
+\par {\pntext\pard\plain\f3\fs28\cgrid \loch\af3\dbch\af0\hich\f3 \'b7\tab}}\pard\plain \qj\fi-720\li720\ri900\nowidctlpar\widctlpar{\*\pn \pnlvlblt\ilvl0\ls1\pnrnot0\pnf3\pnindent720 {\pntxtb \'b7}}\ls1\adjustright \f11\fs20\cgrid {\f0\fs28\lang1040 
+gli esami scelti dall'utente (verificando la compatibilit\'e0 con l'indirizzo selezionato),
+\par {\pntext\pard\plain\f3\fs28\cgrid \loch\af3\dbch\af0\hich\f3 \'b7\tab}}\pard \qj\fi-720\li720\ri900\nowidctlpar\widctlpar{\*\pn \pnlvlblt\ilvl0\ls2\pnrnot0\pnf3\pnindent720 {\pntxtb \'b7}}\ls2\adjustright {\f0\fs28\lang1040 tutti gli esami fondamentali , 
+
+\par {\pntext\pard\plain\f3\fs28\cgrid \loch\af3\dbch\af0\hich\f3 \'b7\tab}}\pard \qj\fi-720\li720\ri900\nowidctlpar\widctlpar{\*\pn \pnlvlblt\ilvl0\ls3\pnrnot0\pnf3\pnindent720 {\pntxtb \'b7}}\ls3\adjustright {\f0\fs28\lang1040 almeno }{\i\f0\fs28\lang1040 d 
+}{\f0\fs28\lang1040 di indirizzo (dove }{\i\f0\fs28\lang1040 d }{\f0\fs28\lang1040 dipende dall'indirizzo scelto)  e gli esami complementari di indirizzo in numero da soddisfare il limite minimo di esami da superare per conseguire la laurea.
+\par }\pard \qj\ri900\nowidctlpar\widctlpar\adjustright {\f0\fs28\lang1040 
+\par }\pard\plain \s15\qj\ri900\nowidctlpar\widctlpar\adjustright \fs28\lang1040\cgrid {Il secondo punto pu\'f2 essere risolto effettuando un ORDINAMENTO TOPOLOGICO su un grafo (DAG) costruito in base alla lista di esami ed alle varie propedeuticit\'e0
+. Il grafo viene costruito in modo che ogni nodo rappresenti un esame ed a tale nodo vengono collegati, con verso degli archi entranti in esso, i nodi degli esami propedeutici.  
+\par }\pard\plain \qj\ri49\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\f0\fs28\lang1040 
+\par }\pard \ri-1392\nowidctlpar\widctlpar\adjustright {\f0\fs28\lang1040 
+\par 
+\par 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs28\lang1040 
+\par 
+\par }\pard\plain \s3\qc\ri616\keepn\nowidctlpar\widctlpar\outlinelevel2\adjustright \b\fs36\lang1040\cgrid {Formato dell'input
+\par }\pard\plain \qj\ri616\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\f0\fs28\lang1040 
+\par Il programma riceve in input due file : il file ESAMI ed il file INDIRIZZI. Il primo contiene tutti gli esami della facolt\'e0 con le relative propedeuticit\'e0, mentre il secondo contiene i vari indirizzi attivati presso la facolt\'e0
+ dove per ogni indirizzo sono specificati gli esami fondamentali, quelli di indirizzo e quelli complementari, inoltre per ogni indirizzo il file INDIRIZZI contiene il numero minimo di esami di indirizzo da inserire nel piano ( il parametro }{
+\i\f0\fs28\lang1040 d}{\f0\fs28\lang1040 ). 
+\par Vediamo in dettaglio come devono essere costituiti i due file:
+\par 
+\par }{\i\f0\fs28\lang1040 file ESAMI
+\par }{\f0\fs28\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs28\lang1040 In tale file ogni nome di esame deve essere compreso tra parentesi quadre 
+\par }\pard\plain \s16\qj\ri616\nowidctlpar\widctlpar\adjustright \fs28\lang1040\cgrid {( " [ nome_esame ] ") seguito dall'anno di appartenenza dello stesso. Subito sotto, per ogni riga successiva, vi \'e8 la lista degli esami propedeutici; vediamo un esempio:
+
+\par }\pard\plain \qj\ri616\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\f0\fs28\lang1040 
+\par [nome_esame_1]   1
+\par esame_propedeutico_1
+\par esame_propedeutico_2
+\par esame_propedeutico_3
+\par 
+\par [nome_esame_2]   4
+\par esame_propedeutico_1
+\par esame_propedeutico_4
+\par esame_propedeutico_6
+\par 
+\par }{\i\f0\fs28\lang1040 file INDIRIZZI
+\par }{\f0\fs28\lang1040 
+\par All'interno di questo file il nome dei vari indirizzi della facolt\'e0 devono essere racchiusi da parentesi quadre, nella riga successiva al nome dell'indirizzo vi \'e8
+ inserita la label #Fondamentali# e nelle righe successive l'elenco degli esami fondamentali .
+\par Successivamente abbiamo la label #Indirizzo# , seguita dal numero degli esami , e la rispettiva lista di esami. Infine vi \'e8
+ la label #Complementari# ,seguita lista di esami complementari. I nomi degli esami in questo file devono essere preceduti dal carattere '-' .
+\par 
+\par 
+\par 
+\par Esempio :
+\par                         [Nome_indirizzo_1 ]
+\par                         #Fondamentali#
+\par                         -esame_fond_1
+\par                         -esame_fond_2
+\par                         ..............
+\par                         .............. 
+\par 
+\par                         #Indirizzo#  d
+\par                         -esame_ind_1
+\par                         -esame_ind_2
+\par                         ..............
+\par                         .............. 
+\par                        
+\par                         #Complementari# 
+\par                         -esame_comp_1
+\par                         -esame_comp_2
+\par                         .............. 
+\par 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs32\lang1040 
+\par }\pard\plain \s5\qc\ri616\keepn\nowidctlpar\widctlpar\outlinelevel4\adjustright \b\fs32\lang1040\cgrid {Analisi del Dominio
+\par }\pard\plain \qj\ri616\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\f0\fs32\lang1040 
+\par }\pard\plain \s6\qj\ri616\keepn\nowidctlpar\widctlpar\outlinelevel5\adjustright \fs32\ul\lang1040\cgrid Classi utilizzate
+\par \pard\plain \qj\ri616\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\f0\fs28\lang1040 Appare evidente la necessit\'e0
+ di definire una classe "ESAME" per contenere tutti i dati relativi ad ogni singolo esame e di una classe "GRAFO" per implementare l'algoritmo dell'O
+rdinamento Topologico. La struttura della classe "ESAME" deriva dalle informazioni contenute nel file "ESAMI" e di conseguenza avr\'e0 i seguenti elementi di dati:
+\par 
+\par       ELEMENTO                 TIPO                SIGNIFICATO
+\par             nome                   stringa                 Contiene il nome dell'esame
+\par 
+\par            anno                    short                      Indica l'anno di appartenenza dell'esame
+\par 
+\par            prop                    array di interi      Indica gli esami propedeutici per l'esame
+\par 
+\par              n                        short                  Indica il numero di esami propedeutici
+\par 
+\par 
+\par Per la classe "GRAFO" si preferisce utilizzare la classe }{\f0\fs28\ul\lang1040 graph}{\f0\fs28\lang1040  della libreria LEDA presumibilmente implementata mantenendo liste (doppiamente linkate) di nodi (V) di archi (E); inoltre si utilizzer\'e0
+ una NODE MAP (node_map) come struttura dati di appoggio al grafo per contenere le informazioni relative ad ogni nodo ( preferita rispetto a node_array in quanto la node_map si modifica dinamicamente con il g
+rafo ed ogni operazione di accesso impiega tempo O(1)) }{\f0\fs32\lang1040 
+\par 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs32\lang1040 
+\par }\pard\plain \s5\qc\ri616\keepn\nowidctlpar\widctlpar\outlinelevel4\adjustright \b\fs32\lang1040\cgrid {Algoritmo Principale
+\par }\pard\plain \qj\ri616\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\b\f0\fs32\lang1040 
+\par }\pard\plain \s6\qj\ri616\keepn\nowidctlpar\widctlpar\outlinelevel5\adjustright \fs32\ul\lang1040\cgrid Ordinamento Topologico{\fs28 
+\par }\pard\plain \qj\ri616\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\f0\fs28\lang1040 
+\par Un Ordinamento Topologico dei vertici di  un grafo  G=(V, E) diretto aciclico(DAG) \'e8 un modo di visitare i vertici, uno ad uno, in una sequenza che rispetti i prerequisiti richiesti, producendo un ordinamento lineare.
+\par Formalmente possiamo dire che un ordinamento topologico dei vertici di un DAG G=(V, E) \'e8 una sequenza  <v1, v2, ... , vN>  tale che per tutti gli archi <v}{\i\f0\fs28\lang1040 i}{\f0\fs28\lang1040 , v}{\i\f0\fs28\lang1040 j}{\f0\fs28\lang1040 
+> in E, il nodo v}{\i\f0\fs28\lang1040 i }{\f0\fs28\lang1040 precede il nodo v}{\i\f0\fs28\lang1040 j}{\f0\fs28\lang1040  nella sequenza.
+\par A questo punto sembra chiaro che, se un grafo contiene un ciclo, non si pu\'f2 effettuare un ordinamento topologico dei suoi vertici (verr\'e0 dimostrato in seguito).
+\par 
+\par Descriviamo l'algoritmo che ordina topologicamente un DAG:
+\par 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs28\lang1040 TOPOLOGICAL_SORT(G)
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs28\lang1040     
+\par     }{\i\f0\fs28\lang1040 chiama DFS(G) per calcolare i tempi di fine f[u] per ogni vertice v;
+\par     
+\par     appena la visita di un vertice \'e8 finita inseriscilo in testa ad una lista linkata;
+\par 
+\par     }{\b\i\f0\fs28\lang1040 return}{\i\f0\fs28\lang1040  la lista linkata dei vertici.
+\par 
+\par }{\f0\fs28\lang1040 Fondamentale per la correttezza dell'algoritmo \'e8 il seguente Teorema:
+\par 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs28\ul\lang1040 TEOREMA:
+\par }\pard\plain \s17\qj\ri616\nowidctlpar\widctlpar\adjustright \i\fs28\lang1040\cgrid {\b TOPOLOGICAL_SORT(G) produce un ordinamento topologico di un grafo orientato aciclico G.
+\par }\pard\plain \qj\ri616\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\f0\fs28\lang1040 
+\par --Prima di dimostrare tale teorema enunciamo e dimostriamo il seguente:
+\par }{\b\f0\fs28\lang1040 
+\par }\pard\plain \s2\qj\ri616\keepn\nowidctlpar\widctlpar\outlinelevel1\adjustright \b\fs28\ul\lang1040\cgrid {LEMMA
+\par }\pard\plain \qj\ri616\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\b\i\f0\fs28\lang1040 Un grafo orientato G \'e8 aciclico se e solo se una visita in profondit\'e0 di G non produce}{\b\f0\fs28\lang1040  }{\i\f0\fs28\lang1040 back edge.
+\par }{\f0\fs28\lang1040 
+\par --come primo passo per dimostrare il lemma diamo la definizione di back edge e in   seguito ricordiamo il  TEOREMA DEL CAMMINO BIANCO:
+\par 
+\par 
+\par }{\b\f0\fs28\lang1040 Def.}{\f0\fs28\lang1040 : I back edge (archi all'indietro) sono gli archi (}{\i\f0\fs28\lang1040 u, v}{\f0\fs28\lang1040 ) che connettono un vertice u ad un antenato in un albero DFS (es.: i cappi sono back edge).
+\par }{\b\f0\fs28\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs28\lang1040 Teorema dei cammini bianchi:
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs28\lang1040 In una foresta DFS di un grafo G (orientato o non), un vertice v \'e8 un discendente di un vertice u se e solo se al tempo d[u] in cui la visita scopre u, il vertice v \'e8
+ raggiungibile da u con un cammino contenente esclusivamente vertici bianchi
+\par 
+\par 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs28\lang1040 Dimostrazione LEMMA
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs28\lang1040 => }{\f0\fs28\lang1040  : Supponiamo vi sia un back edge (}{\i\f0\fs28\lang1040 u, v}{\f0\fs28\lang1040 ). Allora il vertice }{\i\f0\fs28\lang1040 v }{\f0\fs28\lang1040 \'e8
+ un antenato del  vertice }{\i\f0\fs28\lang1040 u}{\f0\fs28\lang1040  nella foresta DFS; quindi esiste un cammino da v ad u in G ed il back edge (u, v) completa il ciclo.
+\par 
+\par <=  : Supponiamo che G contenga un ciclo c. Proviamo che una DFS su G produce  un back edge:
+\par  Sia v il primo vertice di c che viene scoperto e sia (u, v) l'arco che lo precede in c. Al tempo d[v] esiste un cammino di vertici bianchi da v ad u: per il teorema dei cammini bianchi il vertice u diventer\'e0
+ un discendente di v nella foresta DFS e quindi (u, v) \'e8 necessariamente un back edge.
+\par  
+\par Ora, con i risultati conseguiti possiamo dimostrare il Teorema:
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs28\lang1040 Dimostrazione TEOREMA:
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs28\lang1040 
+Supponiamo che sia stata effettuata la DFS sul grafo G per determinare i tempi di fine visita dei suoi vertici, per dimostrare il teorema basta provare che per ogni coppia di vertici distinti }{\i\f0\fs28\lang1040 u, v }{\f0\fs28\lang1040 
+di V, se esiste un arco da }{\i\f0\fs28\lang1040 u }{\f0\fs28\lang1040 a }{\i\f0\fs28\lang1040 v}{\f0\fs28\lang1040 , allora f[}{\i\f0\fs28\lang1040 v}{\f0\fs28\lang1040 ] < f[}{\i\f0\fs28\lang1040 u}{\f0\fs28\lang1040 ].
+\par Consideriamo un qualunque arco (}{\i\f0\fs28\lang1040 u, v}{\f0\fs28\lang1040 ) esplorato da DFS(G): se esploriamo tale arco, v non pu\'f2
+ essere grigio altrimenti sarebbe un antenato di u e (u, v) un back edge in contrapposizione con il LEMMA precedentemente dimostrato. Allora v o \'e8 bianco o \'e8 nero: se \'e8 nero si ha comunque che f[}{\i\f0\fs28\lang1040 v}{\f0\fs28\lang1040 ] < f[}{
+\i\f0\fs28\lang1040 u}{\f0\fs28\lang1040 ]. Quindi per ogni arco (u, v) nel DAG abbiamo che f[}{\i\f0\fs28\lang1040 v}{\f0\fs28\lang1040 ] < f[}{\i\f0\fs28\lang1040 u}{\f0\fs28\lang1040 ]  Q.E.D..
+\par 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs28\ul\lang1040 Complessit\'e0 dell' algoritmo
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs28\lang1040 
+\par La complessit\'e0 di tempo dell'algoritmo che effettua l'ordinamento topologico dipende dalla complessit\'e0 della procedura DFS pi\'f9 il tempo per l\rquote inserimento in testa alla lista che risulta essere dell\rquote 
+ordine di O(1); abbiamo quindi che la complessit\'e0 totale del TOPOLOGICAL SORT  dipende unicamente dalla complessit\'e0 della DFS.}{\i\f0\fs28\lang1040 
+\par }{\f0\fs28\lang1040 
+\par Analizziamo la complessit\'e0 della DFS:
+\par 
+\par  }{\b\f0\fs28\lang1040 DFS}{\f0\fs28\lang1040 (G)                                                        }{\b\f0\fs28\lang1040 DFS_VISIT}{\f0\fs28\lang1040 (u)
+\par   }{\b\f0\fs28\lang1040 for }{\f0\fs28\lang1040 ogni vertice u di V[G]                                color[u] <-- GRAY
+\par       }{\b\f0\fs28\lang1040 do}{\f0\fs28\lang1040  color[u]<-- WHITE                                d[u] <-- time <-- time + 1
+\par            }{\f0\fs28\lang1040 {\field{\*\fldinst SYMBOL 112 \\f "Symbol" \\s 14}{\fldrslt\f3\fs28}}}{\f0\fs28\lang1040 [u] <-- }{\i\f0\fs28\lang1040 NIL   }{\f0\fs28\lang1040                                     }{\b\f0\fs28\lang1040 for}{
+\f0\fs28\lang1040  ogni v di Adj[u]
+\par   time <-- 0                                                            }{\b\f0\fs28\lang1040 do if}{\f0\fs28\lang1040  color[v] = WHITE
+\par }{\b\f0\fs28\lang1040   for}{\f0\fs28\lang1040  ogni vertice u di V[G]                                              }{\b\f0\fs28\lang1040 then}{\f0\fs28\lang1040  }{\f0\fs28\lang1040 {\field{\*\fldinst SYMBOL 112 \\f "Symbol" \\s 14}{\fldrslt\f3\fs28}}}{
+\f0\fs28\lang1040 [v] }{\f0\fs28\lang1024 < -- }{\f0\fs28\lang1040 u
+\par }{\b\f0\fs28\lang1040        do if}{\f0\fs28\lang1040  color[u] = WHITE                                                   DFS_VISIT(v)
+\par                 }{\b\f0\fs28\lang1040 then }{\f0\fs28\lang1040 DFS_VISIT(u)                          color[u] <-- BLACK
+\par                                                                          f[u] <-- time <-- time + 1
+\par 
+\par 
+\par Entrambe i cicli in DFS(G) impiegano tempo O(V) escluso il tempo per le chiamate a DFS_VISIT(u) la quale viene invocata una volta per ogni vertice v di V, questo perch\'e9 la procedura DFS_VISIT viene chiamata solo su vert
+ici bianchi e come prima operazione colora di grigio il vertice su cui correntemente sta operando. Il ciclo contenuto in DFS_VISIT viene eseguito [Adj[v]] volte, quindi il costo complessivo del 2\'b0 ciclo della DFS impiega  }{\f0\fs28\lang1040 
+{\field{\*\fldinst SYMBOL 83 \\f "Symbol" \\s 14}{\fldrslt\f3\fs28}}}{\f0\fs28\lang1040  [Adj[v]] = }{\f0\fs28\lang1040 {\field{\*\fldinst SYMBOL 113 \\f "Symbol" \\s 14}{\fldrslt\f3\fs28}}}{\f0\fs28\lang1040 (E).
+\par Il costo totale della DFS \'e8 quindi }{\f0\fs28\lang1040 {\field{\*\fldinst SYMBOL 113 \\f "Symbol" \\s 14}{\fldrslt\f3\fs28}}}{\f0\fs28\lang1040 (V + E). 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par }\pard\plain \s3\ri616\keepn\nowidctlpar\widctlpar\outlinelevel2\adjustright \b\fs36\lang1040\cgrid {
+\par }\pard\plain \nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {
+\par }\pard\plain \s3\qc\ri616\keepn\nowidctlpar\widctlpar\outlinelevel2\adjustright \b\fs36\lang1040\cgrid {IMPLEMENTAZIONE
+\par }\pard\plain \qj\ri616\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\b\f0\fs36\lang1040 
+\par }\pard\plain \s4\qc\ri616\keepn\nowidctlpar\widctlpar\outlinelevel3\adjustright \b\fs32\ul\lang1040\cgrid {Classi Principali
+\par }\pard\plain \qj\ri616\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\b\f0\fs32\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs28\lang1040                                                    Classe LAUREA
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs28\lang1040 
+\par }\pard\plain \s16\qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright \fs28\lang1040\cgrid {Questa classe permette di gestire i piani di studio relativi ad un corso di laurea. 
+\par }\pard\plain \qj\ri616\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\b\f0\fs28\lang1040 
+\par }{\f0\fs22\lang1040 class Laurea \{
+\par public:
+\par        
+\par              Laurea(const & Laurea);
+\par              Laurea(const string & = "ESAMI", const string & = "INDIRIZZI", 
+\par                         short n = N_LAUREA_DEFAULT);
+\par              ~Laurea()\{\}
+\par        \tab short EsamiTotali(void) const \{ return n_esami; \}
+\par        \tab short EsamiLaurea(void) const \{ return n_laurea; \}
+\par        \tab string* ListaEsami(void) const;
+\par        \tab string* CreaPiano(const string &, const Esame *, int, 
+\par                                        const string & = "PIANO.TMP") const;
+\par        \tab string* OrdinaPiano(const string & = "PIANO.TMP") const;
+\par 
+\par private:
+\par              HashTable ht;               //Hash-table destinata a contenere tutti gli esami del corso
+\par              short n_esami;              // Numero totale di esami del corso
+\par              short n_laurea;             // Numero di esami per conseguire la laurea
+\par              short n_anni;                // Numero anni del coso di laurea
+\par              string file_esami;         // Nome del file contenente gli esami con propedeuticit\'e0 (def.: ESAMI)
+\par              string file_indirizzi;     //Nome de file contenente gli indirizzi (default: INDIRIZZI)   
+\par 
+\par              void LetturaFile(void);
+\par              int NumeroEsami(void) const;       
+\par              int ContaEsamiIndirizzo(const string &indirizzo, int &d, int &nf, 
+\par                                int &ni, int &nc) const;
+\par              void InserisciEsamiIndirizzo(const string &indirizzo, HashTable &f,
+\par                                     HashTable &i, HashTable &c) const;
+\par \};
+\par }{\b\f0\fs22\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs24\ul\lang1040 Funzioni di gestione
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs24\ul\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs22\lang1040             }{\b\f0\fs22\lang1040  Laurea(const & Laurea);
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040                              }{\f0\lang1040 Costruttore orientato agli oggetti.}{\b\f0\fs22\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs22\lang1040              Laurea(const string & = "ESAMI", const string & = "INDIRIZZI", 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040                         short n = N_LAUREA_DEFAULT);
+\par                             }{\f0\lang1040 Costruttore della classe.}{\b\f0\fs22\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs22\lang1040              ~Laurea()\{\}
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040                             }{\f0\lang1040 Distruttore della classe.
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs24\ul\lang1040 Funzioni di accesso
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs24\ul\lang1040 
+\par }{\f0\fs22\lang1040        }{\b\f0\fs22\lang1040 \tab short EsamiTotali(void) const \{ return n_esami; \}
+\par                            }{\f0\lang1040 Restituisce il numero totale di esami del corso.}{\b\f0\fs22\lang1040 
+\par        \tab short EsamiLaurea(void) const \{ return n_laurea; \}
+\par                            }{\f0\lang1040 Restituisce il numero di esami per conseguire la laurea.}{\f0\fs22\lang1040 
+\par        \tab }{\b\f0\fs22\lang1040 string* ListaEsami(void) const;
+\par                            }{\f0\lang1040 Restituisce una lista di stringhe (i nomi degli esami).}{\f0\fs22\lang1040 
+\par }{\f0\fs24\ul\lang1040 
+\par              
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs24\ul\lang1040 Funzioni di aiuto
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040 
+\par              void LetturaFile(void);   
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs22\lang1040                             }{\f0\lang1040 Compila la tabella hash con tutti gli esami contenuti nel file ESAMI}{\b\f0\lang1040   }{\f0\lang1040 e con le relative 
+
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\lang1040                                 propedeuticit\'e0.}{\b\f0\lang1040                  }{\b\f0\fs22\lang1040 
+\par              int NumeroEsami(void) const;
+\par                           }{\f0\lang1040 Restituisce il numero di esami totali , assegna il valore al membro "n_esami".}{\f0\fs22\lang1040 
+\par }{\b\f0\fs22\lang1040              int ContaEsamiIndirizzo(const string &indirizzo, int &d, int &nf, 
+\par                                int &ni, int &nc) const;
+\par }\pard\plain \s19\qj\li1560\ri616\nowidctlpar\widctlpar\adjustright \fs20\lang1040\cgrid 
+Conta per un dato indirizzo il numero di esami totali e lo restituisce, inoltre aggiorna le variabili passate per riferimento tra cui  nf (numero di esami fondamentali), 
+\par \pard\plain \qj\ri616\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\f0\lang1040                                ni(numero esami di indirizzo) ed nc(numero esami complementari). }{\b\f0\fs22\lang1040 
+\par              void InserisciEsamiIndirizzo(const string &indirizzo, HashTable &f,
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs22\lang1040                                     HashTable &i, HashTable &c) const;
+\par }\pard \qj\li1418\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040   }{\f0\lang1040 Inserisce nelle tre Hash-table i vari esami fondamentali(f), di indirizzo(i) e complementari(c) per  un dato indirizzo. 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs24\ul\lang1040 
+\par Funzioni di realizzazione}{\b\f0\fs22\lang1040 
+\par }{\b\f0\fs28\lang1040 
+\par }{\f0\fs22\lang1040        \tab }{\b\f0\fs22\lang1040 string* CreaPiano(const string &, const Esame *, int, 
+\par                                        const string & = "PIANO.TMP") const;
+\par                           }{\f0\lang1040 Genera un piano di studi corretto e restituisce la lista dei nomi degli esami inseriti nel piano.}{\b\f0\fs22\lang1040 
+\par 
+\par        \tab string* OrdinaPiano(const string & = "PIANO.TMP") const;
+\par }{\b\f0\fs28\lang1040                      }{\f0\lang1040 Ordina il piano di studi contenuto nel file il cui nome viene dato in input, restituisce la lista 
+\par                                    ordinata degli esami.}{\b\f0\fs28\lang1040 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs28\lang1040                                                        Classe ESAME
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs28\lang1040 
+\par La classe Esame \'e8 destinata a contenere tutte le informazioni utili riguardanti un singolo esame: nome, anno, ecc. .Essa \'e8 definita nel file "Esame.h" nel seguente modo: }{\b\f0\fs28\lang1040 
+\par 
+\par }{\f0\fs22\lang1040 
+\par class Esame \{
+\par public:
+\par \tab       Esame(void);
+\par \tab       Esame(const char *s, short a = 0);
+\par \tab       Esame(const Esame& x);
+\par \tab       Esame& operator = (const Esame &x);
+\par                   Esame& operator = (const char *s);
+\par \tab       int operator == (const Esame &x) const;         //Operatore di uguaglianza
+\par \tab       int operator != (const Esame &x) const;          //Operatore di disuguaglianza
+\par \tab       friend ostream& operator << (ostream &os, const Esame &es); 
+\par                   const char *LeggiNome(void) const \{ return nome; \}
+\par \tab       int LeggiAnno(void) const \{ return anno; \}
+\par \tab       Esame& AggiungiPropeudicita(int x);
+\par \tab       Esame& ScriviNome(char *s);
+\par \tab       Esame& ScriviAnno(short a);
+\par \tab       int NumeroPropeudicita(void) const \{ return n; \}
+\par 
+\par private:
+\par                   char nome[MAX_NOME_ESAME];                // Nome dell' esame
+\par \tab       short anno;                                                       // Anno di appartenenza dell' esame
+\par \tab       int prop[MAX_PROPEUDICITA];                  //  Vettore di interi che indicizzano gli
+\par                                                                                               esami propedeutici
+\par  \tab       int n;                                                               //  Numero di esami propedeutici    
+\par               friend class Laurea;       //La classe LAUREA pu\'f2 accedere ai dati privati di questa classe 
+\par 
+\par \};
+\par }{\b\f0\fs28\lang1040       
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs24\ul\lang1040 Funzioni di gestione
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs24\lang1040               
+\par                   }{\b\f0\fs24\lang1040 Esame(void); }{\b\f0\lang1040   }{\f0\lang1040 Costruttore per default della classe.}{\f0\fs24\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs24\lang1040  \tab       }{\b\f0\fs24\lang1040 Esame(const char *s, short a = 0);  }{\f0\lang1040 Costruttore per la classe con valori di inizializzazione.}{\f0\fs24\lang1040 
+\par \tab       }{\b\f0\fs24\lang1040 Esame(const Esame& x); }{\b\f0\lang1040  }{\f0\lang1040 Costruttore orientato agli oggetti.}{\f0\fs24\lang1040 
+\par \tab       }{\b\f0\fs24\lang1040 Esame& operator = (const Esame &x);  }{\f0\lang1040 Operatore di assegnamento tra oggetti Esame}{\f0\fs24\lang1040 
+\par }\pard \qj\li1134\ri616\nowidctlpar\widctlpar\tx1134\adjustright {\b\f0\fs24\lang1040 Esame& operator = (const char *s); }{\b\f0\lang1040  }{\f0\lang1040 
+Operatore di assegnamento tra un char * ed un                                                                                                                                                           
+                                                                                                                                                                                                                                                               
+                                                                                                           oggetto Esame.}{\f0\fs24\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs28\lang1040 
+\par }{\f0\fs24\ul\lang1040 Funzioni di accesso}{\f0\fs22\lang1040 
+\par }{\f0\fs24\lang1040                   }{\b\f0\fs24\lang1040 const char *LeggiNome(void) const \{ return nome; \}
+\par                             }{\f0\lang1040                    Restituisce una stringa contenente il nome dell' esame.}{\b\f0\fs24\lang1040                        
+\par \tab       int LeggiAnno(void) const \{ return anno; \}
+\par                                           }{\f0\lang1040 Restituisce l' anno dell' esame.}{\b\f0\fs24\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs24\lang1040 \tab       Esame& AggiungiPropeudicita(int x);
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs24\lang1040                                           }{\f0\lang1040 Aggiunge un esame propedeutico rappresentato dall' intero x.}{\b\f0\fs24\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs24\lang1040 \tab       Esame& ScriviNome(char *s);
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs24\lang1040                                           }{\f0\lang1040 Inserisce nell' oggetto esame il proprio nome.}{\b\f0\fs24\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs24\lang1040 \tab       Esame& ScriviAnno(short a);
+\par                                           }{\f0\lang1040 Inserisce l'anno nell'oggetto esame}{\b\f0\fs24\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs24\lang1040 \tab       int NumeroPropeudicita(void) const \{ return n; \}
+\par                                           }{\f0\lang1040 Restituisce il numero di esami propedeutici.
+\par }{\f0\fs22\lang1040 \tab }{\b\f0\fs24\lang1040       int operator == (const Esame &x) const;     
+\par                                            }{\f0\lang1040 Sovrapposizione operatore di uguaglianza.}{\b\f0\fs24\lang1040     
+\par \tab       int operator != (const Esame &x) const;}{\f0\fs22\lang1040           
+\par                                               }{\f0\lang1040 Sovrapposizione operatore di disuguaglianza.}{\b\f0\fs28\lang1040 
+\par 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs24\ul\lang1040 Funzioni FRIEND
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs22\lang1040  
+\par                  }{\b\f0\fs24\lang1040 friend ostream& operator << (ostream &os, const Esame &es); 
+\par                                          }{\f0\lang1040 Sovrapposizione dell' operatore di output per gli oggetti della classe}{\f0\fs22\lang1040 
+\par                  }{\f0\fs24\ul\lang1040 
+\par                  }{\b\f0\fs28\lang1040 
+\par 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs28\lang1040                                                        Classe HASH_T
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs28\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs28\lang1040 La classe HASH_T implementa una Hash-table che contiene oggetti ESAME (vedi) }{\f0\fs22\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs22\lang1040 
+\par class HashTable \{
+\par public:
+\par \tab        HashTable() : tab(0), hashing(0), size(0) \{ \}
+\par \tab        HashTable(int dim, int (*f)(const Esame&, int, int));
+\par \tab        HashTable(const HashTable&);
+\par \tab        ~HashTable(void);
+\par \tab        HashTable& Init_Hash(int dim, int (*f)(const Esame&, int, int));
+\par \tab        int Dimensione(void) const \{  return size;  \}
+\par                    Esame& operator [] (int i);
+\par \tab        Esame operator [] (int i) const;
+\par \tab        int Insert(const Esame &k);
+\par \tab        int Search(const char *nome) const;
+\par \tab        friend ostream& operator << (ostream&, const HashTable&);
+\par 
+\par private:
+\par  \tab        Esame *tab;                                        //Lista di oggeti ESAME
+\par \tab        int (*hashing)(const Esame&, int, int);  //Puntatore alla funzione di hashing
+\par \tab        int size;                                               //Taglia della Hash-Table
+\par \tab        void Verifica(int i) const;
+\par \};
+\par }{\b\f0\fs28\lang1040 
+\par 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs24\ul\lang1040 Funzioni di gestione
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs28\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs22\lang1040 \tab       }{\b\f0\fs22\lang1040  HashTable() : tab(0), hashing(0), size(0) \{ \}
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040                                              }{\f0\lang1040 Costruttore per default della classe.}{\b\f0\fs22\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs22\lang1040 \tab        HashTable(int dim, int (*f)(const Esame&, int, int));
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040                                              }{\f0\lang1040 Costruttore della classe.}{\b\f0\fs22\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs22\lang1040 \tab        HashTable(const HashTable&);
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040                                              }{\f0\lang1040 Costruttore orientato agli oggetti.}{\b\f0\fs22\lang1040 
+\par \tab        ~HashTable(void);
+\par                                              }{\f0\lang1040 Distruttore della classe.}{\b\f0\fs22\lang1040 
+\par }{\f0\fs24\ul\lang1040                                              
+\par Funzioni di accesso
+\par 
+\par }{\f0\fs22\lang1040 \tab        }{\b\f0\fs22\lang1040 int Dimensione(void) const \{  return size;  \}
+\par                                             }{\f0\lang1040 Restituisce la taglia della Tabella hash}{\b\f0\fs22\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs22\lang1040                    Esame& operator [] (int i);
+\par                                             }{\f0\lang1040 Sovrapposizione dell'operatore [] per gli oggetti della classe}{\b\f0\fs22\lang1040 
+\par \tab        Esame operator [] (int i) const;
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040                                             }{\f0\lang1040 Sovrapposizione dell'operatore []  (METODO COSTANTE)}{\b\f0\fs22\lang1040 
+\par \tab        int Insert(const Esame &k);
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs22\lang1040                                             }{\f0\lang1040 Inserisce un oggetto ESAME nella Hash-Table}{\b\f0\fs22\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040 \tab        int Search(const char *nome) const;
+\par                                   }{\f0\lang1040             Effettua una ricerca nella tabella con la chiave nome (nome dell'esame)}{\b\f0\fs22\lang1040 
+\par }{\f0\fs24\ul\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs24\ul\lang1040 Funzioni di aiuto
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs28\lang1040 
+\par }{\f0\fs22\lang1040 \tab       }{\b\f0\fs22\lang1040  void Verifica(int i) const; 
+\par                                             }{\f0\lang1040 Verifica la legalit\'e0' dell'indicizzazione nella Tabella
+\par 
+\par 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs24\ul\lang1040 Funzioni FRIEND}{\b\f0\fs28\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs28\lang1040 
+\par }{\b\f0\fs22\lang1040                    friend ostream& operator << (ostream&, const HashTable&);}{\f0\fs22\lang1040 
+\par                                  }{\f0\lang1040 Sovrapposizione dell'operatore di output per gli oggetti della classe.
+\par }{\b\f0\fs28\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs28\lang1040 
+\par }\pard\plain \s7\qc\ri616\keepn\nowidctlpar\widctlpar\outlinelevel6\adjustright \b\fs28\lang1040\cgrid Classe MENU
+\par \pard\plain \qj\ri616\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\b\f0\fs28\lang1040 
+\par }{\f0\fs28\lang1040 Questa classe implementa menu gestiti tramite finestre. E' definita nel file "Menu.h" nel seguente modo :
+\par }{\f0\fs22\lang1040 
+\par class Menu \{
+\par public:
+\par \tab      Menu() : x1(0), y1(0), x2(0), y2(0), titolo(), voci(0), n_voci(0), visibile(FALSE)
+\par \tab      \{ titolo[0] = '\\0'; \}
+\par \tab      Menu(short, short, short, short, string, string *, int, bool = FALSE);
+\par \tab      Menu(const Menu &);
+\par \tab      ~Menu(void) \{ delete [] voci; \}
+\par \tab      Menu& Init(short, short, short, short, string, string *, int, bool = FALSE);
+\par \tab      Menu& Visualizza(void);
+\par \tab      Menu& Cancella(void);
+\par \tab      const Menu& Messaggio(string msg) const;
+\par \tab      int FaiScelta(string msg) const;
+\par \tab      const Menu& StampaVociNumerate(unsigned int spazio = 1) const;
+\par \tab      const Menu& ElencaVoci(void) const;
+\par \tab      bool *SelezionaVoci(int, int &) const;
+\par 
+\par private:
+\par \tab      short x1, y1, x2, y2;                                      // coordinate finestra del menu
+\par \tab      string titolo;                                                  // titolo del finestra del menu
+\par \tab      string *voci;                                                 // vettore contenente le voci del menu
+\par \tab      int n_voci;                                                   // numero delle voci del menu
+\par \tab      bool visibile;                                                // indica se un menu \'e8 visibile o meno
+\par 
+\par \tab      void StampaTitolo(void) const;
+\par \tab      void StampaVoci(int inf, int sup) const;
+\par \tab      const Menu& StampaVociNumerate(int inf, int sup, bool *) const;
+\par \tab      void CancellaScritte(void) const;
+\par \tab      void CancellaScritteInferiori(void) const;
+\par 
+\par \};
+\par 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs24\ul\lang1040 Funzioni gestione
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs24\ul\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs22\lang1040 \tab     }{\b\f0\fs22\lang1040  Menu() : x1(0), y1(0), x2(0), y2(0), titolo(), voci(0), n_voci(0), visibile(FALSE)
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040 \tab      \{ titolo[0] = '\\0'; \}
+\par                                        }{\f0\lang1040 Costruttore per default della classe.}{\b\f0\fs22\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs22\lang1040 \tab      Menu(short, short, short, short, string, string *, int, bool = FALSE);
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040                                        }{\f0\lang1040 Costruttore della classe.}{\b\f0\fs22\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs22\lang1040 \tab      Menu(const Menu &);
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040                                         }{\f0\lang1040 Costruttore orientato agli oggetti.}{\b\f0\fs22\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs22\lang1040 \tab      ~Menu(void) \{ delete [] voci; \}
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040                                         }{\f0\lang1040 Distruttore della classe.}{\b\f0\fs22\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs22\lang1040 \tab      Menu& Init(short, short, short, short, string, string *, int, bool = FALSE);
+\par }{\f0\lang1040                                               Inizializza i valori di un menu non inizializzato dal costruttore della classe.}{\b\f0\fs22\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs24\ul\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs24\ul\lang1040 Funzioni di aiuto
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs24\ul\lang1040 
+\par }{\f0\fs22\lang1040 \tab     }{\b\f0\fs22\lang1040  void StampaTitolo(void) const;
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs22\lang1040                                         }{\f0\lang1040 Stampa il titolo del menu al centro della finestra in alto}{\b\f0\fs22\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040 \tab      void StampaVoci(int inf, int sup) const;
+\par                                         }{\f0\lang1040 Stampa le voci del menu che vanno da inf a sup.}{\b\f0\fs22\lang1040 
+\par \tab      const Menu& StampaVociNumerate(int inf, int sup, bool *) const;
+\par }\pard \qj\li2268\ri616\nowidctlpar\widctlpar\adjustright {\f0\lang1040 Stampa le voci che vanno da inf a sup evidenziando quelle selezionate con                                                   SelezionaVoci}{\b\f0\fs22\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040 \tab      void CancellaScritte(void) const;
+\par                                         }{\f0\lang1040 Cancella tutte le voci contenute nella finestra del menu.}{\b\f0\fs22\lang1040 
+\par \tab      void CancellaScritteInferiori(void) const;
+\par                                         }{\f0\lang1040 Cancella le scritte che si trovano nella parte bassa del menu.}{\b\f0\fs22\lang1040 
+\par }{\f0\fs24\ul\lang1040 
+\par 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\f0\fs24\ul\lang1040 Funzioni di realizzazione
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs24\ul\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs22\lang1040 \tab      Menu& Visualizza(void);
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040                                          }{\f0\lang1040 Visualizza la finestra del menu.}{\b\f0\fs22\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs22\lang1040 \tab      Menu& Cancella(void);
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\b\f0\fs22\lang1040                                          }{\f0\lang1040 Cancella la finestra del menu.}{\b\f0\fs22\lang1040 
+\par \tab      
+\par                  const Menu& Messaggio(string msg) const;
+\par                                          }{\f0\lang1040 Stampa un messaggio nella parte bassa della finestra.}{\b\f0\fs22\lang1040 
+\par \tab      int FaiScelta(string msg) const;
+\par                                          }{\f0\lang1040 Chiede di selezionare una delle voci del menu visualizzando la stringa "msg".}{\b\f0\fs22\lang1040 
+\par \tab      const Menu& StampaVociNumerate(unsigned int spazio = 1) const;
+\par                                          }{\f0\lang1040 Visualizza le voci del menu numerandole.}{\b\f0\fs22\lang1040 
+\par \tab      const Menu& ElencaVoci(void) const;
+\par                                          }{\f0\lang1040 Visualizza tutte le voci del menu.}{\b\f0\fs22\lang1040 
+\par \tab      bool *SelezionaVoci(int, int &) const;
+\par                                           }{\f0\lang1040 Permette di selezionare un numero limitato di voci dal menu.}{\f0\fs22\lang1040 
+\par }{\b\f0\fs32\lang1040 
+\par }\pard\plain \s5\qc\ri616\keepn\nowidctlpar\widctlpar\outlinelevel4\adjustright \b\fs32\lang1040\cgrid {Algoritmo principale}{\fs28 
+\par }\pard\plain \qj\ri616\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\f0\fs28\lang1040        
+\par L'algoritmo per il sort topologico utilizzato nel programma \'e8 una versione leggermente modificata dell'algoritmo precedentemente illustrato. Il codice (compreso quello della DFS e della DFS_VISIT) \'e8 il seguente:
+\par 
+\par }{\f0\fs22\lang1040 enum visited \{ WHITE, GRAY, BLACK \};
+\par 
+\par struct infonode \{                       // Struct di supporto per memorizzare, per ogni nodo, i dati utili per 
+\par                                                   // effettuare la DFS
+\par               visited color;               // campo che indica il colore del vertice
+\par               int discover;                // campo che indica il tempo di scoperta del vertice
+\par               int finish;                     // campo che indica il tempo di fine visita del vertice
+\par 
+\par \};
+\par }{\f0\fs28\lang1040 
+\par }{\f0\fs22\lang1040 void }{\b\f0\fs22\lang1040 DFS}{\f0\fs22\lang1040 (const graph &G, list<Esame> &L, const node_map<Esame> &nmap)
+\par \{
+\par    int time = 0;
+\par    node w;
+\par    node_map<infonode> Vertice(G);
+\par 
+\par    forall_nodes(w, G) Vertice[w].color = WHITE;
+\par 
+\par    forall_nodes(w, G)
+\par       if(Vertice[w].color == WHITE) DFS_VISIT(w, Vertice, time, L, nmap);
+\par 
+\par    return ;
+\par \}
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par void }{\b\f0\fs22\lang1040 DFS_VISIT}{\f0\fs22\lang1040 (const node &u, node_map<infonode> &Vertice, int &time,
+\par \tab        list<Esame> &L, const node_map<Esame> &nmap)
+\par \{
+\par    node v;
+\par    Vertice[u].color = GRAY;
+\par    Vertice[u].discover = ++time;
+\par    forall_adj_nodes(v, u)
+\par       if(Vertice[v].color == WHITE) DFS_VISIT(v, Vertice, time, L, nmap);
+\par       else  if(Vertice[v].color == GRAY) cerr << "Grafo ciclico --> Il file contenente gli esami e' errato" << endl;
+\par    Vertice[u].color = BLACK;
+\par    Vertice[u].finish = ++time;
+\par    L.push(nmap[u]);
+\par \}
+\par 
+\par 
+\par Esame *}{\b\f0\fs22\lang1040 TOP_SORT}{\f0\fs22\lang1040 (const graph &G, const node_map<Esame> &nmap, int k)
+\par \{
+\par     list<Esame> L;
+\par     DFS(G, L, nmap);
+\par 
+\par     //ordina lista L con counting sort;
+\par     return  counting_sort(L, 24, k);
+\par \}
+\par }{\f2\lang1040 
+\par }{\f0\fs28\lang1040 
+\par La differenza tra Il Topological Sort trattato in precedenza ed il Topological Sort  utilizzato nel programma \'e8 l'utilizzo, da parte di quest'ultimo, di un ulteriore ordinamento della lista di esami in base all'anno di appartenenza; questo perch\'e9
+ in un piano ordinato correttamente, gli esami del secondo anno non possono essere elencati prima di quelli del primo e cos\'ec similmente per gli esami degli anni successivi. In pratica dopo aver ordinato gli esami topologicament
+e tramite le propedeuticit\'e0 si provvede ad utilizzare un algoritmo di ordinamento sulla lista risultante di esami in base all'anno di appartenenza; l'algoritmo deve essere STABILE per mantenere le propriet\'e0
+ dell'ordinamento prodotto dal TOPOLOGICAL_SORT: l'algoritmo scelto per effettuare tale ulteriore ordinamento e' il Counting Sort di cui segue il listato:  
+\par 
+\par 
+\par }{\f0\fs24\lang1040 Esame *}{\b\f0\fs24\lang1040 counting_sort}{\f0\fs24\lang1040 (list<Esame> &L, int n, int k)
+\par \{
+\par   int i;
+\par   Esame *buffer = new Esame[n];
+\par   assert(buffer);
+\par   int *counter = new int[k];
+\par   assert(counter);
+\par   
+\par   list_item it = L.first(); 
+\par   
+\par   for(i=0; i<k; i++)  counter[i] = 0;                                   
+\par   for(i=0; i<n; i++) \{
+\par     counter[L.contents(it).LeggiAnno()-1]++;
+\par     it = L.succ(it);
+\par   \}
+\par   for(i=1; i<=k; i++)  counter[i] += counter[i-1];
+\par   it = L.first();
+\par   for(i=n-1; i>=0; i--) 
+\par       buffer[--counter[(L.contents(it).LeggiAnno()-1)]] = L.contents(it);
+\par 
+\par   delete counter;
+\par   return buffer;
+\par 
+\par \}
+\par }{\f0\fs28\lang1040 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs28\lang1040 Analisi:
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs28\lang1040 
+\par Questa implementazione rispetta la complessit\'e0 di tempo di O(|V| + |E|), infatti
+ la chiamata alla DFS, come mostrato precedentemente impiega tempo O(|V| + |E|), mentre il Counting sort impiega tempo O(|V| + k) dove k rappresenta il numero di anni del corso di laurea. Poich\'e9 k sar\'e0 sempre dell\rquote 
+ordine di O(|V|) possiamo dire che il tempo complessivo del counting sort \'e8 di O(|V|). Il tempo totale dell'algoritmo sar\'e0 quindi dato da:
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs28\lang1040 O(|V| + |E|) + O(|V|) = O(|V| + |E|).
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs28\lang1040 Ci\'f2 giustifica la scelta del counting sort come algoritmo di ordinamento STABILE: infatti l'utilizzo di un qualsiasi algo
+ritmo basato su confronti (in base al teorema sul lower-bound di tali algoritmi esso impiegherebbe nel caso peggiore }{\f0\fs28\lang1040 {\field{\*\fldinst SYMBOL 87 \\f "Symbol" \\s 14}{\fldrslt\f3\fs28}}}{\f0\fs28\lang1040 
+(VlogV)) farebbe crescere il tempo di esecuzione rendendolo pari a O(VlogV + E).
+\par 
+\par 
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\outlinelevel0\adjustright {\b\f0\fs28\lang1040 Correttezza:
+\par }\pard \qj\ri616\nowidctlpar\widctlpar\adjustright {\f0\fs28\lang1040 
+\par Per dimostrare la correttezza dell'algoritmo dobbiamo provare che dati due esami A e B, dove A \'e8 propedeutico a B, al termine dell'esecuzione dell'algoritmo l'esame A compare nella lista di output prima di B.
+\par 
+\par Se A \'e8 propedeutico a B allora nel grafo costruito con gli esami del piano deve esistere l'arco direzionato (A, B) in quanto il grafo viene costruito in base alle propedeuticit\'e0
+ collegando i vari esami con i propri propedeutici per mezzo di archi direzionati, il cui verso sar\'e0 uscente dai propedeutici.
+\par Quindi effettuando una visita DFS sul grafo otteniamo che f[B] < f[A] e siccome un nodo non appena viene colorato di NERO (\'e8 finita la visita) \'e8 inserito in testa alla lista, cos\'ec
+ abbiamo che A viene sicuramente inserito dopo di B nella lista. A questo punto la lista generata dal TOPOLOGICAL SORT viene ordinata dal counting sort in base all'anno di appartenenza di ogni singolo esame. Poich\'e9 nessun esame pu\'f2
+ avere propedeuticit\'e0 con  esami degli anni successivi, ma solo con quelli degli anni precedenti (o al pi\'f9 dello stesso anno) e poich\'e9 il  counting sort \'e8 un algoritmo di ordinamento STABILE, viene mantenuto l'ordinamento, a parit\'e0
+ di anno, prodotto dal TOPOLOGICAL SORT senza violare le richieste di propedeuticit\'e0.
+\par Infatti se A e B sono dello stesso anno essi vengono spostati (se necessario) mantenendo il loro ordine relativo; se non sono dello stesso anno, l'ordine sar\'e0
+ comunque rispettato per quanto detto precedentemente, quindi al termine dell'algoritmo avremo che A precede B nella lista di output.
+\par }{\f0\lang1040 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par }\pard\plain \s8\qc\ri616\keepn\nowidctlpar\widctlpar\outlinelevel7\adjustright \b\fs20\ul\lang1040\cgrid Codice del programma
+\par \pard\plain \qj\ri616\nowidctlpar\widctlpar\adjustright \f11\fs20\cgrid {\f0\fs16\lang1040 /*
+\par  * File : main.h
+\par  *
+\par  * Contiene le voci dei menu del programma principale e i prototipi
+\par  * delle procedure del programma principale.
+\par  */
+\par 
+\par #ifndef _MAIN_H
+\par #define _MAIN_H
+\par 
+\par #include "LEDA/string.h"
+\par 
+\par string voci_principali[] = \{
+\par \tab \tab \tab      "Crea piano di studio",
+\par \tab \tab \tab      "Visualizza piano di studi ordinato",
+\par \tab \tab \tab      "Esci dal programma"
+\par \tab \tab \tab    \};
+\par 
+\par string indirizzi_esami[] = \{ "Reti", "Modelli", "Sistemi informativi" \};
+\par 
+\par void Presentazione(void);
+\par void SchermataPrincipale(void);
+\par void PianoStudioAutomatico(void);
+\par void OrdinamentoPianoStudio(void);
+\par void OrdinamentoPianoStudio(const string &file_piano);
+\par 
+\par #endif
+\par }{\f0\lang1040 
+\par 
+\par }{\f0\fs16\lang1040 /*
+\par  * File : main.C
+\par  *
+\par  * Contiene gli oggetti e le funzioni del programma principale, oltre
+\par  * alla funzione main per la partenza del programma.
+\par  *
+\par  *                        PIANO DI STUDIO AUTOMATICO
+\par  *
+\par */
+\par 
+\par #include <iostream.h>
+\par #include <fstream.h>
+\par #include <assert.h>
+\par 
+\par #include "Esame.h"
+\par #include "Hash_T.h"
+\par #include "Laurea.h"
+\par #include "TOPSORT.h"
+\par #include "grafica.h"
+\par #include "Menu.h"
+\par #include "main.h"
+\par #include <LEDA/string.h>
+\par 
+\par Laurea L;
+\par 
+\par void main(void)
+\par \{
+\par     Presentazione();
+\par     for(;;) SchermataPrincipale();
+\par \}
+\par 
+\par // Presentazione del programma
+\par void Presentazione(void)
+\par \{
+\par     cls();
+\par     gotoxy(26, 4);
+\par     neretto();
+\par     cout << "PIANO DI STUDIO AUTOMATICO" << endl;
+\par     gotoxy(11, 6);
+\par     normale();
+\par     cout << "Progetto di Laboratorio di Algoritmi e Strutture Dati I" << endl;
+\par     gotoxy(31, 8);
+\par     cout << "Anno 1997/98" << endl;
+\par     gotoxy(30, 10);
+\par     cout << "Realizzato da:" << endl;
+\par     sottolineato();
+\par     gotoxy(24, 12);
+\par     cout << "Dito Mauro : mat. 56/00492" << endl;    
+\par     gotoxy(20, 13);
+\par     cout << "Monaco Alessandro : mat. 56/01014" << endl;    
+\par     gotoxy(21, 14);
+\par     cout << "Pettisani Diego : mat. 56/100142" << endl;
+\par     normale();
+\par     gotoxy(23, 16);
+\par     cout << "Professore : Vincenzo Auletta" << endl;
+\par     lampeggia();
+\par     gotoxy(1, 24);
+\par     cout << "Premi invio per continuare" << flush;
+\par     no_cursore();
+\par     cin.get();
+\par     cursore();
+\par     normale();
+\par \}
+\par 
+\par // Visualizza il menu principale del programma
+\par void SchermataPrincipale(void)
+\par \{
+\par     cls();
+\par     Menu m(18, 7, 62, 18, "PIANO DI STUDIO AUTOMATICO", voci_principali, 3,
+\par \tab    TRUE);
+\par     m.StampaVociNumerate(2);
+\par     switch(m.FaiScelta("Scelga un opzione : ")) \{
+\par        case 1 : PianoStudioAutomatico();
+\par \tab \tab break;
+\par        case 2 : OrdinamentoPianoStudio();
+\par \tab \tab break;
+\par        case 3 : cls();
+\par \tab \tab exit(0);
+\par     \}
+\par \}
+\par 
+\par // Procedura che crea un piano di studi automatico
+\par void PianoStudioAutomatico(void)
+\par \{
+\par      cls();
+\par      string *esami = L.ListaEsami();
+\par      Menu m(2, 2, 78, 23, "PIANO DI STUDI AUTOMATIZZATO", esami, 
+\par             L.EsamiTotali(), TRUE);
+\par      Menu mi(10, 5, 70, 16, "LISTA DEGLI INDIRIZZI", indirizzi_esami, 3, TRUE);
+\par      string nome_file;
+\par      int n = L.EsamiTotali();
+\par      int n_sel;
+\par      bool *selezionati;
+\par 
+\par      mi.StampaVociNumerate(2);
+\par      int i_indirizzo = mi.FaiScelta("Scelga l'indirizzo a cui vuole iscriversi : ");
+\par      mi.Cancella(); 
+\par 
+\par      m.Messaggio("Digiti il nome del file in cui salvare il piano : ");
+\par 
+\par      cin >> nome_file;
+\par      if(nome_file[0] == '\\0') nome_file = "PIANO.TMP";
+\par 
+\par      selezionati = m.SelezionaVoci(L.EsamiLaurea(), n_sel);
+\par      Esame *esami_scelti = new Esame[n_sel];
+\par 
+\par      int i, j = 0;
+\par      for(j=0, i=0; j<n_sel && i<L.EsamiTotali(); i++)
+\par          if(selezionati[i]) 
+\par             esami_scelti[j++] = esami[i];         
+\par 
+\par      string *piano;
+\par      piano = L.CreaPiano(indirizzi_esami[i_indirizzo - 1], esami_scelti, 
+\par                          n_sel, nome_file);
+\par      cls();
+\par 
+\par      if(piano) \{ 
+\par           Menu mp(2, 2, 78, 23, "PIANO DI STUDI ELABORATO", piano, 
+\par \tab \tab  L.EsamiLaurea(), TRUE);
+\par \tab   mp.ElencaVoci();
+\par 
+\par           char ch;
+\par \tab   do \{
+\par                mp.Messaggio("Desidera visionare il piano ordinato (S/N) ? : ");
+\par                cin >> ch;
+\par                if(ch == 's' || ch == 'S') \{
+\par                    OrdinamentoPianoStudio(nome_file);
+\par \tab        \}
+\par \tab      \} while (ch != 's' && ch != 'S' && ch != 'n' && ch != 'N');
+\par           delete [] piano;
+\par      \} else \{
+\par           m.Visualizza();
+\par           m.Messaggio("Gli esami che ha scelto non appartengono all'indirizzo desiderato");
+\par           cin.get();
+\par      \} 
+\par      delete [] esami_scelti;
+\par      delete [] selezionati;
+\par      delete [] esami;
+\par \}
+\par 
+\par // Procedura che chiede un file in cui e' contenuto un piano di studio e
+\par // lo ordina
+\par void OrdinamentoPianoStudio(void)
+\par \{
+\par      cls();
+\par      Menu m(2, 2, 78, 23, "ORDINA PIANO DI STUDIO", 0, 0, TRUE);
+\par      string file_piano;
+\par      m.Messaggio("Inserisca il nome del file in cui e' contenuto il piano : ");
+\par      cin >> file_piano;
+\par      ifstream rf(file_piano, ios::in);
+\par      if(!rf) \{
+\par           m.Messaggio("File non esistente !");
+\par           cin.get(); cin.get();
+\par      \} else \{
+\par           OrdinamentoPianoStudio(file_piano);
+\par           rf.close();
+\par      \}
+\par \}
+\par 
+\par 
+\par // Procedura che ordina il piano di studi contenuto nel file file_piano
+\par void OrdinamentoPianoStudio(const string &file_piano)
+\par \{
+\par      cls();
+\par      
+\par      string *esami = L.OrdinaPiano(file_piano);    
+\par      if(esami == 0) \{
+\par         cerr << "Errore di riscontro dei nomi degli esame del piano" << endl; 
+\par         cerr << "Controllare bene la trascrizione dal file degli" << endl;
+\par         cerr << "indirizzi al file degli esami" << endl;
+\par         cin.get(); cin.get();
+\par      \} else \{
+\par         Menu m(2, 2, 78, 23, "ORDINA PIANO DI STUDIO", esami,  
+\par                L.EsamiLaurea(), TRUE);
+\par         cin.get();
+\par         m.ElencaVoci();
+\par \tab delete [] esami;
+\par     \}                 
+\par \}
+\par 
+\par 
+\par /*
+\par  * File : Esame.h
+\par  *
+\par  * Questa interfaccia permette di definire oggetti della classe Esame.
+\par  * La classe Esame contiene le informazioni necessarie per gestire degli 
+\par  * esami.
+\par  * La classe ha una classe Laurea come amica, questa classe e' la classe che
+\par  * si occupera della gestione di un corso di laurea. 
+\par  */
+\par 
+\par #ifndef _ESAME_H
+\par #define _ESAME_H
+\par 
+\par // Indica il numero massimo di propeudicita' di un esame
+\par const int MAX_PROPEUDICITA = 4;
+\par // Indica la lunghezza massima del nome di un esame
+\par const int MAX_NOME_ESAME = 80;
+\par 
+\par class Laurea;
+\par 
+\par class Esame \{
+\par               friend class Laurea;   
+\par public:
+\par               /* METODI DI GESTIONE */
+\par \tab       Esame(void);
+\par \tab       Esame(const char *s, short a = 0);
+\par \tab       Esame(const Esame& x);
+\par \tab       Esame& operator = (const Esame &x);
+\par               Esame& operator = (const char *s);
+\par               /* METODI DI ACCESSO */
+\par \tab       int operator == (const Esame &x) const;
+\par \tab       int operator != (const Esame &x) const;
+\par \tab       friend ostream& operator << (ostream &os, const Esame &es); 
+\par               const char *LeggiNome(void) const \{ return nome; \}
+\par \tab       int LeggiAnno(void) const \{ return anno; \}
+\par \tab       Esame& AggiungiPropeudicita(int x);
+\par \tab       Esame& ScriviNome(char *s);
+\par \tab       Esame& ScriviAnno(short a);
+\par \tab       int NumeroPropeudicita(void) const \{ return n; \}
+\par private:
+\par               /* MEMBRI */
+\par \tab       char nome[MAX_NOME_ESAME];  // nome dell'esame
+\par \tab       short anno;                 // anno dell'esame
+\par \tab       int prop[MAX_PROPEUDICITA]; // propedicita' dell'esame
+\par \tab       int n;                      // numero delle propeudicita'
+\par \};
+\par 
+\par #endif
+\par 
+\par 
+\par 
+\par 
+\par }{\f0\fs16\lang1040 /*
+\par  * File : Esame.C
+\par  * 
+\par  * Contiene le implementazioni dei metodi della classe Esame dichiarata 
+\par  * in Esame.h
+\par  *
+\par  */
+\par 
+\par #include <assert.h>
+\par #include <stdlib.h>
+\par #include <string.h>
+\par #include <iostream.h>
+\par #include <fstream.h>
+\par #include "Esame.h"
+\par 
+\par // Costruttore di default
+\par Esame::Esame(void) : anno(0), n(0)
+\par \{
+\par     nome[0] = '\\0';
+\par     for(int i=0; i<MAX_PROPEUDICITA; i++) prop[i] = -1;
+\par \}
+\par 
+\par 
+\par // Costruttore : vengono passati il nome dell'esame e l'anno di appartenenza.
+\par Esame::Esame(const char *s, short a) : anno(a), n(0)
+\par \{
+\par     assert(s);
+\par     strcpy(nome, s);
+\par     for(int i=0; i<MAX_PROPEUDICITA; i++) prop[i] = -1;
+\par \}
+\par 
+\par // Costruttore orientato agli oggetti
+\par Esame::Esame(const Esame& x) : anno(x.anno), n(x.n)
+\par \{
+\par     strcpy(nome, x.nome);
+\par     for(int i=0; i<MAX_PROPEUDICITA; i++) prop[i] = x.prop[i];
+\par \}
+\par 
+\par // Operatore di assegnamento
+\par Esame& Esame::operator = (const Esame &x)
+\par \{
+\par     anno = x.anno;
+\par     n = x.n;
+\par     strcpy(nome, x.nome);
+\par     for(int i=0; i<MAX_PROPEUDICITA; i++) prop[i] = x.prop[i];
+\par     return *this;
+\par \}
+\par 
+\par // Operatore di assegnamento tra un esame e una stringa di caratteri
+\par Esame& Esame::operator = (const char *s)
+\par \{
+\par     strcpy(nome, s);
+\par     return *this;
+\par \}
+\par 
+\par // Operatore di uguaglianza tra due esami : controlla l'uguaglianza dei nomi
+\par // dell'esame.
+\par int Esame::operator == (const Esame &x) const
+\par \{
+\par     return !strcmp(nome, x.nome);
+\par \}
+\par 
+\par // Operatore di disuguaglianza : controlla se i nomi dei due esami sono diversi
+\par int Esame::operator != (const Esame &x) const
+\par \{
+\par     return strcmp(nome, x.nome);
+\par \}
+\par 
+\par // operatore di output di un oggetto Esame
+\par ostream& operator << (ostream& os ,const Esame &es)
+\par \{
+\par    os << es.nome << " " << es.anno;
+\par 
+\par    return os;
+\par \}
+\par 
+\par // Aggiunge una propeudicita' all'esame : il valore che gli passiamo 
+\par // e' l'indice di un vettore di Esami che punta all'esame a cui e' 
+\par // propedeutico.
+\par Esame& Esame::AggiungiPropeudicita(int x)
+\par \{
+\par     if(n < MAX_PROPEUDICITA) prop[n++] = x;
+\par     else \{
+\par \tab  cerr << "\\nErrore -> Non e' possibile aggiungere altre prop." << endl;
+\par \tab  exit(-1);
+\par     \}
+\par     return *this;
+\par \}
+\par 
+\par // Scrive il nome dell'esame
+\par inline Esame& Esame::ScriviNome(char *s)
+\par \{
+\par    assert(s);
+\par    strcpy(nome, s);
+\par    return *this;
+\par \}
+\par 
+\par // Scrive l'anno dell'esame
+\par inline Esame& Esame::ScriviAnno(short a)
+\par \{
+\par    anno = a;
+\par    return *this;
+\par \}
+\par 
+\par 
+\par 
+\par /*
+\par  * File : Hash_T.h
+\par  *
+\par  * Questa interfaccia permette di gestire oggetti della classe HashTable.
+\par  * La classe implementa una tabella Hash di oggetti Esame che sfrutta 
+\par  * l'open addressing.
+\par  * Alla classe devono essere passati la dimensione della tabella hash e
+\par  * la funzione di hashing
+\par  */
+\par 
+\par #ifndef _Hash_T_h
+\par #define _Hash_T_h
+\par 
+\par #include <iostream.h>
+\par #include <LEDA/graph.h>
+\par #include "Esame.h"
+\par 
+\par // Oggetto esame constante che indica la casella vuota nella tabella Hash
+\par const Esame NIL("NIL");
+\par // Oggetto esame constante che indica la casella cancellata nella tabella Hash
+\par const Esame DELETED("DELETED");
+\par 
+\par class HashTable \{
+\par public:
+\par                /* METODI DI GESTIONE */\tab  
+\par                HashTable() : tab(0), hashing(0), size(0) \{ \}
+\par \tab        HashTable(int dim, int (*f)(const Esame&, int, int));
+\par \tab        HashTable(const HashTable&);
+\par \tab        ~HashTable(void);
+\par \tab        HashTable& Init_Hash(int dim, int (*f)(const Esame&, int, int));
+\par  
+\par                /* METODI DI ACCESSO */
+\par \tab        int Dimensione(void) const \{  return size;  \}
+\par                Esame& operator [] (int i);
+\par \tab        Esame operator [] (int i) const;
+\par \tab        int Insert(const Esame &k);
+\par \tab        int Search(const char *nome) const;
+\par \tab        friend ostream& operator << (ostream&, const HashTable&);
+\par                   
+\par private:
+\par                /* MEMBRI */    
+\par  \tab        Esame *tab;    // vettore di oggetti Esame
+\par \tab        int (*hashing)(const Esame&, int, int); // funzione hashing
+\par \tab        int size;     // dimensione tabella hash
+\par                
+\par \tab        /* METODI DI SUPPORTO */
+\par                void Verifica(int i) const;
+\par \};
+\par 
+\par // Funzione hash : implementa la scansione lineare
+\par // h(k, i) = (h'(k) + i) mod m
+\par int LinearProbing(const Esame &k, int i, int m);
+\par 
+\par #endif
+\par 
+\par 
+\par 
+\par 
+\par #include <assert.h>
+\par #include <stdlib.h>
+\par #include <string.h>
+\par #include <iostream.h>
+\par #include "Hash_T.h"
+\par #include "Esame.h"
+\par 
+\par 
+\par // Costruttore : Alla tabella hash devono essere passati la dimensione e
+\par // la funzione di hashing
+\par HashTable::HashTable(int dim, int (*f)(const Esame&, int, int))
+\par : size(dim), hashing(f)
+\par \{
+\par     if(dim > 0) \{
+\par  \tab tab = new Esame[dim];
+\par \tab assert(tab);
+\par     \} else \{
+\par \tab cerr << endl << "Dimensione della tabella hash errata !" << endl;
+\par \tab exit(-1);
+\par     \}
+\par     for(int i=0; i<dim; i++)
+\par        tab[i] = NIL;
+\par \}
+\par 
+\par // Costruttore orientato agli oggetti
+\par HashTable::HashTable(const HashTable& t)
+\par : tab(new Esame[t.size]), size(t.size), hashing(t.hashing)
+\par \{
+\par     assert(tab);
+\par     for(int i=0; i<size; i++) tab[i] = t.tab[i];
+\par \}
+\par 
+\par // Distruttore
+\par HashTable::~HashTable(void)
+\par \{
+\par     delete [] tab;
+\par \}
+\par 
+\par // Inizializza i valori di una tabella hash definita dal costruttore 
+\par // di default, se e' gia' stata inizializzata i valori precedenti non 
+\par // vengono modificati
+\par HashTable& HashTable::Init_Hash(int dim, int (*f)(const Esame&, int, int))
+\par \{ 
+\par     if (tab) return *this;
+\par 
+\par     if (dim > 0) \{
+\par  \tab tab = new Esame[dim];
+\par \tab assert(tab);
+\par         size = dim;
+\par         hashing = f;
+\par     \} else \{
+\par \tab cerr << endl << "Dimensione della tabella hash errata !" << endl;
+\par \tab exit(-1);
+\par     \}
+\par     for(int i=0; i<dim; i++)
+\par        tab[i] = NIL;
+\par     return *this;
+\par \}
+\par 
+\par // Legge l'i-esimo elemento della tabella hash
+\par Esame& HashTable::operator [] (int i)
+\par \{
+\par     Verifica(i);
+\par     return tab[i];
+\par \}
+\par 
+\par // Legge l'i-esimo elemento della tabella hash
+\par Esame HashTable::operator [] (int i) const
+\par \{
+\par     Verifica(i);
+\par     return tab[i];
+\par \}
+\par 
+\par // Inserisce un oggetto Esame nella tabella hash e restituisce la posizione.
+\par // Se la tabella hash e' piena restituisce -1.
+\par int HashTable::Insert(const Esame &k)
+\par \{
+\par    int i = 0, j;
+\par 
+\par    do \{
+\par \tab j = hashing(k, i, size);
+\par  \tab if(tab[j] == NIL) \{
+\par              tab[j] = k;
+\par \tab      return j;
+\par \tab \} else i++;
+\par    \} while(i < size);
+\par    return -1;
+\par \}
+\par 
+\par // Ricerca il nome di un esame nella tabella hash. Se l'esame e' presente 
+\par // restituisce la posizione altrimenti restituisce -1.
+\par int HashTable::Search(const char *nome) const
+\par \{
+\par    int i = 0, j;
+\par    Esame k(nome);
+\par 
+\par    do \{
+\par \tab j = hashing(k, i, size);
+\par \tab if(k == tab[j]) return j;
+\par \tab i++;
+\par    \} while( (tab[j] != NIL) && (i < size) );
+\par    return -1;
+\par \}
+\par 
+\par // Verifica se l'indice della tabella e' corretto 
+\par void HashTable::Verifica(int i) const
+\par \{
+\par    if(i < 0 && i >= size) \{
+\par        cerr << "Errore di indicizzazione della tabella hash" << endl;
+\par        exit(-1);
+\par    \}
+\par \}
+\par 
+\par // Stampa il contenuto della tabella hash su un flusso di output
+\par ostream& operator << (ostream& os, const HashTable& t)
+\par \{
+\par    for(int i=0; i<t.size; i++) \{
+\par        os << i << ") " << t.tab[i].LeggiNome() << t.tab[i].LeggiAnno() << endl;
+\par    \}
+\par    return os;
+\par \}
+\par 
+\par // Funzione hash che implementa la scansione lineare.
+\par // La funzione hash e' :
+\par // h(k, i) = (h'(k) + i) mod m
+\par int LinearProbing(const Esame &k, int i, int m)
+\par \{
+\par    long val = 0;
+\par    char buffer[256];
+\par    int len;
+\par 
+\par    strcpy(buffer, k.LeggiNome());
+\par    len = strlen(buffer);
+\par    for(int j=0; j<len; j++)
+\par \tab val += buffer[j];
+\par    return (val + i) % m;
+\par \}
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par /*
+\par  * File : Laurea.h
+\par  *
+\par  * Questa interfaccia permette di definire un oggetto della classe Laurea.
+\par  * La classe Laurea permette di creare e ordinare piani di studio.
+\par  * L'elenco degli esami con le rispettive propeudicita' e l'elenco degli 
+\par  * indirizzi con i rispetti esami fondamentali, di indirizzo e complementari
+\par  * del corso di laurea sono contenuti in due file da passare all'oggetto
+\par  * Laurea. I nome dei file di default sono rispettivamente ESAMI e INDIRIZZI 
+\par  */
+\par 
+\par #ifndef _LAUREA_H
+\par #define _LAUREA_H
+\par 
+\par #include "Hash_T.h"
+\par #include "Esame.h"
+\par 
+\par // Costante che indica il numero di esami massimo per raggiungere la laurea
+\par const short N_LAUREA_DEFAULT = 24;
+\par const short N_ANNI_DEFAULT = 5;
+\par 
+\par class Laurea \{
+\par public:
+\par        /* METODI DI GESTIONE */
+\par        Laurea(const string & = "ESAMI", const string & = "INDIRIZZI", 
+\par               short n = N_LAUREA_DEFAULT, short m = N_ANNI_DEFAULT);
+\par         Laurea(const Laurea&);
+\par        ~Laurea()\{ \}
+\par 
+\par        /* METODI DI ACCESSO */
+\par        short EsamiTotali(void) const \{ return n_esami; \}
+\par        short EsamiLaurea(void) const \{ return n_laurea; \}
+\par        string* ListaEsami(void) const;
+\par 
+\par        /* METODI DI REALIZZAZIONE */
+\par        string* CreaPiano(const string &, const Esame *, int, 
+\par                          const string & = "PIANO.TMP") const;
+\par 
+\par        string* OrdinaPiano(const string & = "PIANO.TMP") const;
+\par private:
+\par        /* MEMBRI */
+\par        HashTable ht;
+\par        short n_esami; 
+\par        short n_laurea;
+\par        short n_anni;
+\par        string file_esami;
+\par        string file_indirizzi;
+\par        
+\par        /* METODI DI SUPPORTO */
+\par        int NumeroEsami(void) const;       
+\par        void LetturaFile(void);
+\par        int ContaEsamiIndirizzo(const string &indirizzo, int &d, int &nf, 
+\par                                int &ni, int &nc) const;
+\par        void InserisciEsamiIndirizzo(const string &indirizzo, HashTable &f,
+\par                                     HashTable &i, HashTable &c) const;
+\par \};
+\par \tab  
+\par 
+\par #endif
+\par 
+\par 
+\par 
+\par /*
+\par  * File : Laurea.C
+\par  * 
+\par  * Implementa i metodi della classe Laurea dichiarata in Laurea.h
+\par  *
+\par  */
+\par 
+\par #include <assert.h>
+\par #include <string.h>
+\par #include <iostream.h>
+\par #include <fstream.h>
+\par #include <stdlib.h>
+\par #include <time.h>
+\par 
+\par #include "grafica.h"
+\par #include "Hash_T.h"
+\par #include "Esame.h"
+\par #include "Laurea.h"
+\par #include "TOPSORT.h"
+\par #include <LEDA/string.h>
+\par 
+\par // Costruttore : vengono passati il nome del file contenente gli esami con 
+\par // le rispettive propeudicita', il nome del file contente gli indirizzi con
+\par // i rispettivi esami fondamentali, di indirizzo e complementari e il numero
+\par // di esami per conseguire alla laurea.
+\par Laurea::Laurea(const string & es, const string & ind, short n, short m) :ht(), 
+\par                n_laurea(n), file_esami(es), file_indirizzi(ind), n_anni(m) 
+\par \{ 
+\par    n_esami = NumeroEsami();
+\par    LetturaFile();
+\par \}               
+\par 
+\par // Costruttore orientato agli oggetti
+\par Laurea::Laurea(const Laurea &L) : ht(L.ht), n_esami(L.n_esami), 
+\par                                   n_laurea(L.n_laurea),
+\par                                   n_anni(L.n_anni),
+\par                                   file_esami(L.file_esami), 
+\par                                   file_indirizzi(L.file_indirizzi)
+\par \{
+\par        
+\par \}
+\par 
+\par // Restituisce un vettore di stringhe contenenti i nomi degli esami del 
+\par // corso di laurea
+\par string* Laurea::ListaEsami(void) const
+\par \{
+\par    int i;
+\par    string *s = new string[n_esami];
+\par    assert(s);
+\par 
+\par    for(int i=0; i<n_esami; i++) 
+\par       s[i] = ht[i].LeggiNome();
+\par 
+\par    return s;
+\par \}
+\par 
+\par // Crea un piano di studio corretto.
+\par // Alla funzione vengono passati l'indirizzo del piano di studio, un vettore
+\par // di oggetti Esame contenenti le scelte dell'utente, la dimensione di questo
+\par // vettore e il file in cui salvare il piano di studi
+\par // La funzione restituisce una vettore di stringhe contente il piano di studio
+\par // corretto, se la funzione non puo' generare un piano di studio corretto
+\par // restituisce 0.
+\par string* Laurea::CreaPiano(const string& indirizzo, const Esame *scelta,int dim,
+\par                           const string& file_piano) const
+\par \{
+\par    HashTable fondamentali, indirizzi, complementari;
+\par    int num_fond, num_ind, num_comp, n, d;
+\par    int i, j, k, ris;
+\par    Esame *piano = new Esame[n_laurea];   
+\par 
+\par    assert(piano);
+\par 
+\par    srand((int) time(NULL));
+\par    n = ContaEsamiIndirizzo(indirizzo, d, num_fond, num_ind, num_comp);
+\par 
+\par    if(n == 0) \{
+\par        cerr << endl << "Il file " << file_indirizzi << " e' errato" << endl;
+\par        exit(-1);
+\par    \}
+\par    
+\par    fondamentali.Init_Hash(num_fond, LinearProbing);
+\par    indirizzi.Init_Hash(num_ind, LinearProbing);
+\par    complementari.Init_Hash(num_comp, LinearProbing);
+\par    
+\par    InserisciEsamiIndirizzo(indirizzo, fondamentali, indirizzi, complementari);
+\par  
+\par    for(j=0; j<dim; j++) \{
+\par      if ((ris = fondamentali.Search(scelta[j].LeggiNome())) == -1)
+\par        if (( ris = indirizzi.Search(scelta[j].LeggiNome())) == -1) 
+\par \tab  if ((ris = complementari.Search(scelta[j].LeggiNome())) == -1) \{  
+\par               delete [] piano;
+\par \tab       return 0;  
+\par \tab  \}
+\par \tab  else \{ 
+\par \tab       piano[j]=complementari[ris];
+\par \tab       complementari[ris] = DELETED;
+\par \tab  \}
+\par        else \{
+\par \tab  piano[j]=indirizzi[ris];
+\par \tab  d--;
+\par \tab  indirizzi[ris] = DELETED;
+\par        \} 
+\par      else \{
+\par        piano[j]=fondamentali[ris];
+\par        fondamentali[ris] = DELETED;
+\par      \}
+\par    \}
+\par         
+\par    for(i=0 ; i<num_fond; i++) 
+\par        if (fondamentali[i] != DELETED)
+\par            piano[j++] = fondamentali[i];
+\par     
+\par    for(i=0; i<d; i++) \{
+\par      do \{
+\par           k = rand() % num_ind;
+\par         \}  while(indirizzi[k] == DELETED);
+\par      piano[j++] = indirizzi[k];
+\par      indirizzi[k] = DELETED;  
+\par        
+\par    \}
+\par    
+\par    for(i=0; i<(n_laurea - num_fond - d); i++) \{
+\par        do \{
+\par           k = (rand() % num_comp);
+\par \tab \} while(complementari[k] == DELETED);
+\par        piano[j++] = complementari[k];
+\par        complementari[k] = DELETED;
+\par      \}                 
+\par    
+\par    ofstream wf(file_piano, ios::out);
+\par    string *str_piano = new string[n_laurea];
+\par 
+\par    for(i=0; i<n_laurea; i++) \{
+\par       str_piano[i] = piano[i].LeggiNome();
+\par       wf << piano[i].LeggiNome() << endl;
+\par     \}
+\par    wf.close(); 
+\par    delete [] piano;
+\par    return str_piano; 
+\par \}
+\par 
+\par // Ordina il piano di studi 
+\par // Prima la funzione crea il grafo delle propeudicita', quindi viene eseguito
+\par // il topological sort sul grafo. La funzione restituisce un vettore di
+\par // stringhe contenente il piano ordinato sia in base alle propeudicita' e sia
+\par // in base all'anno.
+\par string* Laurea::OrdinaPiano(const string &File_Piano) const
+\par \{
+\par   graph G;
+\par   node **na;
+\par   node_map<Esame> nmap(G);
+\par   char nomesame[128]; 
+\par   HashTable es_pia(n_laurea, LinearProbing);
+\par   int pos = 0;
+\par   int pos_ht; 
+\par 
+\par   ifstream rf(File_Piano, ios::in);
+\par   if (!rf) return 0;
+\par 
+\par   na = new node*[n_laurea];
+\par   assert(na);
+\par 
+\par   // crea i vertici del grafo, il vettore di puntatori ai vertici del grafo
+\par   // e la mappa dei nodi
+\par   while(rf && rf.getline(nomesame, 128))\{
+\par      Esame Esa(nomesame);
+\par      es_pia.Insert(Esa);
+\par      pos = es_pia.Search(nomesame);
+\par      na[pos] = new node;
+\par      *na[pos] = G.new_node();
+\par      pos_ht = ht.Search(nomesame);
+\par      if(pos_ht == -1) \{
+\par        cls();
+\par        buff();
+\par        cerr << "L'esame : [" << nomesame << "] non e' presente nel file degli esami" << endl;
+\par        return 0;
+\par      \}
+\par      nmap[*na[pos]] = ht[pos_ht];  
+\par   \}
+\par   rf.close();
+\par 
+\par   int i, pos_prop, indice;
+\par   Esame a;  
+\par   node u;  
+\par 
+\par   // crea gli archi del grafo
+\par   forall_nodes (u, G) \{
+\par       a = nmap[u];
+\par       pos = ht.Search(a.LeggiNome());
+\par       for(i=0; i<ht[pos].n; i++) \{
+\par          pos_prop = ht[pos].prop[i];
+\par          indice = es_pia.Search(ht[pos_prop].LeggiNome());    
+\par          G.new_edge(*na[indice], u);
+\par       \}
+\par    \}
+\par 
+\par    // Topological Sort sul grafo
+\par    Esame *L = TOP_SORT(G, nmap, n_anni);
+\par    
+\par    string *ordinato = new string[n_laurea];
+\par    assert(ordinato);
+\par    
+\par    for(i=0; i<n_laurea; i++) 
+\par      ordinato[i] = L[i].LeggiNome();    
+\par 
+\par    return ordinato;
+\par \}
+\par 
+\par // Restituisce il numero di esami memorizzati nel file corrispondente
+\par int Laurea::NumeroEsami(void) const
+\par \{
+\par    ifstream rf(file_esami, ios::in);
+\par    char ch;
+\par    int n = 0;
+\par 
+\par    while(rf && rf >> ch) \{
+\par        if(ch == '[') n++;
+\par    \}
+\par 
+\par    rf.close();
+\par    return n;
+\par \}
+\par 
+\par // Legge il file degli esami alla creazione di un oggetto Laurea, 
+\par // inizializzando la tabella hash della classe contentente gli esami, e
+\par // per ogni esame le loro propeudicita'.
+\par void Laurea::LetturaFile(void)
+\par \{
+\par    char ch;
+\par    char buffer[128],nome_es[128];
+\par    int anno;
+\par    int n = NumeroEsami();
+\par    int i, j;
+\par 
+\par    ht.Init_Hash(n, LinearProbing);
+\par    ifstream rf(file_esami, ios::in);
+\par 
+\par    // inserisce gli esami nella tabella 
+\par    while(rf && rf >> ch) \{
+\par      if(ch == '[') \{
+\par        rf.getline(buffer, 128, ']');
+\par        rf >> anno;
+\par        Esame k(buffer, anno);
+\par        i = ht.Insert(k);
+\par      \}
+\par    \}
+\par    rf.close(); 
+\par 
+\par    // costruisce le propeudicita' nella tabella hash
+\par    char nome[128];
+\par    rf.open(file_esami, ios::in);
+\par    while(rf && rf >> ch) \{
+\par        if(ch == '[') \{
+\par           rf.getline(nome, 128, ']');
+\par           rf.getline(buffer, 128);
+\par           i = ht.Search(nome);
+\par        \} else if(ch != '\\n') \{
+\par \tab     rf.putback(ch);
+\par             rf.getline(buffer, 128);
+\par             j = ht.Search(buffer);
+\par             ht[i].AggiungiPropeudicita(j);
+\par        \}
+\par    \}
+\par    rf.close();
+\par \}
+\par 
+\par // Conta il numero di esami fondamentali, specifici per indirizzo e 
+\par // complementari dell'indirizzo specificato. La funzione restituisce 
+\par // la somma totale di questi esami.
+\par int Laurea::ContaEsamiIndirizzo(const string &indirizzo, int &d, int &nf, 
+\par                                 int &ni, int &nc) const
+\par \{
+\par   ifstream rf(file_indirizzi, ios::in);
+\par   char ch;
+\par   char buffer[128];
+\par 
+\par   nf = ni = nc = 0;
+\par     
+\par   while(rf && rf >> ch) 
+\par        if(ch == '[') \{
+\par             rf.getline(buffer, 128, ']');
+\par             if(strcmp(buffer, indirizzo) == 0) break;
+\par        \}
+\par   if(!rf) \{
+\par       cerr << "Indirizzo " << indirizzo << " non esistente !!!" << endl;
+\par       return 0;
+\par   \}
+\par   
+\par   while(rf && rf >> ch) 
+\par        if(ch == '#') \{
+\par             rf.getline(buffer, 128, '#');
+\par             if(strcmp(buffer, "Fondamentali") == 0) break;
+\par         \}
+\par   if(!rf) \{
+\par       cerr << "File : " << file_indirizzi << " - Indirizzo : " << indirizzo
+\par            << endl;
+\par       cerr << "Mancano i #Fondamentali#" << endl;
+\par       return 0;
+\par   \}          
+\par   
+\par   while(rf && rf >> ch)
+\par      if(ch == '-') nf++;
+\par      else if(ch == '#') break;
+\par   if(!rf) \{
+\par       cerr << "File : " << file_indirizzi << " - Indirizzo : " << indirizzo
+\par            << endl;
+\par       cerr << "Mancano gli esami #Indirizzo# e #Complementari#" << endl;
+\par       return 0;
+\par   \}
+\par    
+\par   rf.getline(buffer, 128, '#');
+\par   if(strcmp(buffer, "Indirizzo") != 0) \{ 
+\par       cerr << "File : " << file_indirizzi << " - Indirizzo : " << indirizzo
+\par            << endl;
+\par       cerr << "Mancano gli esami #Indirizzo#" << endl;
+\par       return 0;
+\par   \}
+\par 
+\par   rf >> d;
+\par   if(d <= 0) \{
+\par       cerr << "File : " << file_indirizzi << " - Indirizzo : " << indirizzo
+\par            << endl;
+\par       cerr << "Errore limite numero esami di indirizzo !\\n" << endl;
+\par       return 0;
+\par   \} 
+\par 
+\par   while(rf && rf >> ch)
+\par      if(ch == '-') ni++;
+\par      else if(ch == '#') break;
+\par   if(!rf) \{
+\par       cerr << "File : " << file_indirizzi << " - Indirizzo : " << indirizzo
+\par            << endl;
+\par       cerr << "Mancano i #Complementari#" << endl;
+\par       return 0;
+\par   \}  
+\par 
+\par   rf.getline(buffer, 128, '#');
+\par   if(strcmp(buffer, "Complementari") != 0) \{
+\par       cerr << "File : " << file_indirizzi << " - Indirizzo : " << indirizzo
+\par            << endl;
+\par       cerr << "Mancano i #Complementari#" << endl;
+\par       return 0;
+\par   \}
+\par   while(rf && rf >> ch)
+\par      if(ch == '-') nc++;
+\par      else if(ch == '[') break;
+\par 
+\par   rf.close();
+\par   
+\par   if(ni < d) \{
+\par     cerr << "File : " << file_indirizzi << " - Indirizzo : " << indirizzo
+\par          << endl;
+\par     cerr << "Esami di indirizzo troppo pochi" << endl;
+\par     return 0;
+\par   \}
+\par    
+\par   if(nf + ni + nc < n_laurea) \{
+\par     cerr << "File : " << file_indirizzi << " - Indirizzo : " << indirizzo
+\par          << endl;
+\par     cerr << "Il totale degli esami e' troppo piccolo, almeno" << n_laurea 
+\par          << endl;
+\par     return 0;
+\par   \}
+\par  
+\par   return nf + ni + nc;
+\par \}
+\par 
+\par // Inserisce in 3 tabelle hash rispettivamente gli esami fondamentali, 
+\par // specifici per indirizzo e complementari dell' indirizzo specificato 
+\par void Laurea::InserisciEsamiIndirizzo(const string &indirizzo, HashTable &f,
+\par                                      HashTable &i, HashTable &c) const
+\par \{
+\par   ifstream rf(file_indirizzi, ios::in);
+\par   char ch;
+\par   char buffer[128];
+\par 
+\par   while(rf && rf >> ch) 
+\par        if(ch == '[') \{
+\par             rf.getline(buffer, 128, ']');
+\par             if(strcmp(buffer, indirizzo) == 0) break;
+\par        \}
+\par   if(!rf) \{
+\par       cerr << "File : " << file_indirizzi << " - Indirizzo : " << indirizzo
+\par            << endl;
+\par       cerr << "Indirizzo non esistente !!!" << endl;
+\par       exit(-1);
+\par   \}
+\par   
+\par   while(rf && rf >> ch) 
+\par        if(ch == '#') \{
+\par             rf.getline(buffer, 128, '#');
+\par             if(strcmp(buffer, "Fondamentali") == 0) break;
+\par         \}
+\par   if(!rf) \{
+\par       cerr << "File : " << file_indirizzi << " - Indirizzo : " << indirizzo
+\par            << endl;
+\par       cerr << "Mancano i #Fondamentali#" << indirizzo << endl;
+\par       exit(-1);
+\par   \}          
+\par   
+\par   while(rf && rf >> ch)
+\par      if(ch == '-') \{
+\par           rf.getline(buffer, 128);
+\par           f.Insert(buffer);
+\par      \} else if(ch == '#') break;
+\par   if(!rf) \{
+\par       cerr << "File : " << file_indirizzi << " - Indirizzo : " << indirizzo
+\par            << endl;
+\par       cerr << "Mancano i #Fondamentali# e #Indirizzo#" << endl;
+\par       exit(-1);
+\par   \}
+\par    
+\par   rf.getline(buffer, 128, '#');
+\par   if(strcmp(buffer, "Indirizzo") != 0) \{ 
+\par       cerr << "File : " << file_indirizzi << " - Indirizzo : " << indirizzo
+\par            << endl;
+\par       cerr << "Mancano gli #Indirizzo#" << endl;
+\par       exit(-1);
+\par   \}
+\par 
+\par   int d;
+\par   rf >> d;
+\par 
+\par   while(rf && rf >> ch)
+\par      if(ch == '-') \{
+\par           rf.getline(buffer, 128);
+\par           i.Insert(buffer);
+\par      \} else if(ch == '#') break;
+\par   if(!rf) \{
+\par       cerr << "File : " << file_indirizzi << " - Indirizzo : " << indirizzo
+\par            << endl;
+\par       cerr << "Mancano i #Complementari#" << endl;
+\par       exit(-1);
+\par   \}  
+\par 
+\par   rf.getline(buffer, 128, '#');
+\par   if(strcmp(buffer, "Complementari") != 0) \{
+\par       cerr << "File : " << file_indirizzi << " - Indirizzo : " << indirizzo
+\par            << endl;
+\par       cerr << "Mancano i #Complementari#" << endl;
+\par       exit(-1);
+\par   \}
+\par   while(rf && rf >> ch)
+\par      if(ch == '-') \{
+\par            rf.getline(buffer, 128);
+\par            c.Insert(buffer);
+\par      \}  else if(ch == '[') break;
+\par \}
+\par 
+\par 
+\par 
+\par 
+\par #ifndef _TOPSORT_H
+\par #define _TOPSORT_H
+\par 
+\par #include "Esame.h"
+\par #include <LEDA/list.h>
+\par 
+\par // Enumerazione che indica il colore di un vertice durante una visita DFS
+\par enum visited \{ WHITE, GRAY, BLACK \};
+\par 
+\par // Struttura contente tutte le informazioni necessarie per effettuare
+\par // la visita DFS e l'ordinamento topologico
+\par struct infonode \{
+\par   visited color;
+\par   int discover;
+\par   int finish;
+\par \};
+\par 
+\par 
+\par /*
+\par  * Esegue il counting sort su una lista concatenata di Esame.
+\par  * L'ordinamento viene effetuato in base all'anno di ogni oggetto Esame
+\par  * della lista.
+\par  * Alla funzione vengono passati la lista di Esame, la dimensione della
+\par  * lista e l'anno massimo a cui puo' appartenere un esame.
+\par  */
+\par Esame *counting_sort(list<Esame> &L, int n, int k);
+\par 
+\par /*
+\par  * Esegue una visita DFS su un grafo G, la funzione crea anche una lista
+\par  * concatenata di Esame che continene l'ordinamento topologico del grafo
+\par  * in base alle propeudicita'.
+\par  */
+\par void DFS(const graph &G, list<Esame> &L, const node_map<Esame> &nmap);
+\par 
+\par /*
+\par  * Funzione di appoggio per la DFS. 
+\par  */
+\par void DFS_VISIT (const node &u, node_map<infonode> &Vertice, int &time,
+\par \tab \tab list<Esame> &L, const node_map<Esame> &nmap);
+\par 
+\par /* 
+\par  * La funzione restituisce un vettore di esami sia ordinato topologicamente
+\par  * in base alle propeudicita' e sia ordinato in base all'anno di
+\par  * appartenenza di un esame.
+\par  */
+\par Esame *TOP_SORT(const graph &G, const node_map<Esame> &nmap, int k);
+\par 
+\par #endif
+\par 
+\par }{\f0\fs16\lang1040 
+\par 
+\par }{\f0\fs16\lang1040 #include <stdlib.h>
+\par #include <assert.h>
+\par #include <LEDA/graph.h>
+\par #include <LEDA/list.h>
+\par #include "TOPSORT.h"
+\par 
+\par // Esegue il counting sort su una lista concatenata di Esame.
+\par // L'ordinamento viene effetuato in base all'anno di ogni oggetto Esame
+\par // della lista.
+\par // Alla funzione vengono passati la lista di Esame, la dimensione della
+\par // lista e l'anno massimo a cui puo' appartenere un esame.
+\par Esame *counting_sort(list<Esame> &L, int n, int k)
+\par \{
+\par   int i;
+\par   Esame *buffer = new Esame[n];
+\par   assert(buffer);
+\par   int *counter = new int[k];
+\par   assert(counter);
+\par   
+\par   list_item it = L.first(); 
+\par   
+\par   for(i=0; i<k; i++)  counter[i] = 0;
+\par   for(i=0; i<n; i++) \{
+\par     counter[L.contents(it).LeggiAnno()-1]++;
+\par     it = L.succ(it);
+\par   \}
+\par   for(i=1; i<k; i++)  counter[i] += counter[i-1];
+\par   it = L.last();
+\par   for(i=n-1; i>=0; i--) \{
+\par       buffer[--counter[(L.contents(it).LeggiAnno()-1)]] = L.contents(it);
+\par       it = L.pred(it);
+\par   \}
+\par   delete counter;
+\par   return buffer;
+\par \}
+\par 
+\par 
+\par // Esegue una visita DFS su un grafo G, la funzione crea anche una lista
+\par // concatenata di Esame che continene l'ordinamento topologico del grafo
+\par // in base alle propeudicita'.
+\par void DFS(const graph &G, list<Esame> &L, const node_map<Esame> &nmap)
+\par \{
+\par    int time = 0;
+\par    node w;
+\par    node_map<infonode> Vertice(G);
+\par 
+\par    forall_nodes(w, G) Vertice[w].color = WHITE;
+\par 
+\par    forall_nodes(w, G)
+\par       if(Vertice[w].color == WHITE) DFS_VISIT(w, Vertice, time, L, nmap);
+\par 
+\par    return ;
+\par \}
+\par 
+\par // Funzione di appoggio per la DFS.
+\par void DFS_VISIT(const node &u, node_map<infonode> &Vertice, int &time,
+\par \tab        list<Esame> &L, const node_map<Esame> &nmap)
+\par \{
+\par    node v;
+\par    Vertice[u].color = GRAY;
+\par    Vertice[u].discover = ++time;
+\par    forall_adj_nodes(v, u)
+\par       if(Vertice[v].color == WHITE) DFS_VISIT(v, Vertice, time, L, nmap);
+\par       else  if(Vertice[v].color == GRAY) \{
+\par          cerr << "Grafo ciclico --> Il file contenente gli esami e' errato" 
+\par               << endl;
+\par          exit(-1);
+\par       \}
+\par    Vertice[u].color = BLACK;
+\par    Vertice[u].finish = ++time;
+\par    L.push(nmap[u]);
+\par \}
+\par 
+\par // La funzione restituisce un vettore di esami sia ordinato topologicamente
+\par // in base alle propeudicita' e sia ordinato in base all'anno di
+\par // appartenenza di un esame.
+\par Esame *TOP_SORT(const graph &G, const node_map<Esame> &nmap, int k)
+\par \{
+\par     list<Esame> L;
+\par     DFS(G, L, nmap);
+\par 
+\par     //ordina lista L con counting sort;
+\par 
+\par     return  counting_sort(L, 24, k);
+\par \}}{\f0\fs16\lang1040 
+\par }{\f0\lang1040 
+\par 
+\par }{\f0\fs16\lang1040 /* Filr : grsfivs.h
+\par  */
+\par 
+\par }{\f0\fs16\lang1040 #ifndef _GRAFICA_H
+\par #define _GRAFICA_H
+\par 
+\par #include <stdlib.h>
+\par #include <iostream.h>
+\par 
+\par 
+\par inline void normale() \{ cout << "\\033[0m";\}
+\par inline void neretto() \{ cout << "\\033[1m";\}
+\par inline void inverso() \{ cout << "\\033[7m";\}
+\par inline void cls() \{ cout << "\\033[2J\\033[H";\}
+\par inline void cursore() \{ cout << "\\033[?25h";\}
+\par inline void no_cursore() \{ cout << "\\033[?25l";\}
+\par inline void sottolineato() \{ cout << "\\033[4m";\}
+\par inline void lampeggia() \{ cout << "\\033[5m";\}
+\par inline void beep() \{ cout << "\\007";\}
+\par inline void gotoxy(int x, int y) \{ cout.form("\\033[%d;%dH", y, x);\}
+\par inline void graphic_on()\{cout << "\\033(0";\}
+\par inline void graphic_off()\{cout << "\\033(B";\}
+\par inline void no_buff() \{ system ("stty raw -echo"); \}
+\par inline void buff() \{ system ("stty -raw echo"); \}
+\par 
+\par #endif
+\par }{\f0\fs16\lang1040 
+\par }{\f0\lang1040 
+\par }{\f0\fs16\lang1040 /*
+\par  * File : Menu.h
+\par  *
+\par  * Questa interfaccia permette l'utilizzo della classe Menu.
+\par  * Questa classe permette di gestire finestre contenti voci di un menu.
+\par  * Tramite questa classe possiamo elencare, numerare, scegliere una o pi\emdash 
+\par  * voci di un menu.
+\par  */
+\par 
+\par #ifndef _MENU_H
+\par #define _MENU_H
+\par 
+\par #include "LEDA/string.h"
+\par 
+\par /* Coordinate massime di un menu */
+\par const int X_MIN = 1;
+\par const int X_MAX = 80;
+\par const int Y_MIN = 1;
+\par const int Y_MAX = 25;
+\par 
+\par class Menu \{
+\par public:
+\par              /* METODI DI GESTIONE */
+\par \tab      Menu() : x1(0), y1(0), x2(0), y2(0), titolo(), voci(0),
+\par \tab \tab       n_voci(0), visibile(FALSE)
+\par \tab      \{ titolo[0] = '\\0'; \}
+\par \tab      Menu(short, short, short, short, string, string *, int,
+\par \tab \tab   bool = FALSE);
+\par \tab      Menu(const Menu &);
+\par \tab      ~Menu(void) \{ delete voci; \}
+\par \tab      Menu& Init(short, short, short, short, string, string *,
+\par \tab \tab \tab int, bool = FALSE);
+\par 
+\par              /* METODI DI REALIZZAZIONE */
+\par \tab      Menu& Visualizza(void);
+\par \tab      Menu& Cancella(void);
+\par \tab      const Menu& Messaggio(string msg) const;
+\par \tab      int FaiScelta(string msg) const;
+\par \tab      const Menu& StampaVociNumerate(unsigned int spazio = 1) const;
+\par \tab      const Menu& ElencaVoci(void) const;
+\par \tab      bool *SelezionaVoci(int, int &) const;
+\par private:
+\par              /* MEMBRI */
+\par \tab      short x1, y1, x2, y2; // coordinate finestra del menu
+\par \tab      string titolo; // titolo del finestra del menu
+\par \tab      string *voci;  // vettore contenente le voci del menu
+\par \tab      int n_voci;    // numero delle voci del menu
+\par \tab      bool visibile; // indica se un menu e' visibile o meno
+\par              
+\par              /* METODI DI SUPPORTO */
+\par \tab      void StampaTitolo(void) const;
+\par \tab      void StampaVoci(int inf, int sup) const;
+\par \tab      const Menu& StampaVociNumerate(int inf, int sup, bool *) const;
+\par \tab      void CancellaScritte(void) const;
+\par \tab      void CancellaScritteInferiori(void) const;
+\par \};
+\par 
+\par // La funzione legge un intero da tastiera alla posizione x, y
+\par // e lo restituisce
+\par int GetInteger(int x, int y);
+\par 
+\par #endif
+\par 
+\par 
+\par 
+\par }{\f0\fs16\lang1040 /*
+\par  * File : Menu.C
+\par  *
+\par  * Implementazioni dei metodi della classe Menu definita in Menu.h
+\par  *
+\par  */
+\par 
+\par #include <assert.h>
+\par #include <iostream.h>
+\par #include <ctype.h>
+\par #include <stdlib.h>
+\par #include "LEDA/string.h"
+\par #include "grafica.h"
+\par #include "Menu.h"
+\par 
+\par // Costruttore del menu
+\par Menu::Menu(short c_x1, short c_y1, short c_x2, short c_y2, string tit,
+\par \tab    string *a, int n, bool v) : x1(c_x1), y1(c_y1), x2(c_x2),
+\par \tab \tab \tab \tab        y2(c_y2), titolo(tit), n_voci(n),
+\par \tab \tab \tab \tab        visibile(v)
+\par \{
+\par    voci = new string[n];
+\par    assert(voci);
+\par    for(int i=0; i<n; i++)  voci[i] = a[i];
+\par 
+\par    if(x1 > x2) \{
+\par      int temp = x1;
+\par      x1 = x2;
+\par      x2 = temp;
+\par    \}
+\par 
+\par    if(y1 > y2) \{
+\par      int temp = y1;
+\par      y1 = y2;
+\par      y2 = temp;
+\par    \}
+\par    if(x1 < X_MIN) x1 = X_MIN;
+\par    if(x2 > X_MAX) x2 = X_MAX;
+\par    if(y1 < Y_MIN) y1 = Y_MIN;
+\par    if(y2 > Y_MAX) y2 = Y_MAX;
+\par    if(visibile) Visualizza();
+\par \}
+\par 
+\par // Costruttore orientato agli oggetti della classe Menu
+\par Menu::Menu(const Menu &m) : x1(m.x1), y1(m.y1), x2(m.x2), y2(m.y2),
+\par \tab \tab \tab     titolo(m.titolo), n_voci(m.n_voci),
+\par \tab \tab \tab     visibile(m.visibile)
+\par \{
+\par    voci = new string[n_voci];
+\par    assert(voci);
+\par    for(int i=0; i<n_voci; i++)  voci[i] = m.voci[i];
+\par \}
+\par 
+\par // Inizializza i valori di un menu non inizializzato dal costruttore
+\par // di default
+\par Menu& Menu::Init(short c_x1, short c_y1, short c_x2, short c_y2, string tit,
+\par \tab \tab  string *a, int n, bool v)
+\par \{
+\par    if(voci != 0) return *this;
+\par 
+\par    voci = new string[n];
+\par    assert(voci);
+\par    for(int i=0; i<n; i++)  voci[i] = a[i];
+\par 
+\par    n_voci = n;
+\par    titolo = tit;
+\par    visibile = v;
+\par 
+\par    if(c_x1 < c_x2) \{
+\par        x1 = c_x1;
+\par        x2 = c_x2;
+\par    \} else \{
+\par        x2 = c_x1;
+\par        x1 = c_x2;
+\par    \}
+\par    if(c_y1 < c_y2) \{
+\par        y1 = c_y1;
+\par        y2 = c_y2;
+\par    \} else \{
+\par        y2 = c_y1;
+\par        y1 = c_y2;
+\par    \}
+\par    if(x1 < X_MIN) x1 = X_MIN;
+\par    if(x2 > X_MAX) x2 = X_MAX;
+\par    if(y1 < Y_MIN) y1 = Y_MIN;
+\par    if(y2 > Y_MAX) y2 = Y_MAX;
+\par 
+\par    if(visibile) Visualizza();
+\par 
+\par    return *this;
+\par \}
+\par 
+\par // Visualizza la finestra del menu
+\par Menu& Menu::Visualizza(void)
+\par \{
+\par    short i;
+\par 
+\par    if(voci == 0) return *this;
+\par 
+\par    visibile = TRUE;
+\par 
+\par    graphic_on();
+\par    no_cursore();
+\par 
+\par    // bordo finestra
+\par    gotoxy(x1, y1);
+\par    cout << (char) 108;
+\par    for(i=0; i<x2-x1-1; i++) cout << (char) 113;
+\par    cout << (char) 107;
+\par    for(i=0; i<=y2-y1-1; i++) \{
+\par        gotoxy(x2, y1 + 1 + i);
+\par        cout << (char) 120;
+\par    \}
+\par    gotoxy(x2, y2);
+\par    cout << (char) 106;
+\par    gotoxy(x1 + 1, y2);
+\par    for(i=0; i<x2-x1-1; i++) cout << (char) 113;
+\par    gotoxy(x1, y2);
+\par    cout << (char) 109;
+\par    for(i=0; i<y2-y1-1; i++) \{
+\par       gotoxy(x1, y1 + 1 + i);
+\par       cout << (char) 120;
+\par    \}
+\par 
+\par    // linea superiore
+\par    gotoxy(x1, y1 + 2);
+\par    cout << (char) 116;
+\par    for(i=0; i<x2-x1-1; i++) cout << (char) 113;
+\par    cout << (char) 117;
+\par 
+\par    //linea inferiore
+\par    gotoxy(x1, y2 - 2);
+\par    cout << (char) 116;
+\par    for(i=0; i<x2-x1-1; i++) cout << (char) 113;
+\par    cout << (char) 117;
+\par 
+\par    cursore();
+\par    graphic_off();   
+\par  
+\par    StampaTitolo();
+\par    CancellaScritteInferiori();
+\par 
+\par    return *this;
+\par \}
+\par 
+\par // Cancella la finestra del menu
+\par Menu& Menu::Cancella(void)
+\par \{
+\par    int i;
+\par 
+\par    char *vuoto = new char[x2 - x1 + 3];
+\par    assert(vuoto);
+\par 
+\par    visibile = FALSE;
+\par 
+\par    for(i=0; i<x2-x1+1; i++)  vuoto[i] = ' ';
+\par    vuoto[i] = '\\0';
+\par 
+\par    no_cursore();
+\par    for(i=y1; i<=y2; i++) \{
+\par          gotoxy(x1, i);
+\par          cout << vuoto << flush;
+\par    \}
+\par    cursore();
+\par  
+\par    delete [] vuoto;
+\par 
+\par    return *this;
+\par \}
+\par 
+\par // Stampa un messaggio in fondo alla finestra del menu
+\par const Menu& Menu::Messaggio(string msg) const
+\par \{
+\par    int i;
+\par 
+\par    CancellaScritteInferiori();
+\par    gotoxy(x1 + 2, y2 - 1);
+\par    for(i=0; i<x2-x1-3 && msg[i] != '\\0'; i++) \{
+\par       cout << msg[i];
+\par    \}
+\par    cout << flush;
+\par    return *this;
+\par \}
+\par 
+\par // Chiede di selezionare una delle voci del menu, visualizzando
+\par // il messaggio contenuto in msg
+\par int Menu::FaiScelta(string msg) const
+\par \{
+\par    int n;
+\par 
+\par    do \{
+\par \tab Messaggio(msg);
+\par \tab n = GetInteger(x1 + 2 + msg.length(), y2 - 1);
+\par    \} while(n < 1 || n > n_voci);
+\par 
+\par    cout << flush;
+\par 
+\par    return n;
+\par \}
+\par 
+\par // Visualizza le voci del menu numerandole, alla funzione viene passato
+\par // lo spazio tra una voce e l'altra
+\par const Menu& Menu::StampaVociNumerate(unsigned int spazio) const
+\par \{
+\par    int i, j;
+\par 
+\par    for(i=0; i<n_voci; i++) \{
+\par       if(y1 + 3 + i * spazio >= y2 - 2) break;
+\par       gotoxy(x1 + 2, y1 + 3 + i * spazio);
+\par       cout << i + 1 << ". ";
+\par       for(j=0; j<x2-x1-6 && voci[i][j] != '\\0'; j++) \{
+\par \tab  cout << voci[i][j];
+\par       \}
+\par       cout << flush;
+\par    \}
+\par    return *this;
+\par \}
+\par 
+\par // Visualizza tutte le voci del menu
+\par const Menu& Menu::ElencaVoci(void) const
+\par \{
+\par    int n_visibili = y2 - y1 - 5;
+\par 
+\par    no_buff();
+\par    no_cursore();
+\par 
+\par    if(n_voci <= n_visibili) \{
+\par         StampaVoci(0, n_voci - 1);
+\par         Messaggio("Premi un tasto per continuare");
+\par         cin.get();
+\par    \} else \{
+\par        int start = 0;
+\par        char ch;      
+\par        bool exit = FALSE;
+\par        
+\par        while(!exit) \{
+\par            CancellaScritte();
+\par            if(start + n_visibili < n_voci) 
+\par \tab       StampaVoci(start, start + n_visibili);
+\par \tab    else
+\par               StampaVoci(start, n_voci - 1);
+\par            Messaggio("A)vanti - I)ndietro - E)sci");
+\par            ch = cin.get();
+\par            switch(ch) \{
+\par                case 'a' :
+\par \tab        case 'A' : start += n_visibili;
+\par                           if(start >= n_voci) start -= n_visibili;            
+\par                           break;               
+\par                case 'i' :
+\par                case 'I' : start -= n_visibili;
+\par                           if(start < 0) start += n_visibili;
+\par                           break;
+\par \tab        case 'e' : 
+\par                case 'E' : exit = TRUE;
+\par \tab    \}
+\par        \}
+\par    \}                        
+\par                           
+\par 
+\par    buff();
+\par    cursore();
+\par 
+\par    return *this;
+\par \}
+\par 
+\par // La funzione permette all'utente di selezionare al massimo max voci del
+\par // del menu. Questa restituisce un vettore di valori booleani grande quanto
+\par // il numero di voci, che indichera' le voci selezionate. La variabile n_sel
+\par // passata per riferimento conterr\'85 il numero di voci selezionate
+\par bool *Menu::SelezionaVoci(int max, int &n_sel) const
+\par \{
+\par    if(!visibile) return 0;
+\par    int n_visibili = y2 - y1 - 5;
+\par    int i, pos;
+\par    char ch;
+\par 
+\par    bool *select = new bool[n_voci];
+\par    assert(select);
+\par 
+\par    for(i=0; i<n_voci; i++) select[i] = FALSE;
+\par 
+\par    int start = 0;
+\par    n_sel = 0;
+\par    bool exit = FALSE;
+\par        
+\par    no_buff();
+\par    no_cursore();
+\par    
+\par    CancellaScritte();
+\par    if(start + n_visibili < n_voci) 
+\par        StampaVociNumerate(start, start + n_visibili, select);
+\par    else
+\par        StampaVociNumerate(start, n_voci - 1, select);
+\par            
+\par    while(!exit) \{
+\par            Messaggio("A)vanti I)ndietro S)cegli E)sci");
+\par \tab    ch = cin.get();
+\par            switch(ch) \{
+\par                case 'a' :
+\par \tab        case 'A' : start += n_visibili;
+\par                           if(start >= n_voci) start -= n_visibili;            
+\par                           else \{
+\par                              CancellaScritte();
+\par                              if(start + n_visibili < n_voci) 
+\par                              StampaVociNumerate(start, start + n_visibili, 
+\par                                                 select);
+\par                              else
+\par                              StampaVociNumerate(start, n_voci - 1, select);
+\par \tab \tab \tab   \}
+\par                           break;               
+\par                case 'i' :
+\par                case 'I' : start -= n_visibili;
+\par                           if(start < 0) start += n_visibili;
+\par                           else \{
+\par                              CancellaScritte();
+\par                              if(start + n_visibili < n_voci) 
+\par \tab \tab \tab      StampaVociNumerate(start, start + n_visibili,
+\par                                                 select);
+\par                              else
+\par \tab \tab \tab      StampaVociNumerate(start, n_voci - 1, select);
+\par \tab \tab \tab   \}                          break;
+\par \tab        case 's' :
+\par \tab        case 'S' : cursore();
+\par                           buff();
+\par                           pos = FaiScelta("Scegli una voce :");
+\par                           if(select[pos-1] == FALSE) 
+\par                               if(n_sel != max) \{
+\par                                  select[pos-1] = TRUE;
+\par \tab \tab \tab \tab  n_sel++;
+\par                               \} else \{
+\par                                  Messaggio("Scelte massime raggiunte");
+\par                                  cin.get(); cin.get();
+\par \tab \tab \tab       \}                                
+\par                           else \{
+\par                              n_sel--; 
+\par                              select[pos-1] = FALSE;
+\par \tab \tab \tab   \}
+\par                           CancellaScritte();
+\par                           if(start + n_visibili < n_voci) 
+\par \tab \tab \tab      StampaVociNumerate(start, start + n_visibili,
+\par                                                 select);
+\par                           else
+\par                              StampaVociNumerate(start, n_voci - 1, select);
+\par                           no_cursore();
+\par                           no_buff();
+\par \tab \tab \tab   break;
+\par \tab        case 'e' : 
+\par                case 'E' : exit = TRUE;
+\par \tab    \}
+\par    \}
+\par 
+\par    buff();
+\par    cursore();
+\par 
+\par    return select;
+\par \}
+\par 
+\par // Stampa il titolo al centro dello schermo
+\par void Menu::StampaTitolo(void) const
+\par \{
+\par    int mezzo = (x2 - x1) / 2;
+\par    int i;
+\par 
+\par    if(titolo.length() % 2 == 0) mezzo++;
+\par    gotoxy(x1 + mezzo - (titolo.length() / 2), y1 + 1);
+\par    for(i=0; i<titolo.length() && i<=x2-x1-2; i++) cout << titolo[i];
+\par    cout << flush;
+\par \}
+\par 
+\par // Stampa le voci che vanno da inf a sup
+\par void Menu::StampaVoci(int inf, int sup) const
+\par \{
+\par    int i, j;
+\par    int n = sup - inf + 1;
+\par 
+\par    if(!visibile) return;
+\par 
+\par    for(i=0; i<n; i++) \{
+\par       if(y1 + 3 + i >= y2 - 2) break;
+\par       gotoxy(x1 + 2, y1 + 3 + i);
+\par       for(j=0; j<x2-x1-3 && voci[inf+i][j] != '\\0'; j++) \{
+\par \tab  cout << voci[inf+i][j];
+\par       \}
+\par       cout << flush;
+\par    \}
+\par \}
+\par 
+\par // Stampa le voci che vanno da p ad r, evidenziando le parole selezionate
+\par // indicate dal vettore di valori booleani sel
+\par const Menu& Menu::StampaVociNumerate(int p, int r, bool *sel) const
+\par \{
+\par    int i, j;
+\par    int n = r - p + 1;
+\par 
+\par    for(i=0; i<n; i++) \{
+\par       if(sel[p+i]) inverso();
+\par       else normale();
+\par 
+\par       if(y1 + 3 + i >= y2 - 2) break;
+\par       gotoxy(x1 + 2, y1 + 3 + i);
+\par       cout << p + i + 1 << ". ";
+\par       for(j=0; j<x2-x1-6 && voci[p + i][j] != '\\0'; j++) \{
+\par \tab  cout << voci[p + i][j];
+\par       \}
+\par       cout << flush;
+\par    \}
+\par    normale();
+\par    return *this;
+\par \}
+\par 
+\par // Cancella le voci all'interno della finestra del menu
+\par void Menu::CancellaScritte(void) const
+\par \{
+\par    if(!visibile) return;
+\par    int i;
+\par    char *vuoto = new char[x2 - x1 - 1];
+\par    assert(vuoto);
+\par    for(i=0; i<x2-x1-2; i++) vuoto[i] = ' ';
+\par    vuoto[i] = '\\0';
+\par 
+\par    for(i=0; i<=y2-y1-6; i++) \{
+\par       gotoxy(x1 + 2, y1 + 3 + i);
+\par       cout << vuoto << flush;
+\par    \}
+\par 
+\par    delete [] vuoto;
+\par \}
+\par 
+\par // Cancella le scritte che si trovano in fondo alla finestra del menu
+\par void Menu::CancellaScritteInferiori(void) const
+\par \{
+\par    if(!visibile) return;
+\par    gotoxy(x1 + 2, y2 - 1);
+\par    for(int i=0; i<x2 - x1 - 2; i++) cout << ' ';
+\par    cout << flush;
+\par \}
+\par 
+\par // Restituisce un valore intero inserito da tastiera alla posizione x, y
+\par // sullo schermo.
+\par int GetInteger(int x, int y)
+\par \{
+\par     char buffer[64];
+\par     char ch;
+\par     int i = 0;
+\par 
+\par     gotoxy(x, y);    
+\par     no_buff();
+\par     buffer[0] = '\\0';
+\par     for(;;) \{
+\par       do 
+\par         ch = cin.get();
+\par       while(!isdigit(ch) && ch != 13 && ch != 127);
+\par          switch(ch) \{
+\par                case '0' :
+\par                case '1' :
+\par                case '2' :
+\par                case '3' :
+\par                case '4' :
+\par                case '5' :
+\par                case '6' :
+\par                case '7' :
+\par                case '8' :
+\par                case '9' : buffer[i++] = ch;
+\par                           buffer[i] = '\\0';
+\par                           gotoxy(x, y);
+\par                           cout << buffer << flush;
+\par                           break;
+\par  \tab        case 127 : if(i > 0) \{
+\par                             buffer[i-1] = ' ';
+\par                             gotoxy(x, y);
+\par                             cout << buffer << flush;
+\par                             buffer[--i] = '\\0';
+\par                             gotoxy(x, y);
+\par                             cout << buffer << flush;
+\par                           \}
+\par                           break;
+\par                 case 13 : buff();
+\par                           return atoi(buffer);
+\par \tab  \}
+\par      \}   
+\par \}}{\f0\fs16\lang1040 
+\par }}

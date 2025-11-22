@@ -1,0 +1,15 @@
+Esempio di utilizzo di system call di lettura con timeout.
+Il client ed il server implementano il servizio di echo.
+Il client ha un timeout di 5 secondi sulla recvfrom.
+Il server ha una sleep di durata casuale prima de eseguire la sendto.
+
+Il timeout è implementato in tre distinti modi.
+
+Il file dg_clialrm.c contiene l'implementazione del client che usa il segnale
+SIGALRM.
+
+Il file dg_cliopt.c contiene l'implementazione del client che usa l'opzione
+del socket SO_RCVTIMEO.
+
+Il file dg_clisel.c contiene l'implementazione del client che usa la select.
+Utilizza la funzione readable_timeo.

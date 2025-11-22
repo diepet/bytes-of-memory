@@ -1,0 +1,259 @@
+<!DOCTYPE html PUBLIC "-//IETF//DTD HTML 2.0//EN">
+<HTML>
+<HEAD>
+<TITLE>Enscript Output</TITLE>
+</HEAD>
+<BODY>
+<A NAME="top">
+<A NAME="file1">
+<H1>gestione5.pl</H1>
+
+<PRE>
+<I>#!/usr/bin/perl
+</I><I>#script gestione5.pl versione deluxe con cookies e hash nel file
+</I><I>#			funzione costruisci per chiave e valore
+</I>
+<B>use</B> CGI <B>':all'</B>;
+<I>#use CGI::Pretty;
+</I><B>use</B> SDBM_File;
+<B>use</B> Fcntl;
+
+
+
+<I>#**************
+</I><I>#
+</I><I>#
+</I><I># Valori di configurazione
+</I><I># Cambiando questi valori si puo' modificare 
+</I><I># Il comportamento dello script
+</I><I>#
+</I><I>#
+</I><I>#**************
+</I>
+<I>#attributi delle celle della tabella
+</I><I>#ogni riga ha una cella di destra ed una di sinistra
+</I></B>$right= {-width    =&gt; <B>'30%'</B>, 
+         -bgcolor  =&gt; <B>'#c2c2c2'</B>,
+         -align    =&gt; <B>'right'</B>};
+
+</B>$left= {-width    =&gt; <B>'70%'</B>, 
+        -bgcolor  =&gt; <B>'#c2c2c2'</B>,
+        -align    =&gt; <B>'left'</B>};
+
+<I>#elenco dei campi textfield
+</I></B>@campi_text  = (<B>'Nome'</B> , <B>'Cognome'</B>, <B>'Matricola'</B>, <B>'Esame'</B>);
+
+<I># elenco dei campi popup
+</I><I># per ogni campo e' riportato un puntatore ad array contenente 
+</I><I># il nome del campo 
+</I><I># un puntatore ad array dei valori
+</I><I># il valore di default
+</I>
+</B>$colori_array = [<B>''</B>,<B>'white'</B>, <B>'yellow'</B>, <B>'green'</B>, <B>'lightblue'</B>];
+</B>$voti_array   = [<B>'18'</B>, <B>'19'</B>, <B>'20'</B>, <B>'21'</B>, <B>'22'</B>, <B>'23'</B>, <B>'24'</B>, <B>'25'</B>, <B>'26'</B>, <B>'27'</B>, <B>'28'</B>, <B>'29'</B>, <B>'30'</B>];
+</B>@campi_popup     =([<B>'Voto'</B>, </B>$voti_array, <B>'18'</B>], [<B>'Colore'</B>, </B>$colori_array, <B>''</B>]);
+
+<I>#elenco dei campi richiesti
+</I></B>@campi_richiesti =(<B>'Nome'</B> , <B>'Cognome'</B>, <B>'Matricola'</B>, <B>'Esame'</B>, <B>'Voto'</B>);
+<I>#elenco dei campi che costituiscono la chiave 
+</I><I>#i campi sono separati da #
+</I></B>@campi_chiave =(<B>'Nome'</B> , <B>'Cognome'</B>);
+<I>#elenco dei campi che costituiscono il valore
+</I><I>#i campi sono separati da #
+</I></B>@campi_valore =(<B>'Matricola'</B>, <B>'Esame'</B>, <B>'Voto'</B>);
+
+
+
+<I>#Determino il colore corrente
+</I></B>$colore = param(<B>'Colore'</B>) || cookie(<B>'Colore'</B>) || <B>'white'</B>;
+</B>$cookie = cookie(
+		-name  =&gt; <B>'Colore'</B>,
+		-value =&gt; </B>$colore,
+	        -expires =&gt; <B>'+3d'</B>);
+
+
+<B>print</B> header(-cookie=&gt;</B>$cookie);
+
+<B>print</B> start_html(-title=&gt;<B>'Registrazione esami'</B>,
+		 -bgcolor=&gt;</B>$colore);
+
+
+<B>print</B> h1(<B>'Registrazione esami'</B>);
+<B>print</B> p;
+
+</B>@valori = <B>map</B> {param(</B>$_) == <B>''</B>} </B>@campi_richiesti;
+
+
+<I>#se manca un campo richiesto stampo la forma e ricomincio
+</I><B>foreach</B> </B>$campo (</B>@campi_richiesti){
+	<B>next</B> <B>if</B> param(</B>$campo);
+	<B>foreach</B> </B>$query (</B>@campi_chiave){	 <I>#vedo se i campi per la chiave sono presenti
+</I>		<B>next</B> <B>if</B> param(</B>$query);
+		</B>&amp;genera_form; <I>#manca un campo per formare la chiave
+</I>		<B>print</B> end_html;
+		<B>exit</B>;
+	} <I>#manca un campo ma ci sono tutti i campi_chiave
+</I>	<I>#costruisco la chiave
+</I>	</B>$chiave = </B>&amp;costruisci(\</B>@campi_chiave);
+	</B>&amp;stampa_valori(</B>$chiave);
+	<B>print</B> end_html;
+	<B>exit</B>;
+}<I>#ci sono tutti i campi
+</I>
+</B>&amp;registra;   
+<B>print</B> end_html;
+<B>exit</B>;
+
+<B>sub</B> genera_form
+{
+	<B>print</B> startform(-method=&gt;<B>'GET'</B>, 
+			-name=&gt; <B>'registra'</B> );
+
+	<B>print</B> table({-border	       =&gt;<B>'0'</B>, 
+		     -align	       =&gt;<B>'center'</B>,
+		     -cellpadding      =&gt;<B>'4'</B>,
+		     -cellspacing      =&gt;<B>'3'</B>,
+		     -width            =&gt;<B>'50%'</B>}); 
+
+	<I>#scrivo tutti i campi text
+</I>	<B>foreach</B> </B>$campo (</B>@campi_text) {
+		<B>print</B> TR(riga_text(</B>$campo));
+
+	}
+
+	<I>#scrivo tutti i campi popup
+</I>	<B>foreach</B> </B>$campo (</B>@campi_popup) {
+		<B>print</B> TR(riga_popup(</B>$campo));
+	}
+	
+
+	<B>print</B> <B>&quot;&lt;/table&gt;\n&quot;</B>;
+
+	<B>print</B> p;
+
+	<B>print</B> center(submit(-value=&gt;<B>'Registra'</B>),
+	              <B>reset</B>(-value=&gt;<B>'Ricomincia'</B>));	
+	<B>print</B> endform;
+
+}
+
+
+<I>#scrive una riga della tabella che corrisponde ad un campo text
+</I><B>sub</B> riga_text{
+
+	</B>$nome_campo = <B>shift</B>;
+
+	<B>return</B> (td(</B>$left,   strong(</B>$nome_campo)), 
+		td(</B>$right,  textfield(-name=&gt;</B>$nome_campo, -size=&gt;<B>'20'</B>))
+	);
+}
+
+<I>#scrive una riga della tabella che corrisponde ad un campo popup
+</I><B>sub</B> riga_popup{
+
+	</B>$car     = <B>shift</B>;
+	</B>$nome    = </B>$$car[0];
+	</B>$valori  = </B>$$car[1];
+	</B>$default = </B>$$car[2];
+
+	<B>return</B>( td(</B>$left, strong(</B>$nome)), 
+		td(</B>$right, popup_menu(-name=&gt;   </B>$nome,
+			      	      -values=&gt; </B>$valori,
+			              -default=&gt;</B>$default))
+      );
+
+}
+
+<B>sub</B> registra{
+
+
+	<B>tie</B> (</B>%voti, <B>'SDBM_File'</B>, <B>'voti'</B>, O_RDWR|O_CREAT, 0640);
+
+	</B>$chiave = </B>&amp;costruisci(\</B>@campi_chiave);
+	</B>$valore = </B>&amp;costruisci(\</B>@campi_valore);
+
+	<B>if</B> (</B>$voti{<B>&quot;$chiave&quot;</B>} <B>eq</B> <B>''</B>){
+		</B>$voti{<B>&quot;$chiave&quot;</B>} = </B>$valore;
+	} <B>else</B> {
+		</B>$voti{<B>&quot;$chiave&quot;</B>} = </B>$voti{<B>&quot;$chiave&quot;</B>} . <B>&quot;%&quot;</B> . </B>$valore;
+	}
+
+	<B>untie</B> </B>%voti;
+	
+	stampa_valori(</B>$chiave);
+
+}
+
+<B>sub</B> costruisci{
+
+	</B>$lista  = <B>shift</B>;
+	</B>$chiave = <B>''</B>;
+	<B>foreach</B> </B>$variabile (</B>@$lista){
+		<B>if</B> (</B>$chiave <B>eq</B> <B>''</B>){
+			</B>$chiave = param(</B>$variabile);
+		} <B>else</B> {
+			</B>$chiave = </B>$chiave . <B>&quot;#&quot;</B> . param(</B>$variabile);
+		}
+	}
+	<B>return</B>(</B>$chiave);
+}
+
+<I>#riceve una chiave e stampa i campi associati alla chiave
+</I><B>sub</B> stampa_valori{
+
+	</B>$chiave = <B>shift</B>;
+
+
+	<B>tie</B> (</B>%voti, <B>'SDBM_File'</B>, <B>'voti'</B>, O_RDONLY, 0640);
+	</B>$valore = </B>$voti{</B>$chiave};
+
+	<B>if</B> (</B>$voti{</B>$chiave} <B>eq</B> <B>''</B>){
+		<B>untie</B> </B>%voti; 
+		</B>&amp;genera_form;
+		<B>exit</B>;
+	}
+
+	</B>@esami = <B>split</B>(<B>&quot;%&quot;</B>, </B>$valore);
+
+	<B>foreach</B> </B>$esame (</B>@esami){
+		</B>@valori = <B>split</B>(<B>&quot;#&quot;</B>, </B>$esame);
+		<B>foreach</B> </B>$variabile (</B>@campi_valore){
+			</B>$$variabile = <B>shift</B>(</B>@valori);
+		}
+
+		</B>@chiave = <B>split</B>(<B>'#'</B>, </B>$chiave);
+		<B>foreach</B> </B>$variabile (</B>@campi_chiave){
+			</B>$$variabile = <B>shift</B>(</B>@chiave);
+		}
+	
+	
+		<B>print</B> table(
+		    {-border	       =&gt;<B>'0'</B>, 
+		     -align	       =&gt;<B>'center'</B>,
+		     -cellpadding      =&gt;<B>'4'</B>,
+		     -cellspacing      =&gt;<B>'3'</B>,
+		     -width            =&gt;<B>'50%'</B>}	); 
+
+		<B>foreach</B> </B>$variabile (</B>@campi_chiave,</B>@campi_valore){
+	  		<B>print</B> TR(td(</B>$right, strong(</B>$variabile)),  
+		   	td(</B>$left, strong(</B>$$variabile)));
+		};
+
+
+		<B>print</B> <B>&quot;&lt;/table&gt;&quot;</B>;
+	}
+
+	<B>print</B> startform(-method=&gt;<B>'GET'</B>, 
+			-name=&gt; <B>'registra'</B> );
+
+	<B>print</B> p;
+
+	<B>print</B> center(submit(-value=&gt;<B>'Ricomincia'</B>));	
+	<B>print</B> endform;
+}
+
+</PRE>
+<HR>
+<ADDRESS>Generated by <A HREF="http://www.iki.fi/~mtr/genscript/">GNU enscript 1.6.2</A>.</ADDRESS>
+</BODY>
+</HTML>

@@ -1,0 +1,26 @@
+File          Argomento
+----          ---------
+HANOI.C       Torri di hanoi
+MATRICE.C     2.4 La matrice come tipo di dati astratto
+LABIRINT.C    3.3 Un problema di labirinti
+ESPRESS.C     3.4 La valutazione delle espressioni
+LISTE.C       4.2 Liste singolarmente concatenate
+POLINOMI.C    4.4 I polinomi
+LISTEOPZ.C    4.5 Operazioni addizionali sulle liste
+EQUIVAL.C     4.6 Le relazioni di equivalenza
+LISTE2.C      4.8 Liste doppiamente concatenate
+ALBERI.C      5.3 Attraversamento degli alberi binari
+ALBERIOP.C    5.4 Operazioni addizionali sugli alberi binari
+ALBTRAMA.C    5.5 Alberi binari tramati
+HEAP.C        5.6 Heap
+ALBRICBN.C    5.7 Alberi di ricerca binari
+INSIEMI.C     5.10 Rappresentazione degli insiemi
+VERIFICA.C    7.1 La ricerca e la verifica delle liste
+INSERZ.C      7.3 Ordinamento per inserzione
+QUICK.C       7.4 Ordinamento rapido (quick sort)
+MERGE.C       7.6 Ordinamento per fusione
+HEAPSORT.C    7.7 Ordinamento con heap
+RADICE.C      7.8 Ordinamento con radice
+TABELLA.C     7.9 Ordinamento con liste e tabelle
+ESAME1.C      Esame del XX/06/97
+ESAME2.C      Esame del XX/07/97

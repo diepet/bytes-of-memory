@@ -1,0 +1,9 @@
+Esempio di client e server per imlpementare il servizio di echo.
+
+Il file echosrv.c contiene l'implementazione del server senza la gestione
+del segnale SIGCHLD.
+
+Il file echosrvsig.c contiene l'implementazione del server con la gestione
+del segnale SIGCHLD.
+
+Il file zombie.c contiene la funzione di gestione del segnale SIGCHLD.

@@ -1,0 +1,9 @@
+Esempio di programma client/server che implementa il servizio echo.
+
+Il client utilizza la select.
+
+Il server echosrv è ricorsivo e non utilizza la select.
+Il client echocli invoca il server echosrv.
+
+Il server echosrvslct è iterativo e utilizza la select.
+Il client echoclislct invoca il server echosrvslct.

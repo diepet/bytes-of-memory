@@ -1,0 +1,289 @@
+*********************
+FUNZIONI PER I FILTRI
+*********************
+
+I filtri standard sono della forma:
+
+Se vogliamo filtrare un singolo dato di tipo standard:
+------------------------------------------------------
+int xdr_TYPE(XDR *x, TYPE *p);
+dove TYPE indica uno qualsiasi dei tipi di dati comuni del
+linguaggio C, quindi al posto di TYPE può esserci scritto:
+int, char, long, double, float, u_int, u_long.
+
+Se vogliamo filtrare un vettore di dati di tipo TYPE:
+-----------------------------------------------------
+implementiamo una funzione del tipo:
+int xdr_NAME(XDR *x, TYPE *p)
+che semplicemente restituisce la chiamata al filtro standard
+per il filtraggio dei vettori cioè:
+int xdr_vector(XDR *x, char *arrp, u_int size, u_int elsize, 
+               xdrproc_t elproc);
+arrp specifica la posizione iniziale del vettore, size specifica la
+dimensione del vettore, elsize specifica la dimensione di un singolo
+elemento del vettore ed elproc specifica il filtro per filtrare un
+singolo elemento del vettore.
+
+Se vogliamo filtrare una stringa:
+---------------------------------
+implementiamo una funzione del tipo:
+int xdr_NAME(XDR *x, char *p)
+che semplicemente restituisce la chiamata al filtro standard
+per il filtraggio delle stringhe cioè:
+int xdr_vector(XDR *x, char **sp, u_int maxsize);
+sp specifica il puntatore alla stringa, maxsize la dimensione massima
+della stringa.
+
+Se vogliamo filtrare una struttura del tipo STRUCTNAME:
+-----------------------------------
+implementiamo una funzione del tipo:
+int xdr_NAME(XDR *x, STRUCTNAME *p);
+in cui filtriamo ogni elemento della struttura utilizzando una
+combinazione di chiamate ad i filtri standard.
+
+NOTA: TUTTI i filtri standard restituiscono 1 in caso di successo, 
+e 0 in caso di fallimento. Quindi se implemetiamo un filtro dobbiamo
+fare in modo che restituisca gli stessi valori.
+
+*******************************
+FUNZIONI SERVER A BASSO LIVELLO
+*******************************
+
+SVCXPRT *svctcp_create(int sock, u_int send_buf_size, u_int recv_buf_size);
+---------------------------------------------------------------------------
+Usata per creare un servizio RPC basato su TCP/IP.
+
+ARGOMENTI
+---------
+int sock:
+Specifica il descrittore del socket su cui associare il servizio.
+Se viene passato RPC_ANYSOCK viene preso un descrittore a caso.
+
+u_int send_buf_size:
+u_int recv_buf_size:
+Specificano rispettivamente la dimensione del buffer di trasmissione e
+di ricezione. Se viene passato 0 viene scelta la dimensione di default.
+
+RESTITUISCE
+-----------
+Il puntatore alla struttura SVCXPRT che contiene i dati per indicare
+varie informazioni riguardanti il canale su cui ricevere e trasmettere
+le informazioni del servizio RPC che si vuole creare. Ad esempio
+xprt->xp_sock contiene il descrittore del socket mentre xprt->xp_port
+contiene il numero di porta su cui gira il servizio.
+In caso di fallimento viene restituito NULL.
+--------------------------------------------------------------------------
+
+void pmap_unset(u_long prognum, u_long versnum);
+--------------------------------------------------------------------------
+Interfaccia al port mapper per specificargli l'eliminazione dei 
+riferimenti al servizio indicato da prognum e versnum.
+--------------------------------------------------------------------------
+
+int svc_register(SVCXPRT *xprt, u_long prognum, u_long versnum,
+                 int (*dispatch)(struct svc_req *, SVCXPRT *), 
+                 u_long protocol);
+--------------------------------------------------------------------------
+Specifica al port mapper di associare il servizio indicato dai valori
+prognum e versnum con la procedura dispatch.
+
+ARGOMENTI
+---------
+SVCXPRT *xprt:
+Specifica il canale su cui il servizio riceverà e spedirà i dati.
+
+u_long prognum:
+u_long versnum:
+Numero e versione del servizio da associare.
+
+int (*dispatch)(struct svc_req *, SVCXPRT *):
+La funzione a cui viene associato il servizio. Questa funzione deve
+essere della forma:
+int dispatch(struct svc_req *request, SVCXPRT *xprt);
+La struttura request è la struttura che memorizzerà le richieste dei client.
+Il puntatore xprt specifica il canale su cui il server spedirà le
+risposte al client.
+
+u_long protocol:
+Specifica il protocollo con cui girerà il servizio, tipicamente si
+usano le costanti IPPROTO_TCP e IPPROTO_UDP. Il numero di porta su cui
+girerà il servizio è memorizzato in xprt->port.
+Se protocol è zero il servizio non viene registrato con il servizio
+portmap.
+
+RESTITUISCE
+-----------
+Valore 1 in caso di successo, 0 in caso di fallimento.
+
+NOTE
+----
+Fare il cast a (void *) del puntatore a funzione dispatch quando
+chiamiamo svc_register. (PERCHE???)
+
+Per sapere all'interno della funzione dispatch quale servizio ha 
+richiesto il client si deve controllare il campo request->rq_proc.
+-------------------------------------------------------------------------
+
+void svc_run(void)
+-------------------------------------------------------------------------
+Rende esecutivo il servizio. La funzione non termina mai. Se una volta
+chiamata la funzione termina subito significa che c'è stato un errore.
+-------------------------------------------------------------------------
+
+int svc_getargs(SVCXPRT *xprt, xdrproc_t inproc, char *in);
+-------------------------------------------------------------------------
+Macro che decodifica gli argomenti di una richiesta RPC.
+
+ARGOMENTI
+---------
+SVCXPRT *xprt:
+Specifica il canale (gestore del trasporto) su cui gira il servizio.
+
+xdrproc_t inproc:
+Specifica il filtro con cui decodificare gli argomenti d'input.
+
+char *in:
+Puntatore alla locazione di memoria in cui verranno memorizzati gli
+argomenti d'input.
+
+RESTITUISCE
+-----------
+Valore 1 in caso di successo, 0 in caso di fallimento.
+
+NOTE
+----
+Se gli argomenti d'input della richiesta sono multipli e vari allora 
+bisogna organizzarli in una struttura e implementare un filtro per
+questa struttura. Ovviamente fare sempre il cast a (char *)
+all'argomento in.
+-------------------------------------------------------------------------
+
+int svc_sendreply(SVCXPRT *xprt, xdrproc_t outproc, char *out);
+-------------------------------------------------------------------------
+Spedisce ad un client il risultato di una sua richiesta RPC.
+
+ARGOMENTI
+---------
+SVCXPRT *xprt:
+Specifica il canale (gestore del trasporto) su cui gira il servizio
+che il client ha richiesto.
+
+xdrproc_t inproc:
+Specifica il filtro con cui codificare il risultato.
+
+char *out:
+Puntatore alla locazione di memoria in cui è memorizzato il risultato.
+
+RESTITUISCE
+-----------
+Valore 1 in caso di successo, 0 in caso di fallimento.
+-------------------------------------------------------------------------
+
+*******************************
+FUNZIONI CLIENT A BASSO LIVELLO
+*******************************
+
+CLIENT *clnttcp_create(struct sockaddr_in *addr, 
+                       u_long prognum, u_long versnum, 
+		       int *sockp, u_int sendsz, u_int recvsz);
+-------------------------------------------------------------------------
+Crea un client RPC per il programma indicato da prognum e versnum; le
+richieste usano il TCP/IP per essere trasmesse.
+
+ARGOMENTI
+---------
+struct sockaddr_in *addr:
+Contiene l'indirizzo del server (addr.sin_addr), la porta del server
+(addr.sin_port), e la famiglia del protocollo utilizzato
+(addr.sin_family). Se addr.sin_port è zero allora viene chiesto al
+port mapper del server il numero di porta del servizio. Tipicamente
+addr.sin_family è uguale a AF_INET. Esempio di riempimento valori
+della struttura:
+      struct hostent hp = gethostbyname("www.unisa.it");
+      bcopy(hp->h_addr, &server.sin_addr, hp->h_length);
+      server.sin_family = AF_INET;
+      server.sin_port = 0;
+
+u_long prognum:
+u_long versnum:
+Specificano il servizio richiesto al server.
+
+int *sockp:
+Deve essere un socket. Se *sockp è RPC_ANYSOCK allora ne viene creato
+uno nuovo e *sockp viene settata col valore del nuove socket.
+
+u_int sendsz:
+u_int recvsz:
+Specificano la dimensione dei buffer di ricezione e spedizione. Se
+posti a zero allora viene scelta la dimensione di default.
+
+RESTITUISCE
+-----------
+Il gestore del client che permetterà di effettuare le chiamate alle
+procedure remote. 
+------------------------------------------------------------------------
+
+void clnt_pcreateerror(char *s)
+------------------------------------------------------------------------
+Stampa un messaggio d'errore che indicante il motivo per cui non è
+stato possibile creare un gestore di un client RPC. La stringa s viene
+stampata prima del messaggio di clnt_pcreateerror().
+Da usare dopo una chiamata a clnt_create(), clnttcp_create(), 
+clntudp_create(), clntraw_create().
+------------------------------------------------------------------------
+
+enum clnt_stat clnt_call(CLIENT *clnt, u_long procnum, 
+                         xdrproc_t inproc, char *in,
+                         xdrproc_t outproc, char *out, 
+                         struct timeval tout);
+------------------------------------------------------------------------
+Chiama una procedura remota specificata da procnum associata al
+gestore del client clnt creato con una chiamata ad una funzione di
+creazione del gestore come clnttcp_create().
+
+ARGOMENTI
+---------
+CLIENT *clnt:
+Il gestore del client che contiene le informazioni per collegarsi al
+server.
+
+u_long procnum:
+Il numero della procedura remota da chiamare.
+
+xdrproc_t inproc:
+char *in:
+L'argomento inproc specifica il filtro da utilizzare per codificare
+gli argomenti d'input alla procedura che sono memorizzati nella
+locazione di memoria puntata dall'argomento in.
+Se la procedura non ha nessun argomento d'input si deve porre inproc
+uguale a xdr_void e in uguale a NULL;
+
+xdrproc_t outproc:
+char *out:
+L'argomento outproc specifica il filtro da utilizzare per decodificare
+il risultato d'output passato dal server. Il risultato viene
+memorizzato nella locazione di memoria puntata dall'argomento out.
+Se la procedura non da nessun risultato d'output allora si deve porre
+outproc uguale a xdr_void e out uguale a NULL;
+
+RESTITUISCE
+-----------
+In caso di successo il valore RPC_SUCCESS.
+-----------------------------------------------------------------------
+
+void clnt_perror(CLIENT *clnt, char *s)
+-----------------------------------------------------------------------
+Stampa un messaggio d'errore indicante il motivo dell fallimento di
+una chiamata ad una RPC. L'argomento clnt indica il gestore usato per 
+la chiamata mentre l'argomento s è una stringa che viene stampata 
+prima del messaggio di clnt_perror().
+Da usare dopo una chiamata a clnt_call().
+-----------------------------------------------------------------------
+
+
+
+
+
+
+
+
